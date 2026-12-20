@@ -86,6 +86,13 @@ h2.mini{font-size:17px;margin:22px 0 8px}
 .btn2{background:var(--ac);color:#fff;border:0;border-radius:999px;padding:11px 22px;font:inherit;font-weight:700;cursor:pointer;margin:14px 0 0}
 .btn2:hover{opacity:.9}
 .okmsg{color:var(--ac);font-weight:600;margin-left:8px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--mut);margin:16px 0 4px}
+.tool .chk input{width:auto;margin-top:4px}
+.imgbox{position:relative;margin:20px 0 6px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg)}
+.imgbox img{display:block;width:100%;height:auto}
+.aitag{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;padding:3px 10px;border-radius:999px}
+a.dl{text-decoration:none;display:inline-block}
+[hidden]{display:none!important}
 .outbox{white-space:pre-wrap;word-wrap:break-word;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;font:inherit;font-size:15.5px;line-height:1.6;margin:0}
 .tips{list-style:none;padding:0;margin:14px 0 0}
 .tips li{padding:8px 12px 8px 34px;margin:6px 0;border-radius:10px;background:var(--bg);position:relative;font-size:15.5px}
