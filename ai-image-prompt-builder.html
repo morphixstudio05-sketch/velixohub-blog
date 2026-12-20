@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free AI Image Prompt Builder: Style, Lighting, Camera | Velixohub</title>
+<meta name="description" content="Free AI image prompt builder. Choose subject, style, lighting, camera angle, mood and aspect ratio to build a clear prompt for any AI image generator, then copy it.">
+<link rel="canonical" href="https://velixohub.in/ai-image-prompt-builder.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6e4f'/%3E%3Cpath d='M16 18l16 30 16-30' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b6e4f">
+<meta property="og:type" content="website"><meta property="og:title" content="Free AI Image Prompt Builder: Style, Lighting, Camera | Velixohub">
+<meta property="og:description" content="Free AI image prompt builder. Choose subject, style, lighting, camera angle, mood and aspect ratio to build a clear prompt for any AI image generator, then copy it."><meta property="og:url" content="https://velixohub.in/ai-image-prompt-builder.html"><meta property="og:site_name" content="Velixohub">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Velixohub" href="rss.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "AI Image Prompt Builder", "description": "Free AI image prompt builder. Choose subject, style, lighting, camera angle, mood and aspect ratio to build a clear prompt for any AI image generator, then copy it.", "url": "https://velixohub.in/ai-image-prompt-builder.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Velixohub"}}</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6Z5ZVXF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></a>
+<nav><a href="index.html#guides">Guides</a><a href="tools.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+<div class="narrow"><div class="crumbs"><a href="index.html">Home</a> &rsaquo; <a href="tools.html">Free Tools</a> &rsaquo; AI Tools</div>
+<article class="art"><span class="tag">AI Tools &middot; Free tool</span><h1>AI Image Prompt Builder</h1>
+<p class="lead2">Describe what you want, pick a style, lighting and composition, and get a clear prompt to paste into any AI image generator. This tool builds the prompt only; it does not create images.</p>
+<div class="tool">
+<div class="two">
+<div><label class="lbl" for="sb">Subject: what is in the picture?</label><input id="sb" placeholder="e.g. a ceramic coffee mug on a wooden desk">
+<label class="lbl" for="st">Style</label><select id="st"><option value="">Choose a style</option><option>realistic photograph</option><option>cinematic film still</option><option>3D render</option><option>anime illustration</option><option>watercolor painting</option><option>oil painting</option><option>flat vector illustration</option><option>minimal logo design</option><option>product photo on a clean background</option><option>isometric illustration</option><option>pixel art</option><option>pencil sketch</option></select>
+<label class="lbl" for="bg">Setting or background</label><input id="bg" placeholder="e.g. a bright home office with a plant"></div>
+<div><label class="lbl" for="lt">Lighting</label><select id="lt"><option value="">Choose lighting</option><option>soft natural window light</option><option>golden hour sunlight</option><option>dramatic side lighting</option><option>bright studio lighting</option><option>moody low-key lighting</option><option>neon lighting at night</option><option>overcast soft light</option></select>
+<label class="lbl" for="cm">Camera and composition</label><select id="cm"><option value="">Choose a view</option><option>close-up shot</option><option>wide shot</option><option>top-down view</option><option>eye-level shot</option><option>low-angle shot</option><option>macro shot with shallow depth of field</option><option>centered composition with space for text</option></select>
+<label class="lbl" for="md">Mood and colors</label><input id="md" placeholder="e.g. calm, warm earthy tones"></div>
+</div>
+<div class="two">
+<div><label class="lbl" for="ar">Aspect ratio</label><select id="ar"><option value="">Not specified</option><option>1:1</option><option>16:9</option><option>9:16</option><option>4:3</option><option>3:2</option></select></div>
+<div><label class="lbl" for="av">Things to avoid</label><input id="av" placeholder="e.g. text, watermark, blurry, extra fingers"></div>
+</div>
+<h2 class="mini">Your prompt</h2><pre id="out" class="outbox">Describe your subject above.</pre>
+<button class="btn2" id="cp" type="button">Copy prompt</button> <span id="ok" class="okmsg"></span>
+<h2 class="mini">Short version for tools that use parameters</h2><pre id="out2" class="outbox">-</pre>
+</div>
+<div class="prose"><h2>What makes an image prompt work</h2>
+<p>AI image generators respond best to specific, visual descriptions. Start with the subject, then add the style, the setting, the lighting, the camera view and the mood. "A ceramic mug on a wooden desk, soft window light, close-up" gives the model far more to work with than "a nice coffee picture". Adding what to avoid, such as text or watermarks, can also help.</p>
+<h2>Different tools, different syntax</h2>
+<p>The main prompt is plain English and works as a starting point in most image tools. The short version uses parameters such as the aspect ratio flag, which some tools accept and others ignore, so check the help page of the tool you use. Results vary from one generation to the next, so try a few versions and change one detail at a time.</p>
+<h2>Use images responsibly</h2>
+<p>Do not ask for images of real people without their permission, and check the terms of the tool for commercial use. Always review a generated image before publishing it. This page only builds text prompts in your browser and does not store what you type. For general prompt writing, see our <a href="ai-prompt-builder.html">AI Prompt Builder</a> and the <a href="better-ai-prompts-five-part-formula.html">five-part formula guide</a>.</p></div>
+<p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.</p>
+<div class="related"><h2>Related guides</h2><div class="grid"><article class='card'><span class='tag'>Guide</span><h3><a href='better-ai-prompts-five-part-formula.html'>Write Better AI Prompts: The Five-Part Formula</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='ai-social-media-content-calendar.html'>Plan a Social Media Calendar With AI</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='ai-product-descriptions-not-generic.html'>Write Product Descriptions That Are Not Generic</a></h3></article></div></div>
+</article></div>
+<script>
+
+const $=id=>document.getElementById(id);
+function run(){
+ const v=k=>$(k).value.trim();
+ if(!v("sb")){$("out").textContent="Describe your subject above.";$("out2").textContent="-";return}
+ const parts=[v("st")?v("st")+" of "+v("sb"):v("sb")];
+ if(v("bg"))parts.push(v("bg"));
+ if(v("lt"))parts.push(v("lt"));
+ if(v("cm"))parts.push(v("cm"));
+ if(v("md"))parts.push(v("md"));
+ parts.push("high detail, sharp focus");
+ let main=parts.join(", ")+".";
+ if(v("ar"))main+=" Aspect ratio "+v("ar")+".";
+ if(v("av"))main+=" Avoid: "+v("av")+".";
+ $("out").textContent=main;
+ let s=parts.join(", ");
+ if(v("ar"))s+=" --ar "+v("ar");
+ if(v("av"))s+=" --no "+v("av");
+ $("out2").textContent=s;}
+document.querySelectorAll("input,select").forEach(i=>i.addEventListener("input",run));
+$("cp").onclick=async()=>{try{await navigator.clipboard.writeText($("out").textContent);$("ok").textContent="Copied";}catch(e){const r=document.createRange();r.selectNodeContents($("out"));const s=getSelection();s.removeAllRanges();s.addRange(r);$("ok").textContent="Press Ctrl+C to copy";}setTimeout(()=>$("ok").textContent="",2500)};
+run();
+
+</script>
+<footer class="bot"><div class="wrap"><div class="cols">
+<div><div class="brand" style="margin-bottom:10px"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></div><p style="margin:0;max-width:340px">Practical AI guides and free tools for small businesses and freelancers. Clear steps, honest limits, no hype.</p></div>
+<div><h4>Explore</h4><a href="index.html#guides">All guides</a><a href="tools.html">Free tools</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+<div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a></div>
+</div><div class="copy">&copy; 2026 Velixohub. All rights reserved.</div></div></footer>
+</body></html>
