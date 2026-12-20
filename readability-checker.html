@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Readability Checker: Flesch Reading Ease Score | Velixohub</title>
+<meta name="description" content="Free readability checker. Paste your text to get a Flesch Reading Ease score, grade level, average sentence length and tips to make it easier to read.">
+<link rel="canonical" href="https://velixohub.in/readability-checker.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6e4f'/%3E%3Cpath d='M16 18l16 30 16-30' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b6e4f">
+<meta property="og:type" content="website"><meta property="og:title" content="Free Readability Checker: Flesch Reading Ease Score | Velixohub">
+<meta property="og:description" content="Free readability checker. Paste your text to get a Flesch Reading Ease score, grade level, average sentence length and tips to make it easier to read."><meta property="og:url" content="https://velixohub.in/readability-checker.html"><meta property="og:site_name" content="Velixohub">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Velixohub" href="rss.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Readability Checker", "description": "Free readability checker. Paste your text to get a Flesch Reading Ease score, grade level, average sentence length and tips to make it easier to read.", "url": "https://velixohub.in/readability-checker.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Velixohub"}}</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6Z5ZVXF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></a>
+<nav><a href="index.html#guides">Guides</a><a href="tools.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+<div class="narrow"><div class="crumbs"><a href="index.html">Home</a> &rsaquo; <a href="tools.html">Free Tools</a> &rsaquo; Writing</div>
+<article class="art"><span class="tag">Writing &middot; Free tool</span><h1>Readability Checker</h1>
+<p class="lead2">Paste your writing to see its Flesch Reading Ease score and approximate school grade level. Higher scores are easier to read.</p>
+<div class="tool">
+<label class="lbl" for="t">Your text (English)</label>
+<textarea id="t" rows="9" placeholder="Paste your text here..."></textarea>
+<div class="stats2"><div><b id="fe">-</b>Reading ease</div><div><b id="gl">-</b>Grade level</div><div><b id="asl">-</b>Words per sentence</div><div><b id="lbl">-</b>Difficulty</div></div>
+<ul id="tips" class="tips"><li>Paste at least a couple of sentences.</li></ul>
+</div>
+<div class="prose"><h2>What the Flesch score means</h2>
+<p>The Flesch Reading Ease formula looks at two things: how long your sentences are and how many syllables your words have. Scores run roughly from 0 to 100. Around 60 to 70 is plain English that most adults read comfortably. Scores under 30 are typical of academic or legal writing. The grade level estimate shows the approximate years of schooling needed to follow the text.</p>
+<h2>Limits to keep in mind</h2>
+<p>The formula was designed for English and counts syllables with a simple rule, so it can be a little off for unusual words, names or technical terms. It does not judge accuracy or tone. Use it to spot long sentences and heavy wording, then read your text aloud to check that it sounds natural.</p>
+<p>Text is analyzed in your browser and never uploaded.</p></div>
+<p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.</p>
+<div class="related"><h2>Related guides</h2><div class="grid"><article class='card'><span class='tag'>Guide</span><h3><a href='ai-write-better-emails-faster.html'>Write Clear Work Emails Faster with AI</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='ai-faq-page-customer-support.html'>Build a Helpful FAQ Page with AI</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='ai-blog-post-outline-method.html'>Outline a Blog Post With AI</a></h3></article></div></div>
+</article></div>
+<script>
+
+const $=id=>document.getElementById(id);
+function syl(w){w=w.toLowerCase().replace(/[^a-z]/g,"");if(!w)return 0;if(w.length<=3)return 1;
+ w=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,"").replace(/^y/,"");const m=w.match(/[aeiouy]{1,2}/g);return m?m.length:1}
+function run(){
+ const t=$("t").value.trim();
+ const words=t.match(/[A-Za-z'’-]+/g)||[];
+ const sents=(t.match(/[^.!?]+[.!?]+(\s|$)/g)||(t?[t]:[])).length;
+ if(words.length<5||!sents){["fe","gl","asl","lbl"].forEach(i=>$(i).textContent="-");$("tips").innerHTML="<li>Paste at least a couple of sentences.</li>";return}
+ const sy=words.reduce((a,w)=>a+syl(w),0);
+ const asl=words.length/sents,asw=sy/words.length;
+ const fe=206.835-1.015*asl-84.6*asw;
+ const gl=0.39*asl+11.8*asw-15.59;
+ const label=fe>=90?"Very easy":fe>=80?"Easy":fe>=70?"Fairly easy":fe>=60?"Plain English":fe>=50?"Fairly hard":fe>=30?"Hard":"Very hard";
+ $("fe").textContent=Math.max(0,Math.min(100,Math.round(fe)));
+ $("gl").textContent=Math.max(0,gl).toFixed(1);
+ $("asl").textContent=asl.toFixed(1);$("lbl").textContent=label;
+ const tips=[];
+ if(asl>20)tips.push("<li class='b'>Your sentences average "+asl.toFixed(0)+" words. Try splitting long sentences in two.</li>");else tips.push("<li class='g'>Sentence length is comfortable.</li>");
+ if(asw>1.6)tips.push("<li class='b'>Many long words. Swap some for shorter, everyday ones.</li>");else tips.push("<li class='g'>Word choice is easy to follow.</li>");
+ if(fe<60)tips.push("<li class='b'>For customer emails, websites and instructions, a score of 60 or more is a good target.</li>");
+ $("tips").innerHTML=tips.join("");}
+$("t").addEventListener("input",run);run();
+
+</script>
+<footer class="bot"><div class="wrap"><div class="cols">
+<div><div class="brand" style="margin-bottom:10px"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></div><p style="margin:0;max-width:340px">Practical AI guides and free tools for small businesses and freelancers. Clear steps, honest limits, no hype.</p></div>
+<div><h4>Explore</h4><a href="index.html#guides">All guides</a><a href="tools.html">Free tools</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+<div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a></div>
+</div><div class="copy">&copy; 2026 Velixohub. All rights reserved.</div></div></footer>
+</body></html>

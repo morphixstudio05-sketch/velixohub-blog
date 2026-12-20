@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Email Subject Line Tester and Checker | Velixohub</title>
+<meta name="description" content="Free email subject line tester. Check length, spammy words, capital letters and punctuation, and get simple tips to improve open rates. Runs in your browser.">
+<link rel="canonical" href="https://velixohub.in/email-subject-line-tester.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6e4f'/%3E%3Cpath d='M16 18l16 30 16-30' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b6e4f">
+<meta property="og:type" content="website"><meta property="og:title" content="Free Email Subject Line Tester and Checker | Velixohub">
+<meta property="og:description" content="Free email subject line tester. Check length, spammy words, capital letters and punctuation, and get simple tips to improve open rates. Runs in your browser."><meta property="og:url" content="https://velixohub.in/email-subject-line-tester.html"><meta property="og:site_name" content="Velixohub">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Velixohub" href="rss.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Email Subject Line Tester", "description": "Free email subject line tester. Check length, spammy words, capital letters and punctuation, and get simple tips to improve open rates. Runs in your browser.", "url": "https://velixohub.in/email-subject-line-tester.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Velixohub"}}</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6Z5ZVXF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></a>
+<nav><a href="index.html#guides">Guides</a><a href="tools.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+<div class="narrow"><div class="crumbs"><a href="index.html">Home</a> &rsaquo; <a href="tools.html">Free Tools</a> &rsaquo; Marketing</div>
+<article class="art"><span class="tag">Marketing &middot; Free tool</span><h1>Email Subject Line Tester</h1>
+<p class="lead2">Type a subject line to see a simple score and practical tips. This is a rule-of-thumb check of common problems, not a prediction of open rates.</p>
+<div class="tool">
+<label class="lbl" for="sj">Subject line</label><input id="sj" placeholder="e.g. Your invoice 1042 is due on Friday" maxlength="200">
+<div class="stats2"><div><b id="sc">0</b>Score / 100</div><div><b id="ln">0</b>Characters</div><div><b id="wd">0</b>Words</div></div>
+<h2 class="mini">What we found</h2><ul id="tips" class="tips"><li>Type a subject line to begin.</li></ul>
+</div>
+<div class="prose"><h2>What makes a subject line work</h2>
+<p>A subject line has one job: help the right person decide to open the email. Clear and specific usually beats clever. Say what is inside, include a detail such as a date or an amount if it is relevant, and be honest. Misleading subject lines may get a click once but cost you trust and can lead to unsubscribes and spam reports.</p>
+<h2>About the score</h2>
+<p>The score checks six common rules of thumb: length, capital letters, spammy words, punctuation, specificity and word count. It cannot know your audience, so treat it as a quick proofread rather than a guarantee. If you can, send two versions to a small part of your list and compare the open rates.</p>
+<p>Your subject line is checked in your browser and is not stored.</p></div>
+<p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.</p>
+<div class="related"><h2>Related guides</h2><div class="grid"><article class='card'><span class='tag'>Guide</span><h3><a href='ai-customer-emails-small-business.html'>Use AI to Answer Customer Emails Faster</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='ai-newsletter-writing-workflow.html'>An AI Workflow for Writing Newsletters</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='ai-write-better-emails-faster.html'>Write Clear Work Emails Faster with AI</a></h3></article></div></div>
+</article></div>
+<script>
+
+const $=id=>document.getElementById(id);
+const spam=["free","winner","act now","urgent","guarantee","guaranteed","click here","buy now","limited time","100%","cash","earn money","no obligation","risk-free","congratulations","!!!"];
+function run(){
+ const s=$("sj").value.trim();const tips=[];let sc=0;
+ const words=s?s.split(/\s+/).length:0;
+ $("ln").textContent=s.length;$("wd").textContent=words;
+ if(!s){$("sc").textContent=0;$("tips").innerHTML="<li>Type a subject line to begin.</li>";return}
+ const add=(ok,good,bad,pts)=>{if(ok){sc+=pts;tips.push("<li class='g'>"+good+"</li>")}else tips.push("<li class='b'>"+bad+"</li>")};
+ add(s.length>=25&&s.length<=60,"Length is in a good range (25 to 60 characters), so it is less likely to be cut off on phones.",s.length<25?"A bit short. Add a few words so the reader knows what is inside.":"Long subject lines get cut off on mobile. Try to stay under 60 characters.",25);
+ const letters=s.replace(/[^A-Za-z]/g,"");const caps=letters.length?s.replace(/[^A-Z]/g,"").length/letters.length:0;
+ add(caps<0.5||letters.length<6,"Capital letters look normal.","Too many capital letters can look like shouting and may trigger spam filters.",20);
+ const low=s.toLowerCase();const hit=spam.filter(w=>low.includes(w));
+ add(hit.length===0,"No common spam trigger words found.","Spam-style words found: "+hit.join(", ")+". Consider plainer wording.",25);
+ add((s.match(/[!?]/g)||[]).length<=1,"Punctuation is under control.","Several exclamation or question marks can look spammy. Use at most one.",10);
+ add(/\d/.test(s)||/\?$/.test(s)||/\b(your|you)\b/i.test(low),"Includes a number, a question or direct address, which often helps it feel specific.","Try adding a specific detail such as a number, a date or the word 'you'.",10);
+ add(words>=4&&words<=10,"Word count is in a readable range.","Aim for roughly 4 to 10 words.",10);
+ $("sc").textContent=sc;$("tips").innerHTML=tips.join("");}
+$("sj").addEventListener("input",run);run();
+
+</script>
+<footer class="bot"><div class="wrap"><div class="cols">
+<div><div class="brand" style="margin-bottom:10px"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></div><p style="margin:0;max-width:340px">Practical AI guides and free tools for small businesses and freelancers. Clear steps, honest limits, no hype.</p></div>
+<div><h4>Explore</h4><a href="index.html#guides">All guides</a><a href="tools.html">Free tools</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+<div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a></div>
+</div><div class="copy">&copy; 2026 Velixohub. All rights reserved.</div></div></footer>
+</body></html>

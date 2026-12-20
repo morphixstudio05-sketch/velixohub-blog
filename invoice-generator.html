@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Invoice Generator: Create and Print an Invoice | Velixohub</title>
+<meta name="description" content="Free simple invoice generator. Add your details, line items and tax, then print or save as PDF. No sign-up and nothing is uploaded.">
+<link rel="canonical" href="https://velixohub.in/invoice-generator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6e4f'/%3E%3Cpath d='M16 18l16 30 16-30' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b6e4f">
+<meta property="og:type" content="website"><meta property="og:title" content="Free Invoice Generator: Create and Print an Invoice | Velixohub">
+<meta property="og:description" content="Free simple invoice generator. Add your details, line items and tax, then print or save as PDF. No sign-up and nothing is uploaded."><meta property="og:url" content="https://velixohub.in/invoice-generator.html"><meta property="og:site_name" content="Velixohub">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Velixohub" href="rss.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Simple Invoice Generator", "description": "Free simple invoice generator. Add your details, line items and tax, then print or save as PDF. No sign-up and nothing is uploaded.", "url": "https://velixohub.in/invoice-generator.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Velixohub"}}</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6Z5ZVXF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></a>
+<nav><a href="index.html#guides">Guides</a><a href="tools.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+<div class="narrow"><div class="crumbs"><a href="index.html">Home</a> &rsaquo; <a href="tools.html">Free Tools</a> &rsaquo; Finance</div>
+<article class="art"><span class="tag">Finance &middot; Free tool</span><h1>Simple Invoice Generator</h1>
+<p class="lead2">Fill in the form, add your line items, then use Print / Save as PDF. The invoice is built in your browser and never sent anywhere.</p>
+<div class="tool">
+<div class="two noprint">
+<div><label class="lbl" for="from">From (your business)</label><textarea id="from" rows="3" placeholder="Your name or business&#10;Address&#10;Email"></textarea>
+<label class="lbl" for="to">Bill to (client)</label><textarea id="to" rows="3" placeholder="Client name&#10;Address"></textarea></div>
+<div><label class="lbl" for="no">Invoice number</label><input id="no" value="1001">
+<label class="lbl" for="dt">Invoice date</label><input id="dt" type="date">
+<label class="lbl" for="du">Due date</label><input id="du" type="date">
+<label class="lbl" for="cur">Currency symbol</label><input id="cur" value="$" maxlength="4">
+<label class="lbl" for="tx">Tax / VAT / GST (%)</label><input id="tx" type="number" min="0" step="any" value="0"></div>
+</div>
+<h2 class="mini noprint">Line items</h2>
+<div id="items"></div>
+<button class="btn2 noprint" id="add" type="button">+ Add item</button>
+<label class="lbl noprint" for="nt">Notes / payment details</label><textarea class="noprint" id="nt" rows="3" placeholder="Bank details, payment link, thank-you note"></textarea>
+<div class="inv" id="inv"><h2>INVOICE <span id="p_no"></span></h2>
+<div class="invtop"><div><b>From</b><pre id="p_from"></pre></div><div><b>Bill to</b><pre id="p_to"></pre></div><div><b>Date</b><div id="p_dt"></div><b>Due</b><div id="p_du"></div></div></div>
+<table><thead><tr><th>Description</th><th class="r">Qty</th><th class="r">Price</th><th class="r">Amount</th></tr></thead><tbody id="p_rows"></tbody></table>
+<div class="tot"><div>Subtotal <b id="p_sub"></b></div><div>Tax <b id="p_tax"></b></div><div class="g">Total <b id="p_tot"></b></div></div>
+<pre id="p_nt" class="pn"></pre></div>
+<button class="btn2 noprint" id="print" type="button">Print / Save as PDF</button>
+</div>
+<div class="prose"><h2>What a clear invoice should include</h2>
+<p>A good invoice makes it easy to pay you on time. Include your name and contact details, the client's name, a unique invoice number, the issue date and due date, a clear description of each item with quantity and price, any tax, the total, and how to pay. Keep numbers sequential so you and your client can find each one later.</p>
+<h2>How to save it as a PDF</h2>
+<p>Press Print / Save as PDF and choose "Save as PDF" as the printer in your browser's print window. The page is styled so only the invoice prints, without the form or the site menu.</p>
+<p>This tool makes a simple, general invoice. Legal requirements such as tax numbers or specific wording differ by country, so check what applies to you. Nothing you type is uploaded or stored.</p></div>
+<p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.</p>
+<div class="related"><h2>Related guides</h2><div class="grid"><article class='card'><span class='tag'>Guide</span><h3><a href='polite-payment-reminder-templates.html'>Polite Payment Reminder Templates</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='ai-onboarding-new-client-checklist.html'>A New-Client Onboarding Checklist</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='ai-prompts-freelancer-proposals.html'>AI Prompts for Freelancer Proposals</a></h3></article></div></div>
+</article></div>
+<script>
+
+const $=id=>document.getElementById(id);
+const items=$("items");
+function row(d="",q=1,p=0){const r=document.createElement("div");r.className="irow noprint";
+ r.innerHTML="<input class='d' placeholder='Description' value=''><input class='q' type='number' min='0' step='any' value='1'><input class='p' type='number' min='0' step='any' value='0'><button type='button' class='x' aria-label='Remove'>&times;</button>";
+ r.querySelector(".d").value=d;r.querySelector(".q").value=q;r.querySelector(".p").value=p;
+ r.querySelector(".x").onclick=()=>{r.remove();run()};r.addEventListener("input",run);items.appendChild(r);}
+const money=(n,c)=>c+(Math.round(n*100)/100).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+function run(){
+ const c=$("cur").value||"";let sub=0;const rows=[];
+ items.querySelectorAll(".irow").forEach(r=>{const d=r.querySelector(".d").value,q=+r.querySelector(".q").value,p=+r.querySelector(".p").value;
+  if(!d&&!q&&!p)return;const a=q*p;sub+=a;rows.push([d,q,p,a]);});
+ const tax=sub*(+$("tx").value||0)/100;
+ const tb=$("p_rows");tb.textContent="";
+ rows.forEach(([d,q,p,a])=>{const tr=document.createElement("tr");
+  [d,q,money(p,c),money(a,c)].forEach((v,i)=>{const td=document.createElement("td");td.textContent=v;if(i)td.className="r";tr.appendChild(td)});tb.appendChild(tr)});
+ $("p_no").textContent="#"+$("no").value;
+ $("p_from").textContent=$("from").value;$("p_to").textContent=$("to").value;
+ $("p_dt").textContent=$("dt").value||"-";$("p_du").textContent=$("du").value||"-";
+ $("p_sub").textContent=money(sub,c);$("p_tax").textContent=money(tax,c);$("p_tot").textContent=money(sub+tax,c);
+ $("p_nt").textContent=$("nt").value;}
+$("add").onclick=()=>{row();};
+$("print").onclick=()=>window.print();
+document.querySelectorAll("textarea,input").forEach(i=>i.addEventListener("input",run));
+$("dt").value=new Date().toISOString().slice(0,10);
+row("Service or product",1,100);run();
+
+</script>
+<footer class="bot"><div class="wrap"><div class="cols">
+<div><div class="brand" style="margin-bottom:10px"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></div><p style="margin:0;max-width:340px">Practical AI guides and free tools for small businesses and freelancers. Clear steps, honest limits, no hype.</p></div>
+<div><h4>Explore</h4><a href="index.html#guides">All guides</a><a href="tools.html">Free tools</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+<div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a></div>
+</div><div class="copy">&copy; 2026 Velixohub. All rights reserved.</div></div></footer>
+</body></html>

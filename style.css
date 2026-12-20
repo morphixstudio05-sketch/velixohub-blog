@@ -66,3 +66,49 @@ footer.bot a:hover{color:var(--ac)}
 .copy{border-top:1px solid var(--line);margin-top:26px;padding-top:16px;font-size:13px}
 @media(max-width:720px){footer.bot .cols{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---- free tools ---- */
+.lead2{font-size:19px;color:var(--mut);margin:0 0 22px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--sh);margin:0 0 30px}
+.tool .lbl{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
+.tool input,.tool textarea,.tool select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
+.tool input:focus,.tool textarea:focus,.tool select:focus{outline:2px solid var(--ac);outline-offset:1px}
+.tool textarea{resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:720px){.two{grid-template-columns:1fr}}
+.stats2{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px;margin:20px 0 6px}
+.stats2 div{background:var(--ac2);border-radius:12px;padding:12px 14px;font-size:13px;color:var(--mut)}
+.stats2 b{display:block;font-size:24px;color:var(--ac);line-height:1.2}
+h2.mini{font-size:17px;margin:22px 0 8px}
+.kw{display:flex;gap:8px;flex-wrap:wrap;color:var(--mut)}
+.pill{background:var(--ac2);color:var(--ink);padding:4px 12px;border-radius:999px;font-size:14px}
+.pill b{color:var(--ac)}
+.btn2{background:var(--ac);color:#fff;border:0;border-radius:999px;padding:11px 22px;font:inherit;font-weight:700;cursor:pointer;margin:14px 0 0}
+.btn2:hover{opacity:.9}
+.okmsg{color:var(--ac);font-weight:600;margin-left:8px}
+.outbox{white-space:pre-wrap;word-wrap:break-word;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;font:inherit;font-size:15.5px;line-height:1.6;margin:0}
+.tips{list-style:none;padding:0;margin:14px 0 0}
+.tips li{padding:8px 12px 8px 34px;margin:6px 0;border-radius:10px;background:var(--bg);position:relative;font-size:15.5px}
+.tips li.g::before{content:"\2713";position:absolute;left:12px;color:var(--ac);font-weight:800}
+.tips li.b::before{content:"!";position:absolute;left:14px;color:#c2410c;font-weight:800}
+.irow{display:grid;grid-template-columns:1fr 80px 100px 38px;gap:8px;margin:8px 0}
+.irow .x{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;font-size:20px;cursor:pointer}
+.inv{margin:26px 0 0;padding:22px;border:1px dashed var(--line);border-radius:12px;background:var(--card)}
+.inv h2{margin:0 0 12px;font-size:24px}
+.invtop{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;font-size:14px}
+.invtop pre,.pn{white-space:pre-wrap;font:inherit;margin:4px 0 0}
+.inv table{width:100%;border-collapse:collapse;margin:18px 0 10px;font-size:15px}
+.inv th,.inv td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
+.inv .r{text-align:right}
+.tot{text-align:right;font-size:15px;line-height:1.9}
+.tot .g{font-size:19px;color:var(--ac)}
+@media(max-width:560px){.invtop{grid-template-columns:1fr}.irow{grid-template-columns:1fr 60px 80px 36px}}
+@media print{
+ header.top,footer.bot,.crumbs,.noprint,.prose,.note,.related,.tag,h1,.lead2,.hero,.btn2{display:none!important}
+ body{background:#fff;color:#000}
+ .tool{border:0;box-shadow:none;padding:0}
+ .inv{border:0;padding:0}
+}
+.brand{flex-shrink:0}
+nav a{white-space:nowrap}
+@media(max-width:480px){header.top .wrap{padding:0 14px}nav a{margin-left:11px;font-size:14px}.brand{font-size:19px}}
