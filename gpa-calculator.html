@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free College GPA Calculator (4.0 Scale) | Velixohub</title>
+<meta name="description" content="Free GPA calculator on a 4.0 scale. Add your courses, credits and letter grades to get your semester GPA, and optionally your new cumulative GPA.">
+<link rel="canonical" href="https://velixohub.in/gpa-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6e4f'/%3E%3Cpath d='M16 18l16 30 16-30' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0b6e4f">
+<meta property="og:type" content="website"><meta property="og:title" content="Free College GPA Calculator (4.0 Scale) | Velixohub">
+<meta property="og:description" content="Free GPA calculator on a 4.0 scale. Add your courses, credits and letter grades to get your semester GPA, and optionally your new cumulative GPA."><meta property="og:url" content="https://velixohub.in/gpa-calculator.html"><meta property="og:site_name" content="Velixohub">
+<meta property="og:image" content="https://velixohub.in/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Velixohub: practical AI guides for small businesses and freelancers">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://velixohub.in/og-image.png">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Velixohub" href="rss.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "GPA Calculator", "description": "Free GPA calculator on a 4.0 scale. Add your courses, credits and letter grades to get your semester GPA, and optionally your new cumulative GPA.", "url": "https://velixohub.in/gpa-calculator.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Velixohub"}}</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6Z5ZVXF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script src="/webmcp.js" defer></script>
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></a>
+<nav><a href="index.html#guides">Guides</a><a href="tools.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+<div class="narrow"><div class="crumbs"><a href="index.html">Home</a> &rsaquo; <a href="tools.html">Free Tools</a> &rsaquo; Education</div>
+<article class="art"><span class="tag">Education &middot; Free tool</span><h1>GPA Calculator</h1>
+<p class="lead2">Add each course with its credits and grade. Optionally enter your current GPA and credits to see your new cumulative GPA. Uses a standard 4.0 scale.</p>
+<div class="tool">
+<div id="rows"></div><button class="btn2" type="button" id="add">Add course</button>
+<div class="two"><div><label class="lbl" for="cg">Current cumulative GPA (optional)</label><input id="cg" type="number" min="0" max="4" step="any"></div>
+<div><label class="lbl" for="cc">Credits completed so far (optional)</label><input id="cc" type="number" min="0" step="any"></div></div>
+<div class="stats2"><div><b id="sg">0.00</b>Semester GPA</div><div><b id="sc">0</b>Semester credits</div><div><b id="cu">-</b>New cumulative GPA</div></div>
+</div>
+<div class="prose"><h2>How GPA is calculated</h2>
+<p>Each letter grade maps to grade points. Multiply the points by the course credits, add them all up, and divide by total credits. This tool uses the common 4.0 scale: A = 4.0, A- = 3.7, B+ = 3.3, B = 3.0 and so on down to F = 0.</p>
+<h2>Worked example</h2>
+<p>A (3 credits), B+ (3), B (4) and A- (2): points are 12 + 9.9 + 12 + 7.4 = 41.3 over 12 credits, a semester GPA of 3.44.</p>
+<h2>Cumulative GPA</h2>
+<p>Enter your current GPA and completed credits to combine them with this semester: (current GPA x completed credits + new points) / (completed + new credits).</p>
+<h2>Important limits</h2>
+<p>Schools differ. Some use plus/minus grades differently, weight honours courses, or treat repeated courses in their own way. Your official GPA comes from your school, so use this as an estimate. Nothing you enter is stored.</p></div>
+<p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.</p>
+<div class="related"><h2>Related guides</h2><div class="grid"><article class='card'><span class='tag'>Guide</span><h3><a href='how-to-calculate-freelance-hourly-rate.html'>How to Calculate Your Freelance Hourly Rate</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='profit-margin-vs-markup-small-business.html'>Profit Margin vs Markup for Small Business</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='calculate-freelance-project-profit-before-accepting.html'>Calculate Project Profit Before Accepting a Client</a></h3></article></div></div>
+</article></div>
+<script>
+const $=id=>document.getElementById(id);
+const f=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):"-";
+const G=[["A",4],["A-",3.7],["B+",3.3],["B",3],["B-",2.7],["C+",2.3],["C",2],["C-",1.7],["D+",1.3],["D",1],["D-",0.7],["F",0]];
+function addRow(c,g){const d=document.createElement("div");d.className="two";d.style.marginBottom="8px";
+d.innerHTML='<input type="text" placeholder="Course name (optional)" aria-label="Course name"><div class="two" style="gap:8px"><input type="number" min="0" step="any" value="'+c+'" aria-label="Credits"><select aria-label="Grade">'+G.map(x=>'<option value="'+x[1]+'"'+(x[0]===g?' selected':'')+'>'+x[0]+'</option>').join("")+'</select></div>';
+d.querySelectorAll("input,select").forEach(i=>i.addEventListener("input",calc));$("rows").appendChild(d);}
+function calc(){let pts=0,cr=0;document.querySelectorAll("#rows > .two").forEach(r=>{const c=+r.querySelector('input[type=number]').value,g=+r.querySelector("select").value;if(c>0){pts+=c*g;cr+=c;}});
+$("sg").textContent=cr?(pts/cr).toFixed(2):"0.00";$("sc").textContent=cr;
+const cg=parseFloat($("cg").value),cc=parseFloat($("cc").value);
+$("cu").textContent=(isFinite(cg)&&isFinite(cc)&&cc+cr>0)?((cg*cc+pts)/(cc+cr)).toFixed(2):"-";}
+$("add").addEventListener("click",()=>{addRow(3,"A");calc();});
+["cg","cc"].forEach(i=>$(i).addEventListener("input",calc));
+addRow(3,"A");addRow(3,"B+");addRow(4,"B");addRow(2,"A-");calc();
+</script>
+<footer class="bot"><div class="wrap"><div class="cols">
+<div><div class="brand" style="margin-bottom:10px"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></div><p style="margin:0;max-width:340px">Practical AI guides and free tools for small businesses and freelancers. Clear steps, honest limits, no hype.</p></div>
+<div><h4>Explore</h4><a href="index.html#guides">All guides</a><a href="tools.html">Free tools</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+<div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a></div>
+</div><div class="copy">&copy; 2026 Velixohub. All rights reserved.</div></div></footer>
+</body></html>
