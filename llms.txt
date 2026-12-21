@@ -1,0 +1,78 @@
+# Velixohub
+
+> Velixohub publishes clear, honest how-to guides and free browser tools that help small businesses and freelancers use AI for everyday work: emails, proposals, invoices, pricing, planning and customer support.
+
+All guides are free to read. Guides explain a method step by step, include templates or worked examples, and point out where AI should not replace human judgment.
+
+## Freelancing: invoices, pricing and getting paid
+
+- [Freelance Payment Follow-Up Emails](https://velixohub.in/freelance-payment-follow-up-email-templates.html): Follow-up schedule and four email templates for chasing invoices before and after the due date.
+- [What to Include on a Freelance Invoice](https://velixohub.in/what-to-include-on-a-freelance-invoice.html): Checklist of ten items every freelance invoice needs, plus common mistakes.
+- [How to Create a Freelance Invoice](https://velixohub.in/how-to-create-freelance-invoice.html): Step-by-step invoice creation with a plain-text template and worked example.
+- [How to Calculate Your Freelance Hourly Rate](https://velixohub.in/how-to-calculate-freelance-hourly-rate.html): Five-step formula from income goal, costs, taxes and billable hours.
+- [How to Write a Freelance Proposal for a Small Business](https://velixohub.in/how-to-write-freelance-proposal-small-business.html): Seven-part proposal structure with example and checklist.
+- [Polite Payment Reminder Emails](https://velixohub.in/polite-payment-reminder-templates.html): Four short templates for late invoices.
+- [How Freelancers Can Use AI to Think Through Pricing](https://velixohub.in/ai-pricing-your-services-freelancers.html): Use AI to organize costs and test pricing ideas.
+- [7 AI Prompts for Client Proposals](https://velixohub.in/ai-prompts-freelancer-proposals.html): Prompts for clearer, more persuasive proposals.
+- [How Freelancers Can Use AI to Research Potential Clients](https://velixohub.in/ai-research-clients-freelancers.html): Research prospects and draft personal outreach.
+- [New Client Onboarding Checklist with AI](https://velixohub.in/ai-onboarding-new-client-checklist.html): A repeatable onboarding checklist.
+
+## Small business operations
+
+- [Profit Margin vs Markup](https://velixohub.in/profit-margin-vs-markup-small-business.html): Formulas and a worked pricing example.
+- [AI vs Manual Work: What to Automate First](https://velixohub.in/what-to-automate-first.html): Scoring method for choosing tasks to hand to AI.
+- [Simple Business Plan Outline with AI](https://velixohub.in/ai-business-plan-outline.html): One-page plan outline using AI as a planning partner.
+- [Standard Operating Procedures (SOPs) with AI](https://velixohub.in/ai-standard-operating-procedures.html): Turn know-how into written procedures.
+- [Compare Vendor Quotes and Contracts with AI](https://velixohub.in/ai-compare-vendor-quotes.html): Organize quotes side by side; legal decisions stay with qualified people.
+- [30-Minute End-of-Month Business Review](https://velixohub.in/ai-end-of-month-business-review.html): Monthly routine for sales, costs and goals.
+- [Weekly AI Routine for Solo Business Owners](https://velixohub.in/solo-owner-weekly-ai-routine.html): A 60-minute weekly planning and follow-up routine.
+- [Simple AI Use Policy for a Small Team](https://velixohub.in/small-team-ai-use-policy.html): One-page policy template.
+- [Clear Job Descriptions with AI](https://velixohub.in/ai-job-descriptions-small-teams.html): Draft and edit an honest job post.
+- [Spreadsheet Formulas with AI](https://velixohub.in/ai-spreadsheet-formulas-explained.html): Get and test formulas from plain-English requests.
+- [Organize Files and Notes with AI](https://velixohub.in/ai-organize-files-and-notes.html): Naming and sorting system with AI as a helper.
+
+## Customers, marketing and writing
+
+- [Answer Customer Emails Faster with AI](https://velixohub.in/ai-customer-emails-small-business.html): Safe workflow for drafting replies.
+- [Write Clear Work Emails Faster with AI](https://velixohub.in/ai-write-better-emails-faster.html): Draft short emails, then edit them to sound like you.
+- [Reply to Customer Reviews with AI](https://velixohub.in/ai-reply-to-customer-reviews.html): Answer positive and negative reviews.
+- [Build a Helpful FAQ Page with AI](https://velixohub.in/ai-faq-page-customer-support.html): Turn real customer questions into an FAQ.
+- [Better Customer Survey Questions with AI](https://velixohub.in/ai-customer-survey-questions.html): Short surveys and reading results honestly.
+- [Plan a Month of Social Media Posts with AI](https://velixohub.in/ai-social-media-content-calendar.html): 30-day content calendar.
+- [Newsletter Writing Workflow with AI](https://velixohub.in/ai-newsletter-writing-workflow.html): Plan and polish a newsletter in under an hour.
+- [Outline a Blog Post with AI](https://velixohub.in/ai-blog-post-outline-method.html): Outline fast, write in your own words.
+- [Product Descriptions That Do Not Sound Generic](https://velixohub.in/ai-product-descriptions-not-generic.html): Specific, honest product copy.
+- [Translate Business Content with AI Carefully](https://velixohub.in/ai-translate-business-content-carefully.html): When AI translation is safe and how to check it.
+- [Turn Meeting Notes into Action Items](https://velixohub.in/ai-meeting-notes-action-items.html): Tasks, owners and deadlines from messy notes.
+
+## Using AI safely and well
+
+- [How to Write Better AI Prompts](https://velixohub.in/better-ai-prompts-five-part-formula.html): A five-part prompt formula.
+- [How to Fact-Check AI Answers](https://velixohub.in/how-to-fact-check-ai-answers.html): Five quick checks.
+- [What You Should Never Paste into an AI Tool](https://velixohub.in/what-not-to-paste-into-ai-tools.html): Privacy checklist.
+- [Checklist for Choosing an AI Tool](https://velixohub.in/checklist-choosing-ai-tool-business.html): Ten questions before you rely on a tool.
+- [Seven Common AI Mistakes Small Businesses Make](https://velixohub.in/common-ai-mistakes-small-businesses.html)
+- [Use AI to Learn a New Skill Faster](https://velixohub.in/ai-learn-new-skill-study-plan.html): Build a realistic learning plan.
+- [Improve Your Resume and Cover Letter, Honestly](https://velixohub.in/ai-resume-cover-letter-honest-tips.html)
+
+## Free tools
+
+- [All tools](https://velixohub.in/tools.html)
+- [Invoice generator](https://velixohub.in/invoice-generator.html)
+- [Freelance hourly rate calculator](https://velixohub.in/freelance-hourly-rate-calculator.html)
+- [Profit margin calculator](https://velixohub.in/profit-margin-calculator.html)
+- [Payment reminder generator](https://velixohub.in/payment-reminder-generator.html)
+- [AI prompt builder](https://velixohub.in/ai-prompt-builder.html)
+- [AI image prompt builder](https://velixohub.in/ai-image-prompt-builder.html)
+- [Free AI image generator](https://velixohub.in/free-ai-image-generator.html)
+- [Email subject line tester](https://velixohub.in/email-subject-line-tester.html)
+- [Readability checker](https://velixohub.in/readability-checker.html)
+- [Word counter](https://velixohub.in/word-counter.html)
+
+## Optional
+
+- [About](https://velixohub.in/about.html)
+- [Contact](https://velixohub.in/contact.html)
+- [Privacy policy](https://velixohub.in/privacy.html)
+- [Terms](https://velixohub.in/terms.html)
+- [Disclaimer](https://velixohub.in/disclaimer.html)
