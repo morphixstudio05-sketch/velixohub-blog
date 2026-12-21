@@ -1,4 +1,7 @@
+# Content Signals (https://contentsignals.org): how this content may be used
+# search: search indexing and results; ai-input: AI answers and grounding; ai-train: model training
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # AI search and assistant crawlers are welcome
