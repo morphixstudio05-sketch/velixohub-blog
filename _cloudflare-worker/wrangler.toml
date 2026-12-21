@@ -1,0 +1,9 @@
+name = "velixohub-edge"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+workers_dev = false
+
+routes = [
+  { pattern = "velixohub.in/*", zone_name = "velixohub.in" },
+  { pattern = "www.velixohub.in/*", zone_name = "velixohub.in" }
+]
