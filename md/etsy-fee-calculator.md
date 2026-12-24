@@ -50,7 +50,7 @@ Marketplace fees and rules change, and they can differ by country and account. T
 
 ## Using it to set prices
 
-Try a few prices and watch the margin. If the margin is thin, raise the price, cut a cost or charge for shipping. For pricing theory see our guide to [profit margin vs markup](https://velixohub.in/profit-margin-vs-markup-small-business.html).
+Try a few prices and watch the margin. If the margin is thin, raise the price, cut a cost or charge for shipping. For pricing theory see our guide to [profit margin vs markup](https://velixohub.in/profit-margin-vs-markup-small-business.html). For embroidered items, start with the [Embroidery Pricing Calculator](https://velixohub.in/embroidery-pricing-calculator.html).
 
 ## FAQ
 
