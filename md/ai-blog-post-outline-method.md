@@ -6,33 +6,67 @@ Marketing
 # A Simple Method for Outlining a Blog Post with AI
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 2 min read
+Updated December 2026 · 3 min read
 
-The hardest part of writing is knowing what to say next. An outline solves that. AI can speed up the outline, but your knowledge makes the post worth reading.
+Most weak blog posts were weak before the first sentence. They tried to cover a whole subject for everybody. A good outline fixes that in 20 minutes. AI can speed it up, as long as the useful parts come from you.
 
-## 1. Pick one reader and one question
+## 1. One reader, one question
 
-Example: "How can a small bakery reply to online reviews?" A narrow question gives a focused article.
+> **Too wide:** "Everything about lawn care"  
+> **Good:** "Why does my new grass turn yellow after two weeks?"
 
-## 2. Ask for an outline
+The best questions come from your inbox, your phone calls and your counter. If three customers asked it, more people are typing it into a search engine.
 
-**Prompt:** "Create an outline for a blog post answering this question: [question]. Reader: [who]. Include 5 headings and one practical example under each."
+## 2. See what is already out there
 
-## 3. Replace generic parts with your experience
+Search for the question and open the first five results. Write down what they all say, what they leave out and what is wrong in your experience. The gap is your article. Do not copy their structure, or you will have written the sixth version of the same page.
 
-Add real examples, mistakes you made and numbers you know. This is what search engines and readers value most.
+## 3. Empty your own head first
 
-## 4. Write each section yourself
+Before you open an AI tool, spend five minutes on these:
 
-Use AI only to tighten sentences or suggest a better heading afterwards.
+- The short answer, in two sentences
+- A mistake you see often
+- A real case, without the customer's name
+- A number you know from your work, such as a price, a time or a size
+- When your advice does not apply
 
-## 5. Check facts and links
+## 4. Ask for the outline
 
-Verify every claim, and cite your sources if you use statistics.
+> **Prompt:** "Outline a blog post that answers: [question]. Reader: [who, and what they already know]. Put the short answer first. Use my notes for the main points and do not add facts. Suggest five to seven headings, and mark any place where I need an example, a number or a photo. My notes: [paste]"
 
-## 6. Edit for clarity
+## An outline that is ready to write
 
-Cut anything that does not help the reader. Shorter and clearer wins.
+> **Why does my new grass turn yellow after two weeks?**  
+>   
+> **Short answer:** often a watering problem, but it can also be low nutrients or soil pH. Check the water first, then test the soil.  
+> **1. Check the water first:** push a screwdriver into the soil [photo]  
+> **2. If the soil is soaked:** what to change this week  
+> **3. If the soil is not soaked:** see if it is too dry, then test the soil before you add fertilizer [cost of a soil test here]  
+> **4. The mistake we see most:** watering every evening [customer story]  
+> **5. When it is something else:** disease, dogs, buried rubble  
+> **6. When to call someone,** and what it costs here
+
+Each heading tells you something. "Introduction", "Benefits" and "Conclusion" do not. If you read only the headings, you should already understand the answer.
+
+## 5. Cut before you write
+
+Ask of each section: "Would this reader miss it?" If not, take it out. If two sections say the same thing, join them. An idea that belongs to a different question goes on your list for the next post.
+
+## 6. Write it in your own order
+
+Start with the section you know best, not the opening. Write it the way you would explain it to a customer. Then use AI for small jobs: "Make this paragraph shorter" or "Which sentence is unclear?"
+
+## 7. Check it
+
+1. Does the answer appear in the first few lines?
+2. Is every fact true, with a link to the source where it matters?
+3. Is there at least one thing here that the other five pages do not have?
+4. Does the title promise exactly what the post delivers?
+
+## How long should it be?
+
+As long as the answer needs. A clear 500 words is better than 1,500 with filler. See [how many words a blog post should have](https://velixohub.in/how-many-words-should-a-blog-post-have.html). The [Word Counter](https://velixohub.in/word-counter.html) shows the count and the reading time.
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
 

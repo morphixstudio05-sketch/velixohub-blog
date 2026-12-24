@@ -6,35 +6,76 @@ Safety & Privacy
 # How to Fact-Check AI Answers: Five Quick Checks
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 2 min read
+Updated December 2026 · 3 min read
 
-AI tools are fast, but they sometimes state wrong facts with great confidence. Before you rely on an answer, run these five checks.
+AI can be wrong and sound completely sure. The tone tells you nothing, so you need a routine. These five checks take a few minutes and catch the mistakes that cost the most.
 
-## 1. Check names, numbers and dates
+## First, decide how much checking it needs
 
-These are the details most often wrong. Verify any statistic, price, law, date or quote with an original source.
+- **Low:** ideas, headlines, rewording your own text. Read it once.
+- **Medium:** facts in a blog post, a product comparison, a formula. Check each fact.
+- **High:** tax, law, health, safety, contracts, large amounts of money. Use the official source, and ask a professional before you act.
 
-## 2. Ask for sources, then open them
+## Check 1: Mark everything that could be wrong
 
-You can ask the assistant where a claim comes from. Then actually visit the source. Sometimes links or titles are invented or do not say what the assistant claims.
+Go through the answer and underline each name, number, date, price, quote, law and link. Those are the parts to verify. Also mark any sentence that says what you can, must or cannot do, even if it has no numbers.
 
-## 3. Compare with a second source
+## Check 2: Open the source
 
-Search for the same fact on an official website, a government page, or a trusted publication. Two independent sources agreeing is a good sign.
+If the assistant gives a source, open it. Do not stop when the page loads. Find the sentence that supports the claim. Links can be invented, and a real page may say something different.
 
-## 4. Look for missing context
+## Check 3: Go to whoever is responsible for the fact
 
-Is the answer true only in some countries, or only for a certain year? Rules, prices and tools change. Check that the answer applies to your location and date.
+- Federal tax: irs.gov
+- Pay and overtime: dol.gov and your state labor department
+- Advertising, email and online sales: ftc.gov
+- Population and business numbers: census.gov
+- Prices and product features: the company's own page
+- State rules: your state's official website, usually ending in .gov
 
-## 5. Test the advice on a small scale
+Two blogs that agree are not two sources if both copied the same article.
 
-If the answer affects money, health or legal matters, do not act on it alone. Talk to a qualified professional first.
+## Check 4: Ask "Where and when is this true?"
 
-**Rule of thumb:** The more costly a mistake would be, the more checking you need.
+Many wrong answers used to be right, or are right somewhere else. This is easy to miss because everything about the answer looks normal.
 
-## Make it a habit
+## Check 5: Do the math again
 
-Treat AI as a helpful assistant that drafts and suggests, not as an authority. You remain responsible for what you publish or send.
+Put the numbers into a calculator or spreadsheet. Check that parts add up to the total, and that a percentage uses the right starting number.
+
+## A real example
+
+> **The answer:** "A business must send you a 1099-NEC if it paid you $600 or more during the year."  
+>   
+> **Mark it:** 1099-NEC, $600, "must".  
+> **Go to the source:** the [IRS instructions](https://www.irs.gov/instructions/i1099mec) say $2,000 for payments made after 2025.  
+> **Where and when:** $600 was right for 2025 payments. It is wrong for 2026.  
+> **Check "must":** there are exceptions, such as payments by card and most payments to corporations.  
+> **Result:** do not use the sentence. Write the new amount, the year and the main exceptions.
+
+Nothing in the answer looked suspicious. Many older pages still say $600, and only the date gives it away. Our [guide to the W-9 and 1099-NEC](https://velixohub.in/w-9-and-1099-nec-for-freelancers.html) covers the change.
+
+## Prompts that make checking easier
+
+> "List every fact in your answer that I should verify, and tell me the best official source for each."  
+>   
+> "Which parts of this depend on the state or the year?"  
+>   
+> "What would make this answer wrong?"
+
+These help you know where to look. They do not replace looking. Asking "Are you sure?" is not a check, because the assistant may change a right answer or defend a wrong one.
+
+## Warning signs
+
+- A very exact statistic with no source, such as "73% of customers"
+- A quote from a famous person
+- A court case, study or book you cannot find anywhere else
+- "Recently" or "the latest", with no date
+- An answer that agrees with everything you said
+
+## If you cannot confirm it
+
+Leave it out, or say that you could not confirm it. A shorter article with true facts is better than a longer one with a mistake. If you already published something wrong, correct it and say what you changed.
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
 
