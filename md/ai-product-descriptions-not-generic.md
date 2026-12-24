@@ -29,7 +29,7 @@ Measure and weigh the item yourself. If you do not know something, leave it empt
 
 ## Step 2: Use a prompt with limits
 
-> **Prompt:** "Write a product description using only the facts below. First, one sentence on who it is for and what it helps with. Then 50 to 70 words of plain text. Then 4 bullet points with sizes and materials. Do not use these words: premium, stylish, perfect, ultimate, high quality. If a fact is missing, write [MISSING]. Facts: [paste]"
+> **Prompt:** "Write a product description using only the facts below. First, one sentence on who it is for and what it helps with. Then 30 to 50 words of plain text. Then 4 bullet points with sizes and materials. Do not use these words: premium, stylish, perfect, ultimate, high quality. If a fact is missing, write [MISSING]. Facts: [paste]"
 
 ## Example: before and after
 

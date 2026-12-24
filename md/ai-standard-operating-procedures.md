@@ -55,7 +55,7 @@ This is a made-up example for a small online shop.
 
 ## Step 4: Check it for made-up steps
 
-Read the SOP next to your notes. AI tools sometimes add a step that sounds sensible but is not how you work. In the example above, the 3:30 pm finish time was not in the notes. The owner must confirm it or remove it.
+Read the SOP next to your notes. AI tools sometimes add a step that sounds sensible but is not how you work. In the example above, the packing assistant, the 3:30 pm finish time, the second name check and putting parcels by the door were not in the notes. The owner must confirm each one or remove it.
 
 If a task involves safety, food, chemicals, tax or law, check it against the official rules or ask a qualified person. Do not rely on an AI draft for those.
 
