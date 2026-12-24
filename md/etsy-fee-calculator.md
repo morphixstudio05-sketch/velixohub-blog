@@ -56,7 +56,7 @@ Try a few prices and watch the margin. If the margin is thin, raise the price, c
 
 **Does this include taxes?** Income tax and self-employment tax are not included. Etsy collects and sends in sales tax for buyers in most US states, so it is not your income, but the processing fee is charged on it. Enter the sales tax to see that effect.
 
-**Is my data stored?** No. Everything runs in your browser.
+**Are my numbers stored?** No. Everything runs in your browser.
 
 Velixohub is not affiliated with Etsy. Etsy is a trademark of its owner.
 

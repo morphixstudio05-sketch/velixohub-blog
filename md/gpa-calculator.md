@@ -25,7 +25,7 @@ Enter your current GPA and completed credits to combine them with this semester:
 
 ## Important limits
 
-Schools differ. Some use plus/minus grades differently, weight honors or AP courses, or treat repeated courses in their own way. Your official GPA comes from your school, so use this as an estimate. Nothing you enter is stored.
+Schools differ. Some use plus/minus grades differently, weight honors or AP courses, or treat repeated courses in their own way. Your official GPA comes from your school, so use this as an estimate. The grades you enter are not stored.
 
 Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.
 

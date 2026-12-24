@@ -27,7 +27,7 @@ Target margin (%)
 
 Price equals cost divided by one minus the margin. For a cost of $40 and a 40% target margin, the price is 40 divided by 0.6, about $66.67. Remember that cost should include more than materials: add payment fees, packaging, shipping you absorb, and your own time.
 
-This calculator gives a quick estimate. Taxes, discounts and overhead vary, so check your real numbers with your accountant before setting final prices. Everything runs in your browser and nothing is stored.
+This calculator gives a quick estimate. Taxes, discounts and overhead vary, so check your real numbers with your accountant before setting final prices. The calculator runs in your browser and your numbers are not stored.
 
 Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.
 

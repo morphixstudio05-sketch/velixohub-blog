@@ -1,0 +1,17 @@
+# Separate from the velixohub-edge worker: this route is more specific, so it wins for /api/ratings only.
+name = "velixohub-ratings"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+workers_dev = false
+
+routes = [
+  { pattern = "velixohub.in/api/ratings/*", zone_name = "velixohub.in" }
+]
+
+[triggers]
+crons = ["5 0 * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "velixohub-ratings"
+database_id = "SET_AFTER_CREATING_THE_DATABASE"
