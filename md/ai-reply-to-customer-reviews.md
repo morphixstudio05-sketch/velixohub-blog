@@ -40,21 +40,21 @@ These are made-up examples. Change the details to match your business.
 
 **Happy customer.** Review: "Great haircut and no waiting."
 
-> "Thank you! We work hard to keep to appointment times, so it is good to hear you did not have to wait. See you next time. Asha"
+> "Thank you! We work hard to keep to appointment times, so it is good to hear you did not have to wait. See you next time. Amy"
 
 **Fair complaint.** Review: "Food was good but it came 50 minutes late."
 
-> "I am sorry your food took 50 minutes. That is too long. We are looking at what went wrong that evening. Please write to [email] so I can put this right with you. Asha"
+> "I am sorry your food took 50 minutes. That is too long. We are looking at what went wrong that evening. Please write to [email] so I can put this right with you. Amy"
 
 Only say you are looking into it if you really are.
 
 **Stars with no text.** Low rating, no words.
 
-> "Thank you for the feedback. I am sorry we did not meet your expectations. If you are willing to tell me what went wrong, please write to [email]. Asha"
+> "Thank you for the feedback. I am sorry we did not meet your expectations. If you are willing to tell me what went wrong, please write to [email]. Amy"
 
 **You cannot find this customer.**
 
-> "I take this seriously, but I cannot find a visit that matches this review. Please contact me at [email] with the date so I can look into it. Asha"
+> "I take this seriously, but I cannot find a visit that matches this review. Please contact me at [email] with the date so I can look into it. Amy"
 
 ## If a review looks fake or abusive
 

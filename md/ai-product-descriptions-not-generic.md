@@ -39,10 +39,10 @@ This is a made-up product, a cotton shopping bag.
 
 **Specific:**
 
-> "A strong cotton bag for a weekly food shop. It is 38 cm wide and 42 cm tall, with handles long enough to go over your shoulder. It folds flat, so you can keep it in a handbag or a drawer.  
+> "A strong cotton bag for your weekly grocery trip. It is 15 inches wide and 16.5 inches tall, with handles long enough to go over your shoulder. It folds flat, so you can keep it in a handbag or a drawer.  
 >   
 > - 100% cotton canvas  
-> - 38 x 42 cm, handles 65 cm  
+> - 15 x 16.5 inches, handles 25 inches  
 > - One inside pocket for keys  
 > - Machine wash cold. It may shrink a little in the first wash."
 
@@ -52,7 +52,7 @@ The second one is not clever writing. It answers the questions a buyer has: how 
 
 A feature is a fact. A buyer also wants to know why it matters. Ask "so what?" after each one:
 
-- Handles are 65 cm long. So what? It goes over your shoulder.
+- Handles are 25 inches long. So what? It goes over your shoulder.
 - One inside pocket. So what? You can find your keys.
 - Folds flat. So what? You can always have it with you.
 

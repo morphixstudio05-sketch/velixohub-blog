@@ -37,7 +37,7 @@ The questions at the end are often the most useful part. They show what you know
 
 This is a made-up example for a small online shop.
 
-**Rough notes:** "Print orders in the morning. Check the item and size because we sent wrong sizes before. Wrap, add thank-you card, label. Courier comes at 4. If out of stock tell Meera."
+**Rough notes:** "Print orders in the morning. Check the item and size because we sent wrong sizes before. Wrap, add thank-you card, label. Carrier comes at 4. If out of stock tell Megan."
 
 > **SOP: Pack daily orders**  
 > **Purpose:** Send the right item to every customer on the same day.  
@@ -46,16 +46,16 @@ This is a made-up example for a small online shop.
 >   
 > 1. Print all new orders.  
 > 2. Pick each item and match the name and size to the order sheet.  
-> 3. If an item is out of stock, stop and tell Meera before packing the rest of that order.  
+> 3. If an item is out of stock, stop and tell Megan before packing the rest of that order.  
 > 4. Wrap the item and add a thank-you card.  
 > 5. Stick on the label and check the name against the order sheet again.  
-> 6. Put all parcels by the door before the courier arrives at 4 pm.  
+> 6. Put all packages by the door before the carrier arrives at 4 pm.  
 >   
 > **Questions to answer:** What happens to orders that arrive after the morning print? Who packs when the assistant is away?
 
 ## Step 4: Check it for made-up steps
 
-Read the SOP next to your notes. AI tools sometimes add a step that sounds sensible but is not how you work. In the example above, the packing assistant, the 3:30 pm finish time, the second name check and putting parcels by the door were not in the notes. The owner must confirm each one or remove it.
+Read the SOP next to your notes. AI tools sometimes add a step that sounds sensible but is not how you work. In the example above, the packing assistant, the 3:30 pm finish time, the second name check and putting packages by the door were not in the notes. The owner must confirm each one or remove it.
 
 If a task involves safety, food, chemicals, tax or law, check it against the official rules or ask a qualified person. Do not rely on an AI draft for those.
 

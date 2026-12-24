@@ -41,12 +41,12 @@ Your school's handbook has the exact values. Use those if they are different.
 ## Example 2: plus and minus grades
 
 > English: A- (3.7) x 3 credits = 11.1  
-> Maths: B+ (3.3) x 4 credits = 13.2  
+> Math: B+ (3.3) x 4 credits = 13.2  
 > History: A (4.0) x 3 credits = 12.0  
 > Lab: B (3.0) x 1 credit = 3.0  
 > 39.3 quality points / 11 credits = **3.57 GPA**
 
-The one-credit lab barely moves the result. The four-credit maths course matters most, so that is where a better grade helps most.
+The one-credit lab barely moves the result. The four-credit math course matters most, so that is where a better grade helps most.
 
 ## Weighted and unweighted GPA
 
@@ -81,7 +81,7 @@ If the answer is above 4.0, the target is not possible in that time on an unweig
 
 ## Common questions
 
-**Can I turn my percentage or 10-point CGPA into a 4.0 GPA?** There is no single official formula. Universities and credential services use their own methods, so ask the place you are applying to before you convert it yourself.
+**Can I turn a percentage or a grade from another country into a 4.0 GPA?** There is no single official formula. Universities and credential services use their own methods, so ask the place you are applying to before you convert it yourself.
 
 **Which GPA is official?** The one on your transcript. Your own calculation is a check, not a replacement.
 

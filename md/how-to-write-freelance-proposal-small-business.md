@@ -18,7 +18,7 @@ Small business owners are busy and often not familiar with your field. They are 
 
 ### 1. A short summary of their problem
 
-Open with two or three sentences in the client's own words. If they told you "our website does not bring in enquiries," say so. This shows you listened and sets up everything that follows.
+Open with two or three sentences in the client's own words. If they told you "our website does not bring in inquiries," say so. This shows you listened and sets up everything that follows.
 
 ### 2. The outcome you will deliver
 
@@ -49,7 +49,7 @@ Tell the client exactly what to do: "Reply to this email to accept. I will send 
 **Example (fictional):**  
  **Project:** Product photo editing for a small online candle shop  
  **Your goal:** Your product photos look different from each other, which makes the shop look less trustworthy. I will edit them to a consistent, clean style.  
- **Deliverables:** Editing of 40 product photos, white background, consistent colour and crop, delivered as web-ready files.  
+ **Deliverables:** Editing of 40 product photos, white background, consistent color and crop, delivered as web-ready files.  
  **Not included:** New photography, more than two rounds of changes, and product descriptions.  
  **Timeline:** Start within 3 days of the deposit. First batch of 20 photos after 4 working days, the rest after 8 working days. I need the original photos by the start date.  
  **Price:** $480 fixed. 50% deposit to start, 50% on delivery.  
@@ -75,7 +75,7 @@ Follow up once after three or four days with a short, friendly message. Once the
 
 ## Quick checklist
 
-- Problem summarised in the client's words
+- Problem summarized in the client's words
 - Clear deliverables and exclusions
 - Dates and what you need from the client
 - Total price and payment schedule

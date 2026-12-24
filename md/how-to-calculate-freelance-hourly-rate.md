@@ -30,7 +30,7 @@ Freelancers usually pay their own taxes. The percentage depends on your country 
 
 ### 4. Count your real billable hours
 
-You cannot bill 40 hours every week. Part of your time goes to emails, finding clients, invoices and learning. You also need holidays and sick days. A common starting assumption is that around half to two-thirds of your working time is billable, but your own numbers matter more than any rule of thumb.
+You cannot bill 40 hours every week. Part of your time goes to emails, finding clients, invoices and learning. You also need vacation and sick days. A common starting assumption is that around half to two-thirds of your working time is billable, but your own numbers matter more than any rule of thumb.
 
 ### 5. Divide
 
@@ -42,7 +42,7 @@ Required income = income goal + business costs + tax allowance. Hourly rate = re
  Income goal: $36,000  
 Business costs: $3,000  
 Tax allowance: 15% of the total needed  
- Working weeks: 46 (after holidays and sick days)  
+ Working weeks: 46 (after vacation and sick days)  
 Hours per week: 30, of which 60% are billable  
   
  Before tax allowance: $36,000 + $3,000 = $39,000  
@@ -54,7 +54,7 @@ Try your own figures in our [Freelance Hourly Rate Calculator](https://velixohub
 
 ## Check the result against the market
 
-Once you have a number, compare it with what clients in your field pay. If your formula gives a rate that is far above the market, you can raise your value (specialise, improve results, add services), reduce your costs, or accept a lower income goal for now. If it is below the market, you may be able to charge more than the formula says.
+Once you have a number, compare it with what clients in your field pay. If your formula gives a rate that is far above the market, you can raise your value (specialize, improve results, add services), reduce your costs, or accept a lower income goal for now. If it is below the market, you may be able to charge more than the formula says.
 
 ## Hourly, project or retainer?
 

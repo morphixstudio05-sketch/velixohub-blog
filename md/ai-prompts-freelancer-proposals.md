@@ -40,7 +40,7 @@ The last two sentences matter most. AI tools often fill gaps with details that s
 
 > "Create a week-by-week timeline for this scope. Total time: [X] weeks. Include a client review after each phase and show what I need from the client, and when."
 
-**Check:** The assistant does not know your calendar. Add time for holidays, other clients and slow feedback.
+**Check:** The assistant does not know your calendar. Add time for vacations, other clients and slow feedback.
 
 ## 5. Explain the value
 

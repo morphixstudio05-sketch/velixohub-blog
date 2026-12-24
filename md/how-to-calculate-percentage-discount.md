@@ -13,41 +13,41 @@ Discounts look simple until you need to stack two of them or work backwards from
 ## Find the sale price
 
 > **Sale price = original price x (1 - discount)**  
-> A 30% discount on 80 gives 80 x 0.70 = 56.
+> A 30% discount on $80 gives $80 x 0.70 = $56.
 
 Write the discount as a decimal: 30% is 0.30, and 1 - 0.30 is 0.70. In plain words, if 30% is taken off, you pay the other 70%.
 
 ## Quick reference
 
-- 10% off: multiply by 0.90 (80 becomes 72)
-- 15% off: multiply by 0.85 (80 becomes 68)
-- 20% off: multiply by 0.80 (80 becomes 64)
-- 25% off: multiply by 0.75 (80 becomes 60)
-- 40% off: multiply by 0.60 (80 becomes 48)
-- 50% off: multiply by 0.50 (80 becomes 40)
+- 10% off: multiply by 0.90 ($80 becomes $72)
+- 15% off: multiply by 0.85 ($80 becomes $68)
+- 20% off: multiply by 0.80 ($80 becomes $64)
+- 25% off: multiply by 0.75 ($80 becomes $60)
+- 40% off: multiply by 0.60 ($80 becomes $48)
+- 50% off: multiply by 0.50 ($80 becomes $40)
 
 ## Do it in your head
 
-Find 10% first by moving the decimal point one place left. For 80, 10% is 8. Then build the rest: 20% is 16, 30% is 24, and 5% is half of 10%, so 4. For 15% off 80, take away 8 + 4 = 12 and you get 68.
+Find 10% first by moving the decimal point one place left. For $80, 10% is $8. Then build the rest: 20% is $16, 30% is $24, and 5% is half of 10%, so $4. For 15% off $80, take away $8 + $4 = $12 and you get $68.
 
 ## Find the amount saved
 
-Savings = original price x discount. For 80 at 30% off, that is 80 x 0.30 = 24.
+Savings = original price x discount. For $80 at 30% off, that is $80 x 0.30 = $24.
 
 ## Find the discount percentage
 
 > **Discount % = (original - sale) / original x 100**  
-> From 80 down to 56: 24 / 80 x 100 = 30%.
+> From $80 down to $56: $24 / $80 x 100 = 30%.
 
-Always divide by the original price. Dividing by the sale price (24 / 56) gives about 43%, which is a common mistake.
+Always divide by the original price. Dividing by the sale price ($24 / $56) gives about 43%, which is a common mistake.
 
 ## Find the original price
 
-If an item costs 56 after 30% off, divide: 56 / 0.70 = 80. Do not add 30% back to 56. That gives 72.80, which is wrong, because 30% of a smaller number is a smaller amount.
+If an item costs $56 after 30% off, divide: $56 / 0.70 = $80. Do not add 30% back to $56. That gives $72.80, which is wrong, because 30% of a smaller number is a smaller amount.
 
 ## Why two discounts do not add up
 
-20% off and then another 10% off is not 30% off. The second discount applies to the reduced price: 100 x 0.80 x 0.90 = 72, so the total discount is 28%. The order does not matter, because 100 x 0.90 x 0.80 is also 72.
+20% off and then another 10% off is not 30% off. The second discount applies to the reduced price: $100 x 0.80 x 0.90 = $72, so the total discount is 28%. The order does not matter, because $100 x 0.90 x 0.80 is also $72.
 
 ## Buy one, get one offers
 
@@ -59,15 +59,15 @@ These assume all items have the same price.
 
 ## Percentage off or a fixed amount off?
 
-It depends on the price. A coupon for 10 off is 25% off a 40 item, but only 5% off a 200 item. Here is a simple test: divide the fixed amount by the price. If the result is bigger than the percentage offer, take the fixed amount.
+It depends on the price. A coupon for $10 off is 25% off a $40 item, but only 5% off a $200 item. Here is a simple test: divide the fixed amount by the price. If the result is bigger than the percentage offer, take the fixed amount.
 
-## Discounts and tax
+## Discounts and sales tax
 
-When tax is added to the discounted price, work out the discount first. For a price of 100, 20% off and 18% tax: 100 x 0.80 = 80, then 80 x 1.18 = 94.40. Tax rules for coupons differ by place, so sellers should check their local rules.
+When sales tax is added to the discounted price, work out the discount first. For a price of $100, 20% off and 8% sales tax: $100 x 0.80 = $80, then $80 x 1.08 = $86.40. Sales tax rates and coupon rules differ by state, so sellers should check their own state.
 
 ## For sellers: what a discount does to profit
 
-Say you sell an item for 100 and it costs you 75. Your profit is 25. With 20% off you sell it for 80, and your profit is only 5. You now need five sales to earn what one sale earned before.
+Say you sell an item for $100 and it costs you $75. Your profit is $25. With 20% off you sell it for $80, and your profit is only $5. You now need five sales to earn what one sale earned before.
 
 > **Sales needed after a discount = margin / (margin - discount)**  
 > Margin 25%, discount 20%: 25 / 5 = 5 times the sales.  
