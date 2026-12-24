@@ -17,8 +17,6 @@ I will not ask for real people, sexual, violent, hateful or otherwise harmful im
 
 AI-generated image
 
-[Open full size to save](https://velixohub.in/)
-
 ## How this generator works
 
 Your description is checked in your browser and then sent to a free third-party image service, which creates the picture and returns it. Velixohub does not store your prompts or images, but the third-party provider may process or briefly retain them, so never type personal or private information. Because the service is free, it allows roughly one image every 45 seconds per visitor, so the button pauses between pictures. If the service is busy, wait a minute and try again.

@@ -77,6 +77,14 @@ All guides are free to read. Guides explain a method step by step, include templ
 - [Terms](https://velixohub.in/terms.html)
 - [Disclaimer](https://velixohub.in/disclaimer.html)
 
+## US taxes, pay and getting paid
+
+- [Quarterly Estimated Taxes for Freelancers: Dates and Example](https://velixohub.in/quarterly-estimated-taxes-freelancers.html): Who has to pay quarterly estimated taxes, the IRS due dates including January 15, 2027, and a full worked example for a US freelancer.
+- [W-9 and 1099-NEC for Freelancers: What Changed for 2026](https://velixohub.in/w-9-and-1099-nec-for-freelancers.html): What Form W-9 and Form 1099-NEC do, the new $2,000 limit for 2026 payments, and how to fix a wrong 1099.
+- [Form 1099-K for Etsy and Online Sellers, Explained Simply](https://velixohub.in/1099-k-etsy-online-sellers.html): Who gets a 1099-K for 2026, why the amount is higher than your deposits, and how to work out your real profit from it.
+- [Client Won't Pay a Freelance Invoice? Your Options in the US](https://velixohub.in/client-wont-pay-freelance-invoice-us.html): Steps for US freelancers when a client does not pay: state freelance laws, a demand letter template, small claims and late fees.
+- [How to Calculate Overtime Pay (With US Examples)](https://velixohub.in/how-to-calculate-overtime-pay.html): Work out US overtime pay step by step, with examples for one rate, two rates, a bonus and California daily overtime.
+
 ## More guides
 
 - [AI Images for Small Business Social Posts: A Practical Guide](https://velixohub.in/ai-image-generator-for-small-business-social-posts.html): How to write better AI image prompts for small business social media posts, what to avoid, and a simple workflow with examples.

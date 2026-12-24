@@ -21,7 +21,7 @@ Start 9:00 AM, end 5:30 PM and a 30-minute break gives 8.00 hours. Five such day
 
 ## About overtime pay
 
-The estimate pays overtime at 1.5 times your rate after 40 hours in a workweek, which is the federal rule under the Fair Labor Standards Act (FLSA) for covered, nonexempt employees. Some states add their own rules, such as California, which also has daily overtime. This tool only counts weekly overtime, and some jobs are exempt, so check the US Department of Labor and your state labor agency. Set the overtime field to 0 if overtime does not apply.
+The estimate pays overtime at 1.5 times your rate after 40 hours in a workweek, which is the federal rule under the Fair Labor Standards Act (FLSA) for covered, nonexempt employees. Some states add their own rules, such as California, which also has daily overtime. This tool only counts weekly overtime, and some jobs are exempt, so check the US Department of Labor and your state labor agency. See [how to calculate overtime pay](https://velixohub.in/how-to-calculate-overtime-pay.html). Set the overtime field to 0 if overtime does not apply.
 
 ## Decimal hours
 

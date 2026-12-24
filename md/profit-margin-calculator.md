@@ -5,7 +5,7 @@ Finance · Free tool
 
 # Profit Margin and Markup Calculator
 
-Enter what a product or service costs you and what you charge. See your profit, margin and markup, or work backwards from the margin you want.
+Enter what a product or service costs you and what you charge. See your profit, margin and markup, or work backward from the margin you want.
 
 ## Find margin from price
 

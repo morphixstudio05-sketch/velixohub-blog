@@ -27,7 +27,7 @@ A second discount applies to the already reduced price, not the original. Two di
 
 US sales tax is added at checkout and is set by the state, plus the county or city in many places. When a store lowers its own price, tax is generally charged on the reduced price. Manufacturer coupons can be treated differently, and some items are exempt in some states. Enter your combined local rate to estimate the checkout total.
 
-## Working backwards
+## Working backward
 
 To find the original price from a sale price, divide by (1 - discount%). A sale price of $60 after 25% off came from 60 / 0.75 = $80.
 

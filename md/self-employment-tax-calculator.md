@@ -56,6 +56,6 @@ Tool
 
 ### [IRS Mileage Calculator](https://velixohub.in/mileage-calculator.html)
 
-Tool
+Guide
 
-### [Freelance Hourly Rate Calculator](https://velixohub.in/freelance-hourly-rate-calculator.html)
+### [W-9 and 1099-NEC for Freelancers: What Changed for 2026](https://velixohub.in/w-9-and-1099-nec-for-freelancers.html)

@@ -31,7 +31,7 @@ Amount you want to receive ($)
 - **PayPal Goods and Services:** 2.99%.
 - **PayPal QR code:** 2.29% + $0.09.
 
-Both companies add 1.5% for international payments. Currency conversion costs extra and is not included. Your account may have different pricing, so choose "My own rate" if your statement shows other numbers.
+Both companies add 1.5% for international payments. Currency conversion costs extra and is not included. PayPal invoices use the checkout or card rate, depending on how the client pays, and Stripe Invoicing adds its own small fee on top. Your account may have different pricing, so choose "My own rate" if your statement shows other numbers.
 
 ## Worked example
 
@@ -66,6 +66,10 @@ Tool
 Tool
 
 ### [Etsy Fee and Profit Calculator](https://velixohub.in/etsy-fee-calculator.html)
+
+Guide
+
+### [Form 1099-K for Etsy and Online Sellers, Explained Simply](https://velixohub.in/1099-k-etsy-online-sellers.html)
 
 Tool
 

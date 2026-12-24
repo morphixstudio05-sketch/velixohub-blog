@@ -33,7 +33,7 @@ The IRS had not published the 2027 rate when we last checked on December 24, 202
 
 ## Who can use the business rate
 
-Self-employed people can generally use it for business driving on Schedule C. To use it for a car you own, you must have chosen it in the first year the car was used for business. For a leased car, you must use it for the whole lease. You cannot use it if you run five or more vehicles at the same time. Most W-2 employees cannot deduct unreimbursed mileage on their federal return, but an employer may reimburse it.
+Self-employed people can generally use it for business driving on Schedule C. To use it for a car you own, you must have chosen it in the first year the car was used for business. For a leased car, you must use it for the whole lease. You cannot use it if you run five or more vehicles at the same time, or if you already claimed certain depreciation on the car, such as Section 179 or bonus depreciation. Most W-2 employees cannot deduct unreimbursed mileage on their federal return, but an employer may reimburse it.
 
 ## What counts as a business mile
 

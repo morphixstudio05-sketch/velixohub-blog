@@ -15,11 +15,13 @@ Net self-employment profit ($, after expenses)
 
 Your W-2 wages ($)
 
-Other taxable income ($, such as interest or spouse's wages)
+Spouse's W-2 wages ($, joint filers only)
+
+Other taxable income ($, such as interest)
 
 Itemized deductions ($, leave 0 to use the standard deduction)
 
-Tax credits you expect ($)
+Nonrefundable tax credits you expect ($)
 
 Federal tax withheld from paychecks this year ($)
 
@@ -62,7 +64,7 @@ A single freelancer expects $60,000 of net profit in 2027 and has no other incom
 
 ## What is not included
 
-State and local tax, lower rates for long-term capital gains, retirement and health insurance deductions, the extra deductions for people 65 and older, a second self-employed spouse, net investment income tax and other special rules. If your income moves around a lot during the year, the IRS annualized method may fit better. Treat this as a planning estimate and confirm with a tax professional or IRS Form 1040-ES.
+State and local tax, lower rates for long-term capital gains, retirement and health insurance deductions, the extra deductions for people 65 and older, a second self-employed spouse, refundable credits, net investment income tax and other special rules. Married filing separately is not covered. If your income moves around a lot during the year, the IRS annualized method may fit better. Treat this as a planning estimate and confirm with a tax professional or IRS Form 1040-ES.
 
 Sources, checked December 24, 2026: [IRS estimated taxes](https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes), [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026 figures) and [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027 figures). To pay, see [IRS payments](https://www.irs.gov/payments).
 
@@ -78,6 +80,6 @@ Tool
 
 ### [IRS Mileage Calculator](https://velixohub.in/mileage-calculator.html)
 
-Tool
+Guide
 
-### [Freelance Hourly Rate Calculator](https://velixohub.in/freelance-hourly-rate-calculator.html)
+### [Quarterly Estimated Taxes for Freelancers: Dates and Example](https://velixohub.in/quarterly-estimated-taxes-freelancers.html)

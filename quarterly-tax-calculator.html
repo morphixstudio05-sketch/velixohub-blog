@@ -32,15 +32,16 @@
 <label class="lbl" for="fs">Filing status</label><select id="fs"><option value="s">Single</option><option value="j">Married filing jointly</option><option value="h">Head of household</option></select>
 <label class="lbl" for="np">Net self-employment profit ($, after expenses)</label><input id="np" type="number" min="0" step="any" value="60000">
 <label class="lbl" for="wg">Your W-2 wages ($)</label><input id="wg" type="number" min="0" step="any" value="0">
-<label class="lbl" for="oi">Other taxable income ($, such as interest or spouse's wages)</label><input id="oi" type="number" min="0" step="any" value="0">
+<label class="lbl" for="sw">Spouse's W-2 wages ($, joint filers only)</label><input id="sw" type="number" min="0" step="any" value="0">
+<label class="lbl" for="oi">Other taxable income ($, such as interest)</label><input id="oi" type="number" min="0" step="any" value="0">
 <label class="lbl" for="de">Itemized deductions ($, leave 0 to use the standard deduction)</label><input id="de" type="number" min="0" step="any" value="0">
-</div><div><label class="lbl" for="cr">Tax credits you expect ($)</label><input id="cr" type="number" min="0" step="any" value="0">
+</div><div><label class="lbl" for="cr">Nonrefundable tax credits you expect ($)</label><input id="cr" type="number" min="0" step="any" value="0">
 <label class="lbl" for="wh">Federal tax withheld from paychecks this year ($)</label><input id="wh" type="number" min="0" step="any" value="0">
 <label class="lbl" for="pd">Estimated payments already made for this year ($)</label><input id="pd" type="number" min="0" step="any" value="0">
 <label class="lbl" for="rm">Payments left this year</label><select id="rm"><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1</option></select>
 <label class="lbl" for="py">Total tax on last year's return ($, optional)</label><input id="py" type="number" min="0" step="any">
 <label class="chk"><input type="checkbox" id="hi"> <span>My adjusted gross income last year was over $150,000</span></label>
-<label class="chk"><input type="checkbox" id="qb" checked> <span>Include the 20% qualified business income (QBI) deduction</span></label></div></div><div class="stats2"><div><b id="pay">-</b>Suggested payment, each</div><div><b id="tax">-</b>Total federal tax</div><div><b id="it">-</b>Income tax</div><div><b id="se">-</b>Self-employment tax</div><div><b id="am">-</b>Additional Medicare Tax</div><div><b id="sf">-</b>Safe harbor for the year</div></div>
+<label class="chk"><input type="checkbox" id="qb" checked> <span>Include the 20% qualified business income (QBI) deduction</span></label></div></div><div class="stats2"><div><b id="pay">-</b>Each payment to cover the full tax</div><div><b id="tax">-</b>Total federal tax</div><div><b id="it">-</b>Income tax</div><div><b id="se">-</b>Self-employment tax</div><div><b id="am">-</b>Additional Medicare Tax</div><div><b id="sf">-</b>Safe harbor for the year</div></div>
 <p class="sub" id="msg" aria-live="polite" style="margin:12px 0 0"></p>
 </div>
 <div class="prose"><h2>When payments are due</h2>
@@ -55,10 +56,10 @@
 <h2>Worked example</h2>
 <p>A single freelancer expects $60,000 of net profit in 2027 and has no other income. Self-employment tax is about $8,478. Half of that, the $16,600 standard deduction and a QBI deduction of about $7,832 leave roughly $31,329 of taxable income, so income tax is about $3,503. The total is about $11,981, or about $2,995 for each of four payments.</p>
 <h2>What is not included</h2>
-<p>State and local tax, lower rates for long-term capital gains, retirement and health insurance deductions, the extra deductions for people 65 and older, a second self-employed spouse, net investment income tax and other special rules. If your income moves around a lot during the year, the IRS annualized method may fit better. Treat this as a planning estimate and confirm with a tax professional or IRS Form 1040-ES.</p>
+<p>State and local tax, lower rates for long-term capital gains, retirement and health insurance deductions, the extra deductions for people 65 and older, a second self-employed spouse, refundable credits, net investment income tax and other special rules. Married filing separately is not covered. If your income moves around a lot during the year, the IRS annualized method may fit better. Treat this as a planning estimate and confirm with a tax professional or IRS Form 1040-ES.</p>
 <p>Sources, checked December 24, 2026: <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes">IRS estimated taxes</a>, <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">Rev. Proc. 2025-32</a> (2026 figures) and <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf">Rev. Proc. 2026-35</a> (2027 figures). To pay, see <a href="https://www.irs.gov/payments">IRS payments</a>.</p></div>
 <p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.</p>
-<div class="related"><h2>Related tools and guides</h2><div class="grid"><article class='card'><span class='tag'>Tool</span><h3><a href='self-employment-tax-calculator.html'>Self-Employment Tax Calculator</a></h3></article><article class='card'><span class='tag'>Tool</span><h3><a href='mileage-calculator.html'>IRS Mileage Calculator</a></h3></article><article class='card'><span class='tag'>Tool</span><h3><a href='freelance-hourly-rate-calculator.html'>Freelance Hourly Rate Calculator</a></h3></article></div></div>
+<div class="related"><h2>Related tools and guides</h2><div class="grid"><article class='card'><span class='tag'>Tool</span><h3><a href='self-employment-tax-calculator.html'>Self-Employment Tax Calculator</a></h3></article><article class='card'><span class='tag'>Tool</span><h3><a href='mileage-calculator.html'>IRS Mileage Calculator</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='quarterly-estimated-taxes-freelancers.html'>Quarterly Estimated Taxes for Freelancers: Dates and Example</a></h3></article></div></div>
 </article></div>
 <script>
 const $=id=>document.getElementById(id);
@@ -71,24 +72,30 @@ b:{s:[12400,50400,105700,201775,256225,640600],j:[24800,100800,211400,403550,512
 b:{s:[12800,52025,109125,208325,264550,661375],j:[25600,104050,218250,416650,529100,793650],h:[18250,69650,109100,208300,264550,661350]}}};
 const THR={s:200000,h:200000,j:250000};
 const DUE={2026:["2026-04-15","2026-06-15","2026-09-15","2027-01-15"],2027:["2027-04-15","2027-06-15","2027-09-15","2028-01-18"]};
-function setLeft(){const now=new Date();$("rm").value=Math.max(1,DUE[$("yr").value].filter(d=>new Date(d+"T23:59:59")>=now).length);}
+const ahead=()=>DUE[$("yr").value].filter(d=>new Date(d+"T23:59:59")>=new Date()).length;
+function setLeft(){$("rm").value=Math.max(1,ahead());}
 $("yr").addEventListener("input",setLeft);setLeft();
 const d0=n=>isFinite(n)?"$"+Math.round(n).toLocaleString("en-US"):"-";
 function bracket(x,b){let t=0,lo=0;for(let i=0;i<7;i++){const hi=i<6?b[i]:Infinity;if(x>lo)t+=(Math.min(x,hi)-lo)*R[i];lo=hi;}return t;}
-function calc(){const y=Y[$("yr").value],s=$("fs").value,np=v("np"),w=v("wg"),wh=v("wh"),pd=v("pd"),notes=[];
+function calc(){const y=Y[$("yr").value],s=$("fs").value,np=v("np"),w=v("wg"),sw=s==="j"?v("sw"):0,wh=v("wh"),pd=v("pd"),rm=+$("rm").value,notes=[];
+$("sw").disabled=s!=="j";
 const e=np*0.9235,ne=e<400?0:e;
 const se=0.124*Math.min(ne,Math.max(0,y.base-w))+0.029*ne;
-const am=0.009*Math.max(0,w+ne-THR[s]);
-const agi=np+w+v("oi")-se/2,ti=Math.max(0,agi-(v("de")||y.sd[s]));
+const am=0.009*Math.max(0,w+sw+ne-THR[s]);
+const agi=np+w+sw+v("oi")-se/2,ti=Math.max(0,agi-(v("de")||y.sd[s]));
 let q=0;if($("qb").checked&&np>0){if(ti<=y.q[s]){const qi=Math.max(0,np-se/2);q=0.2*Math.min(qi,ti);if(qi>=y.mq[0])q=Math.max(q,y.mq[1]);}else notes.push("Your taxable income is above the QBI threshold, where extra limits apply, so the QBI deduction was left out.");}
 const it=Math.max(0,bracket(ti-q,y.b[s])-v("cr"));
 const tax=it+se+am,left=Math.max(0,tax-wh-pd);
 const py=$("py").value.trim()===""?Infinity:v("py")*($("hi").checked?1.1:1);
 const safe=Math.min(0.9*tax,py);
-$("pay").textContent=d0(left/+$("rm").value);$("tax").textContent=d0(tax);$("it").textContent=d0(it);$("se").textContent=d0(se);$("am").textContent=d0(am);$("sf").textContent=d0(safe);
+$("pay").textContent=d0(left/rm);$("tax").textContent=d0(tax);$("it").textContent=d0(it);$("se").textContent=d0(se);$("am").textContent=d0(am);$("sf").textContent=d0(safe);
 if(tax-wh<1000)notes.unshift("You would owe less than $1,000 after withholding, so estimated payments are generally not required.");
 else if(wh>=safe)notes.unshift("You already meet the safe harbor without estimated payments, so they are generally not required to avoid a penalty.");
+else if(wh+pd>=safe)notes.unshift("Your withholding and payments so far reach the safe harbor for the year, if each quarter was paid on time.");
+else if(pd>0)notes.unshift("You need about "+d0(safe-wh-pd)+" more in withholding or payments to reach the safe harbor for the year.");
 else notes.unshift("Safe harbor: about "+d0((safe-wh)/4)+" per quarter, paid on time"+(wh>0?", in addition to your withholding.":"."));
+if(tax-wh>=1000&&wh<safe){if(!ahead())notes.push("All estimated payment dates for this tax year have passed. Pay any balance with your return, or sooner to limit interest and penalties.");
+else if(rm<4)notes.push("Some due dates for this tax year have passed. If you missed a payment, pay as soon as you can. A penalty may still apply for the late quarters.");}
 $("msg").textContent=notes.join(" ");}
 document.querySelectorAll(".tool input,.tool select").forEach(i=>i.addEventListener("input",calc));calc();
 </script>
