@@ -7,6 +7,10 @@ Work out your taxes, rates and fees. Send better invoices, proposals and emails.
 
 21 free tools, 58 guides, no sign-up needed.
 
+## You sent the invoice. What do you really keep?
+
+Enter one payment and see what goes to fees, job costs and federal tax, and how much to set aside for the IRS. Example: a $2,400 invoice paid by card through Stripe, with $150 of job costs and $60,000 of profit for the year, leaves about $1,743 for a single filer in 2026. This is an estimate and leaves out state tax.
+
 ## Popular tools
 
 - [Quarterly Estimated Tax Calculator](https://velixohub.in/quarterly-tax-calculator.html): Estimate federal income and self-employment tax, and what to pay each quarter.
