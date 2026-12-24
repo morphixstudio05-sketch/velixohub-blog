@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quarterly Estimated Tax Calculator 2026 and 2027 | Velixohub</title>
+<meta name="description" content="Free quarterly estimated tax calculator for US freelancers. Estimate federal income tax plus self-employment tax and what to pay each quarter.">
+<link rel="canonical" href="https://velixohub.in/quarterly-tax-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6e4f'/%3E%3Cpath d='M16 18l16 30 16-30' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0b6e4f">
+<meta property="og:type" content="website"><meta property="og:title" content="Quarterly Estimated Tax Calculator 2026 and 2027 | Velixohub">
+<meta property="og:description" content="Free quarterly estimated tax calculator for US freelancers. Estimate federal income tax plus self-employment tax and what to pay each quarter."><meta property="og:url" content="https://velixohub.in/quarterly-tax-calculator.html"><meta property="og:site_name" content="Velixohub">
+<meta property="og:image" content="https://velixohub.in/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Velixohub: practical AI guides for small businesses and freelancers">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://velixohub.in/og-image.png">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Velixohub" href="rss.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Quarterly Estimated Tax Calculator", "description": "Free quarterly estimated tax calculator for US freelancers. Estimate federal income tax plus self-employment tax and what to pay each quarter.", "url": "https://velixohub.in/quarterly-tax-calculator.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Velixohub"}}</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6Z5ZVXF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script src="/webmcp.js" defer></script>
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></a>
+<nav><a href="index.html#guides">Guides</a><a href="tools.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+<div class="narrow"><div class="crumbs"><a href="index.html">Home</a> &rsaquo; <a href="tools.html">Free Tools</a> &rsaquo; Taxes</div>
+<article class="art"><span class="tag">Taxes &middot; Free tool</span><h1>Quarterly Estimated Tax Calculator</h1>
+<p class="lead2">Estimate your federal income tax plus self-employment tax for the year, and how much to send the IRS with each quarterly payment. State tax is not included.</p>
+<div class="tool">
+<div class="two"><div><label class="lbl" for="yr">Tax year</label><select id="yr"><option value="2027">2027</option><option value="2026">2026</option></select>
+<label class="lbl" for="fs">Filing status</label><select id="fs"><option value="s">Single</option><option value="j">Married filing jointly</option><option value="h">Head of household</option></select>
+<label class="lbl" for="np">Net self-employment profit ($, after expenses)</label><input id="np" type="number" min="0" step="any" value="60000">
+<label class="lbl" for="wg">Your W-2 wages ($)</label><input id="wg" type="number" min="0" step="any" value="0">
+<label class="lbl" for="oi">Other taxable income ($, such as interest or spouse's wages)</label><input id="oi" type="number" min="0" step="any" value="0">
+<label class="lbl" for="de">Itemized deductions ($, leave 0 to use the standard deduction)</label><input id="de" type="number" min="0" step="any" value="0">
+</div><div><label class="lbl" for="cr">Tax credits you expect ($)</label><input id="cr" type="number" min="0" step="any" value="0">
+<label class="lbl" for="wh">Federal tax withheld from paychecks this year ($)</label><input id="wh" type="number" min="0" step="any" value="0">
+<label class="lbl" for="pd">Estimated payments already made for this year ($)</label><input id="pd" type="number" min="0" step="any" value="0">
+<label class="lbl" for="rm">Payments left this year</label><select id="rm"><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1</option></select>
+<label class="lbl" for="py">Total tax on last year's return ($, optional)</label><input id="py" type="number" min="0" step="any">
+<label class="chk"><input type="checkbox" id="hi"> <span>My adjusted gross income last year was over $150,000</span></label>
+<label class="chk"><input type="checkbox" id="qb" checked> <span>Include the 20% qualified business income (QBI) deduction</span></label></div></div><div class="stats2"><div><b id="pay">-</b>Suggested payment, each</div><div><b id="tax">-</b>Total federal tax</div><div><b id="it">-</b>Income tax</div><div><b id="se">-</b>Self-employment tax</div><div><b id="am">-</b>Additional Medicare Tax</div><div><b id="sf">-</b>Safe harbor for the year</div></div>
+<p class="sub" id="msg" aria-live="polite" style="margin:12px 0 0"></p>
+</div>
+<div class="prose"><h2>When payments are due</h2>
+<ul><li><b>For 2027 income:</b> April 15, June 15 and September 15, 2027, then January 18, 2028.</li><li><b>For 2026 income:</b> April 15, June 15 and September 15, 2026, then January 15, 2027.</li></ul>
+<p>January 15, 2028 is a Saturday and the Monday after it is a federal holiday, so that payment moves to Tuesday. You can skip the January payment if you file your return and pay the full balance by the end of January (February 1, 2027 for the 2026 tax year).</p>
+<h2>Who has to pay</h2>
+<p>The IRS generally expects estimated payments if you will owe $1,000 or more when you file, after withholding and credits. Freelancers often reach that quickly because no employer withholds tax for them.</p>
+<h2>What "safe harbor" means</h2>
+<p>You can generally avoid the underpayment penalty if your withholding and on-time payments add up to the smaller of 90% of this year's tax or 100% of the tax on last year's return. If last year's adjusted gross income was over $150,000, use 110% instead of 100%. Last year must have been a full 12-month tax year. If you leave last year's tax empty, the calculator uses the 90% rule. Paying only the safe harbor amount can still leave a balance due in April.</p>
+<h2>How the estimate is made</h2>
+<ul><li>Self-employment tax is 15.3% of 92.35% of net profit, with the Social Security part limited to $184,500 for 2026 and $192,300 for 2027.</li><li>Half of that tax is deducted from income.</li><li>The standard deduction is subtracted: $16,100 single, $32,200 married filing jointly and $24,150 head of household for 2026; $16,600, $33,200 and $24,925 for 2027.</li><li>If the box is checked, up to 20% of business income is deducted as QBI. Above the income threshold extra limits apply, so there the calculator leaves the deduction out and tells you.</li><li>The IRS tax brackets for the chosen year are applied to what is left.</li></ul>
+<h2>Worked example</h2>
+<p>A single freelancer expects $60,000 of net profit in 2027 and has no other income. Self-employment tax is about $8,478. Half of that, the $16,600 standard deduction and a QBI deduction of about $7,832 leave roughly $31,329 of taxable income, so income tax is about $3,503. The total is about $11,981, or about $2,995 for each of four payments.</p>
+<h2>What is not included</h2>
+<p>State and local tax, lower rates for long-term capital gains, retirement and health insurance deductions, the extra deductions for people 65 and older, a second self-employed spouse, net investment income tax and other special rules. If your income moves around a lot during the year, the IRS annualized method may fit better. Treat this as a planning estimate and confirm with a tax professional or IRS Form 1040-ES.</p>
+<p>Sources, checked December 24, 2026: <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes">IRS estimated taxes</a>, <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">Rev. Proc. 2025-32</a> (2026 figures) and <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf">Rev. Proc. 2026-35</a> (2027 figures). To pay, see <a href="https://www.irs.gov/payments">IRS payments</a>.</p></div>
+<p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.</p>
+<div class="related"><h2>Related tools and guides</h2><div class="grid"><article class='card'><span class='tag'>Tool</span><h3><a href='self-employment-tax-calculator.html'>Self-Employment Tax Calculator</a></h3></article><article class='card'><span class='tag'>Tool</span><h3><a href='mileage-calculator.html'>IRS Mileage Calculator</a></h3></article><article class='card'><span class='tag'>Tool</span><h3><a href='freelance-hourly-rate-calculator.html'>Freelance Hourly Rate Calculator</a></h3></article></div></div>
+</article></div>
+<script>
+const $=id=>document.getElementById(id);
+const v=id=>Math.max(0,+$(id).value||0);
+const usd=n=>isFinite(n)?(Math.round(n*100+1e-6)/100).toLocaleString("en-US",{style:"currency",currency:"USD"}):"-";
+const R=[.10,.12,.22,.24,.32,.35,.37];
+const Y={2026:{base:184500,mq:[1000,400],sd:{s:16100,j:32200,h:24150},q:{s:201750,j:403500,h:201750},
+b:{s:[12400,50400,105700,201775,256225,640600],j:[24800,100800,211400,403550,512450,768700],h:[17700,67450,105700,201750,256200,640600]}},
+2027:{base:192300,mq:[1030,415],sd:{s:16600,j:33200,h:24925},q:{s:208300,j:416600,h:208300},
+b:{s:[12800,52025,109125,208325,264550,661375],j:[25600,104050,218250,416650,529100,793650],h:[18250,69650,109100,208300,264550,661350]}}};
+const THR={s:200000,h:200000,j:250000};
+const DUE={2026:["2026-04-15","2026-06-15","2026-09-15","2027-01-15"],2027:["2027-04-15","2027-06-15","2027-09-15","2028-01-18"]};
+function setLeft(){const now=new Date();$("rm").value=Math.max(1,DUE[$("yr").value].filter(d=>new Date(d+"T23:59:59")>=now).length);}
+$("yr").addEventListener("input",setLeft);setLeft();
+const d0=n=>isFinite(n)?"$"+Math.round(n).toLocaleString("en-US"):"-";
+function bracket(x,b){let t=0,lo=0;for(let i=0;i<7;i++){const hi=i<6?b[i]:Infinity;if(x>lo)t+=(Math.min(x,hi)-lo)*R[i];lo=hi;}return t;}
+function calc(){const y=Y[$("yr").value],s=$("fs").value,np=v("np"),w=v("wg"),wh=v("wh"),pd=v("pd"),notes=[];
+const e=np*0.9235,ne=e<400?0:e;
+const se=0.124*Math.min(ne,Math.max(0,y.base-w))+0.029*ne;
+const am=0.009*Math.max(0,w+ne-THR[s]);
+const agi=np+w+v("oi")-se/2,ti=Math.max(0,agi-(v("de")||y.sd[s]));
+let q=0;if($("qb").checked&&np>0){if(ti<=y.q[s]){const qi=Math.max(0,np-se/2);q=0.2*Math.min(qi,ti);if(qi>=y.mq[0])q=Math.max(q,y.mq[1]);}else notes.push("Your taxable income is above the QBI threshold, where extra limits apply, so the QBI deduction was left out.");}
+const it=Math.max(0,bracket(ti-q,y.b[s])-v("cr"));
+const tax=it+se+am,left=Math.max(0,tax-wh-pd);
+const py=$("py").value.trim()===""?Infinity:v("py")*($("hi").checked?1.1:1);
+const safe=Math.min(0.9*tax,py);
+$("pay").textContent=d0(left/+$("rm").value);$("tax").textContent=d0(tax);$("it").textContent=d0(it);$("se").textContent=d0(se);$("am").textContent=d0(am);$("sf").textContent=d0(safe);
+if(tax-wh<1000)notes.unshift("You would owe less than $1,000 after withholding, so estimated payments are generally not required.");
+else if(wh>=safe)notes.unshift("You already meet the safe harbor without estimated payments, so they are generally not required to avoid a penalty.");
+else notes.unshift("Safe harbor: about "+d0((safe-wh)/4)+" per quarter, paid on time"+(wh>0?", in addition to your withholding.":"."));
+$("msg").textContent=notes.join(" ");}
+document.querySelectorAll(".tool input,.tool select").forEach(i=>i.addEventListener("input",calc));calc();
+</script>
+<footer class="bot"><div class="wrap"><div class="cols">
+<div><div class="brand" style="margin-bottom:10px"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></div><p style="margin:0;max-width:340px">Practical AI guides and free tools for small businesses and freelancers. Clear steps, honest limits, no hype.</p></div>
+<div><h4>Explore</h4><a href="index.html#guides">All guides</a><a href="tools.html">Free tools</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+<div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a></div>
+</div><div class="copy">&copy; 2026 Velixohub. All rights reserved.</div></div></footer>
+</body></html>

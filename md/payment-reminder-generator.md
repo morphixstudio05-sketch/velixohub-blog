@@ -11,7 +11,7 @@ Client name
 
 Invoice number
 
-Amount (with currency)
+Amount
 
 Original due date
 
@@ -22,10 +22,6 @@ How to pay (optional)
 Tone
 
 ## Your email
-
-```
-
-```
 
 ## How to chase a late payment without hurting the relationship
 

@@ -29,7 +29,7 @@
 <p class="lead2">Enter the original price and the discount. Add a second discount or sales tax if they apply, and see the final price.</p>
 <div class="tool">
 <div class="two"><div>
-<label class="lbl" for="op">Original price</label><input id="op" type="number" min="0" step="any" value="80">
+<label class="lbl" for="op">Original price ($)</label><input id="op" type="number" min="0" step="any" value="80">
 <label class="lbl" for="d1">Discount (%)</label><input id="d1" type="number" min="0" max="100" step="any" value="25">
 </div><div>
 <label class="lbl" for="d2">Extra discount (%) applied after the first</label><input id="d2" type="number" min="0" max="100" step="any" value="0">
@@ -38,22 +38,22 @@
 <div class="stats2"><div><b id="sv">0</b>You save</div><div><b id="sp2">0</b>Price after discount</div><div><b id="tv">0</b>Tax</div><div><b id="fp">0</b>Final price</div></div>
 </div>
 <div class="prose"><h2>How the discount is calculated</h2>
-<p>Sale price = original price x (1 - discount%). A 25% discount on 80 is 80 x 0.75 = 60, so you save 20.</p>
+<p>Sale price = original price x (1 - discount%). A 25% discount on $80 is 80 x 0.75 = $60, so you save $20.</p>
 <h2>Stacked discounts</h2>
-<p>A second discount applies to the already reduced price, not the original. Two discounts of 20% and 10% are not 30%: 100 x 0.8 x 0.9 = 72, a total saving of 28%.</p>
+<p>A second discount applies to the already reduced price, not the original. Two discounts of 20% and 10% are not 30%: on a $100 item, 100 x 0.8 x 0.9 = $72, a total saving of 28%.</p>
 <h2>Adding sales tax</h2>
-<p>In most places tax is added after discounts, but rules vary by store, item and location. Enter your local rate to estimate the checkout total. If the store applies tax first, the result may differ slightly.</p>
+<p>US sales tax is added at checkout and is set by the state, plus the county or city in many places. When a store lowers its own price, tax is generally charged on the reduced price. Manufacturer coupons can be treated differently, and some items are exempt in some states. Enter your combined local rate to estimate the checkout total.</p>
 <h2>Working backwards</h2>
-<p>To find the original price from a sale price, divide by (1 - discount%). A final price of 60 after 25% off came from 60 / 0.75 = 80.</p>
+<p>To find the original price from a sale price, divide by (1 - discount%). A sale price of $60 after 25% off came from 60 / 0.75 = $80.</p>
 <p>Business owners can compare discounts with their <a href="profit-margin-calculator.html">profit margin</a> before running a sale.</p></div>
 <p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.</p>
 <div class="related"><h2>Related guides</h2><div class="grid"><article class='card'><span class='tag'>Guide</span><h3><a href='how-to-calculate-freelance-hourly-rate.html'>How to Calculate Your Freelance Hourly Rate</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='profit-margin-vs-markup-small-business.html'>Profit Margin vs Markup for Small Business</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='calculate-freelance-project-profit-before-accepting.html'>Calculate Project Profit Before Accepting a Client</a></h3></article></div></div>
 </article></div>
 <script>
 const $=id=>document.getElementById(id);
-const f=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):"-";
+const usd=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString("en-US",{style:"currency",currency:"USD"}):"-";
 function calc(){const o=+$("op").value,d1=+$("d1").value/100,d2=+$("d2").value/100,t=+$("tx").value/100;
-const s=o*(1-d1)*(1-d2);$("sv").textContent=f(o-s);$("sp2").textContent=f(s);$("tv").textContent=f(s*t);$("fp").textContent=f(s*(1+t));}
+const s=o*(1-d1)*(1-d2);$("sv").textContent=usd(o-s);$("sp2").textContent=usd(s);$("tv").textContent=usd(s*t);$("fp").textContent=usd(s*(1+t));}
 document.querySelectorAll(".tool input").forEach(i=>i.addEventListener("input",calc));calc();
 </script>
 <footer class="bot"><div class="wrap"><div class="cols">

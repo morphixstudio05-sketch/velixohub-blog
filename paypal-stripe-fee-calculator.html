@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PayPal and Stripe Fee Calculator (US Rates) | Velixohub</title>
+<meta name="description" content="Free PayPal and Stripe fee calculator with US rates. See the fee, what you keep, and how much to charge to receive a set amount.">
+<link rel="canonical" href="https://velixohub.in/paypal-stripe-fee-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6e4f'/%3E%3Cpath d='M16 18l16 30 16-30' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0b6e4f">
+<meta property="og:type" content="website"><meta property="og:title" content="PayPal and Stripe Fee Calculator (US Rates) | Velixohub">
+<meta property="og:description" content="Free PayPal and Stripe fee calculator with US rates. See the fee, what you keep, and how much to charge to receive a set amount."><meta property="og:url" content="https://velixohub.in/paypal-stripe-fee-calculator.html"><meta property="og:site_name" content="Velixohub">
+<meta property="og:image" content="https://velixohub.in/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Velixohub: practical AI guides for small businesses and freelancers">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://velixohub.in/og-image.png">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Velixohub" href="rss.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "PayPal and Stripe Fee Calculator", "description": "Free PayPal and Stripe fee calculator with US rates. See the fee, what you keep, and how much to charge to receive a set amount.", "url": "https://velixohub.in/paypal-stripe-fee-calculator.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Velixohub"}}</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6Z5ZVXF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script src="/webmcp.js" defer></script>
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></a>
+<nav><a href="index.html#guides">Guides</a><a href="tools.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+<div class="narrow"><div class="crumbs"><a href="index.html">Home</a> &rsaquo; <a href="tools.html">Free Tools</a> &rsaquo; Finance</div>
+<article class="art"><span class="tag">Finance &middot; Free tool</span><h1>PayPal and Stripe Fee Calculator</h1>
+<p class="lead2">See how much of a payment goes to fees and what you keep, or find the amount to invoice so you receive what you need. Uses standard US rates, and you can enter your own.</p>
+<div class="tool">
+<label class="lbl" for="pv">Payment type</label><select id="pv"><option value="stripe">Stripe: online card, 2.9% + $0.30</option><option value="ppc">PayPal: PayPal Checkout or Venmo, 3.49% + $0.49</option><option value="ppd">PayPal: standard card payment, 2.99% + $0.49</option><option value="ppg">PayPal: Goods and Services, 2.99%</option><option value="ppq">PayPal: QR code, 2.29% + $0.09</option><option value="own">My own rate</option></select>
+<div class="two" id="ow" hidden><div><label class="lbl" for="op">Fee (%)</label><input id="op" type="number" min="0" step="any" value="2.9">
+</div><div><label class="lbl" for="of">Fixed fee ($)</label><input id="of" type="number" min="0" step="any" value="0.30">
+</div></div>
+<label class="chk"><input type="checkbox" id="in"> <span>The customer or card is outside the US (adds 1.5%)</span></label>
+<div class="two"><div><h2 class="mini">What do I keep?</h2><label class="lbl" for="am">Payment amount ($)</label><input id="am" type="number" min="0" step="any" value="100">
+<div class="stats2"><div><b id="fe">-</b>Fee</div><div><b id="kp">-</b>You keep</div><div><b id="ef">-</b>Real fee rate</div></div>
+</div><div><h2 class="mini">What should I charge?</h2><label class="lbl" for="wa">Amount you want to receive ($)</label><input id="wa" type="number" min="0" step="any" value="100">
+<div class="stats2"><div><b id="ch">-</b>Charge</div><div><b id="f2">-</b>Fee on that</div></div>
+</div></div>
+</div>
+<div class="prose"><h2>US rates used here</h2>
+<ul><li><b>Stripe:</b> 2.9% + $0.30 for a successful domestic online card payment.</li><li><b>PayPal Checkout and Pay with Venmo:</b> 3.49% + $0.49.</li><li><b>PayPal standard card payments:</b> 2.99% + $0.49.</li><li><b>PayPal Goods and Services:</b> 2.99%.</li><li><b>PayPal QR code:</b> 2.29% + $0.09.</li></ul>
+<p>Both companies add 1.5% for international payments. Currency conversion costs extra and is not included. Your account may have different pricing, so choose "My own rate" if your statement shows other numbers.</p>
+<h2>Worked example</h2>
+<p>A client pays $100 by card through Stripe. The fee is 2.9% of 100 plus $0.30, which is $3.20, so you keep $96.80.</p>
+<h2>Charging enough to receive a set amount</h2>
+<p>Adding the fee percentage to your price is not quite enough, because the fee is also charged on the extra. The right formula is (amount + fixed fee) / (1 - fee%). To receive $100 through Stripe: 100.30 / 0.971 = $103.30.</p>
+<p>Building fees into your normal price is usually simpler than adding a separate card fee. Card network rules, processor terms and some state laws limit surcharges, so check them before you add a fee line to an invoice.</p>
+<h2>Why small payments cost more</h2>
+<p>The fixed part weighs more on small amounts. On a $5 Stripe payment the fee is about $0.45, or 9%. Fewer, larger invoices lose less to fees.</p>
+<h2>FAQ</h2>
+<p><b>Are fees tax deductible?</b> For a US business, payment processing fees are generally an ordinary business expense. Keep your statements.</p>
+<p><b>Do I get the fee back if I refund?</b> Often not. Check the refund rules of your provider.</p>
+<p>Sources, checked December 24, 2026: <a href="https://www.paypal.com/us/business/paypal-business-fees" rel="nofollow">PayPal merchant fees</a> and <a href="https://stripe.com/pricing" rel="nofollow">Stripe pricing</a>. Velixohub is not affiliated with PayPal, Venmo or Stripe. Names are trademarks of their owners.</p></div>
+<p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.</p>
+<div class="related"><h2>Related tools and guides</h2><div class="grid"><article class='card'><span class='tag'>Tool</span><h3><a href='invoice-generator.html'>Simple Invoice Generator</a></h3></article><article class='card'><span class='tag'>Tool</span><h3><a href='etsy-fee-calculator.html'>Etsy Fee and Profit Calculator</a></h3></article><article class='card'><span class='tag'>Tool</span><h3><a href='profit-margin-calculator.html'>Profit Margin and Markup Calculator</a></h3></article></div></div>
+</article></div>
+<script>
+const $=id=>document.getElementById(id);
+const v=id=>Math.max(0,+$(id).value||0);
+const usd=n=>isFinite(n)?(Math.round(n*100+1e-6)/100).toLocaleString("en-US",{style:"currency",currency:"USD"}):"-";
+const P={stripe:[2.9,.30],ppc:[3.49,.49],ppd:[2.99,.49],ppg:[2.99,0],ppq:[2.29,.09]};
+const c2=n=>Math.round(n*100+1e-6)/100;
+function calc(){const k=$("pv").value,own=k==="own";$("ow").hidden=!own;
+let [p,x]=own?[v("op"),v("of")]:P[k];if($("in").checked)p+=1.5;p/=100;
+const fee=a=>a>0?c2(a*p+x):0;
+const a=v("am"),f=fee(a);$("fe").textContent=usd(f);$("kp").textContent=usd(a-f);$("ef").textContent=a>0?(f/a*100).toFixed(2)+"%":"-";
+const w=v("wa");if(p>=1){$("ch").textContent=$("f2").textContent="-";return}
+let c=w>0?c2((w+x)/(1-p)):0;while(w>0&&c2(c-fee(c))<w)c=c2(c+.01);
+$("ch").textContent=usd(c);$("f2").textContent=usd(fee(c));}
+document.querySelectorAll(".tool input,.tool select").forEach(i=>i.addEventListener("input",calc));calc();
+</script>
+<footer class="bot"><div class="wrap"><div class="cols">
+<div><div class="brand" style="margin-bottom:10px"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></div><p style="margin:0;max-width:340px">Practical AI guides and free tools for small businesses and freelancers. Clear steps, honest limits, no hype.</p></div>
+<div><h4>Explore</h4><a href="index.html#guides">All guides</a><a href="tools.html">Free tools</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+<div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a></div>
+</div><div class="copy">&copy; 2026 Velixohub. All rights reserved.</div></div></footer>
+</body></html>

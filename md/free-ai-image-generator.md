@@ -1,5 +1,5 @@
 > Source: https://velixohub.in/free-ai-image-generator.html
-> Free AI image generator. Describe a picture in words and create an image in seconds. Safe mode is always on, no sign-up needed. Pair it with our AI Image Prompt Builder.
+> Free AI image generator: describe a picture in words and create an image in seconds. Safe mode always on, no sign-up needed.
 
 AI Tools · Free tool
 
@@ -17,7 +17,7 @@ I will not ask for real people, sexual, violent, hateful or otherwise harmful im
 
 AI-generated image
 
-Open full size to save
+[Open full size to save](https://velixohub.in/)
 
 ## How this generator works
 
@@ -29,19 +29,19 @@ Safe mode is always on, and prompts that mention sexual, violent, hateful, illeg
 
 ## Frequently asked questions
 
-**Is it really free?** Yes, but the free service allows about one image per 45 seconds and sometimes returns a busy or limit message. This is normal.
+Is it really free? Yes, but the free service allows about one image per 45 seconds and sometimes returns a busy or limit message. This is normal.
 
-**Can I use the images commercially?** Terms differ by provider and can change, so check the image service's terms before using pictures commercially.
+Can I use the images commercially? Terms differ by provider and can change, so check the image service's terms before using pictures commercially.
 
-**Why was my prompt blocked?** Prompts that mention sexual, violent, hateful, illegal or real-person content are stopped automatically. Rephrase it as a harmless scene or object.
+Why was my prompt blocked? Prompts that mention sexual, violent, hateful, illegal or real-person content are stopped automatically. Rephrase it as a harmless scene or object.
 
-**Does Velixohub keep my images?** No. We keep no account, history or gallery.
+Does Velixohub keep my images? No. We keep no account, history or gallery.
 
 ## Getting better pictures
 
-Describe the subject, the style, the lighting and the view. If you want help writing a detailed description, use our [AI Image Prompt Builder](https://velixohub.in/ai-image-prompt-builder.html) first and paste its result here. Check the licence and terms of the image service before using generated pictures commercially.
+Describe the subject, the style, the lighting and the view. If you want help writing a detailed description, use our [AI Image Prompt Builder](https://velixohub.in/ai-image-prompt-builder.html) first and paste its result here. Check the license and terms of the image service before using generated pictures commercially.
 
-Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.
+This tool is free to use. Your description is sent to a third-party image service to create the picture. Velixohub tools are provided for general information and are not professional financial, legal or tax advice.
 
 ## Related guides
 
