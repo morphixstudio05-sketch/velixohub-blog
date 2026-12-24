@@ -14,4 +14,4 @@ crons = ["5 0 * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "velixohub-ratings"
-database_id = "SET_AFTER_CREATING_THE_DATABASE"
+database_id = "c6db14fb-ab5a-4294-a527-17f5497d653c"
