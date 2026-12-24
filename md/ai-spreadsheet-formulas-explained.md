@@ -42,7 +42,7 @@ The right answer is 200. If you get 260, the date rule is not working. If you ge
 
 ## Useful formulas to ask for
 
-- **Mark late invoices.** Due date in C, paid date in D: `=IF(AND(D2="",C2<TODAY()),"Overdue","OK")`
+- **Mark late invoices.** Due date in C, paid date in D: `=IF(AND(C2<>"",D2="",C2<TODAY()),"Overdue","OK")`
 - **Find repeated entries in column A:** `=COUNTIF(A$2:A$100,A2)>1` shows TRUE for repeats.
 - **Profit margin.** Price in B, cost in C: `=(B2-C2)/B2`, then format the cell as a percentage.
 - **Avoid an error when a cell is empty:** `=IFERROR(B2/C2,"")` shows a blank instead.
