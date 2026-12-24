@@ -32,7 +32,7 @@ You can skip the January 15, 2027 payment if you file your 2026 return and pay e
 - **Self-employment tax.** This is Social Security and Medicare for people who work for themselves. The rate is 15.3%, and it applies once your net earnings from self-employment reach $400. It is figured on 92.35% of your net profit. For 2026, the Social Security part stops after $184,500 of combined wages and earnings. The Medicare part has no limit ([IRS: Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)).
 - **Income tax.** This is the regular federal tax on your income after deductions.
 
-Net profit means your freelance income minus your business expenses. You do not pay tax on the full amount clients send you.
+Net profit means your freelance income minus your business expenses. You do not pay tax on the full amount clients send you. See [which expenses freelancers can deduct](https://velixohub.in/tax-deductions-for-freelancers.html).
 
 ## A full example for 2026
 
