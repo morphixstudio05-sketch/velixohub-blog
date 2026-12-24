@@ -38,12 +38,12 @@
 <label class="lbl" for="tf">Transaction fee (%) on price + shipping</label><input id="tf" type="number" min="0" step="any" value="6.5">
 <label class="lbl" for="pp">Payment processing (%)</label><input id="pp" type="number" min="0" step="any" value="3">
 <label class="lbl" for="pf2">Payment processing fixed fee</label><input id="pf2" type="number" min="0" step="any" value="0.25">
-<label class="lbl" for="ad">Advertising fee (%) if the sale came from ads, else 0</label><input id="ad" type="number" min="0" step="any" value="0">
+<label class="lbl" for="ad">Advertising fee (%) on price + shipping if the sale came from ads, else 0</label><input id="ad" type="number" min="0" step="any" value="0">
 </div></div>
 <div class="stats2"><div><b id="fees">0</b>Total fees</div><div><b id="prof">0</b>Profit</div><div><b id="mar">0%</b>Margin</div><div><b id="take">0</b>You receive</div></div>
 </div>
 <div class="prose"><h2>What this calculator counts</h2>
-<p>It adds up a listing fee, a transaction fee, payment processing (a percentage plus a fixed amount) and an optional advertising fee, then subtracts your item cost and the shipping you pay. The result is your estimated profit and margin on one sale.</p>
+<p>It adds up a listing fee, a transaction fee, payment processing (a percentage plus a fixed amount) and an optional advertising fee (charged on the price plus shipping), then subtracts your item cost and the shipping you pay. The result is your estimated profit and margin on one sale.</p>
 <h2>Worked example</h2>
 <p>An item sells for 30 with 5 shipping charged. Your cost is 10 and you pay 5 for postage. With the default rates, fees are about 0.20 + 2.28 + 1.05 + 0.25 = 3.78, so profit is about 35 - 3.78 - 10 - 5 = 16.23, a margin of about 46%.</p>
 <h2>Why the rates are editable</h2>
@@ -62,7 +62,7 @@ const $=id=>document.getElementById(id);
 const f=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):"-";
 function calc(){const pr=+$("pr").value,sh=+$("sh").value,co=+$("co").value,ps=+$("ps").value;
 const lf=+$("lf").value,tf=+$("tf").value/100,pp=+$("pp").value/100,pf=+$("pf2").value,ad=+$("ad").value/100;
-const gross=pr+sh;const fees=lf+gross*tf+gross*pp+pf+pr*ad;
+const gross=pr+sh;const fees=lf+gross*tf+gross*pp+pf+gross*ad;
 const prof=gross-fees-co-ps;
 $("fees").textContent=f(fees);$("prof").textContent=f(prof);$("take").textContent=f(gross-fees);
 $("mar").textContent=gross>0?f(prof/gross*100)+"%":"-";}
