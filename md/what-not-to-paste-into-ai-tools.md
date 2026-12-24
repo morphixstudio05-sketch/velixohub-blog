@@ -6,33 +6,69 @@ Safety & Privacy
 # What You Should Never Paste into an AI Tool
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 2 min read
+Updated December 2026 · 3 min read
 
-AI assistants are useful, but they are not private notebooks. Different tools handle your data in different ways, so build safe habits from the start.
+An AI chat feels private, but it is a service run by another company. What you paste may be stored, and with some tools and settings it may be used to improve the product. This guide lists what to keep out, how to get help anyway, and what to do if you already pasted something.
 
-## Do not paste these
+## Never paste these
 
-**Passwords and security codes.** No legitimate tool needs them in a chat.  
-**Payment card or bank account numbers.**  
-**Government ID numbers.**  
-**Private health or legal details** about yourself or others.  
-**Confidential business files** such as contracts, unreleased plans or customer lists, unless your company has approved the tool.
+- **Passwords and security codes.** This includes one-time codes and recovery phrases.
+- **Card and bank account numbers**
+- **Social Security numbers,** driver's license and passport numbers
+- **Tax forms** such as a W-2, W-9 or 1099, which can show a Social Security number, address and income
+- **Health information** about someone else
+- **Employee records,** such as pay, reviews and complaints
+- **Customer lists** with names, emails or addresses
+- **Anything under a confidentiality agreement**
+- **Secret keys in computer code**
 
-## Safer alternatives
+## Change it, then ask
 
-Replace real names with placeholders such as "Client A." Remove addresses, phone numbers and account numbers. Describe the situation in general terms instead of pasting a whole document.
+You rarely need the private part to get a good answer. Swap it for a label.
 
-## Check the settings
+> **Risky:** "Write to Karen Miller at 48 Oak Lane. Her card ending 4417 was declined for her $312 order of diabetic supplies."  
+>   
+> **Safe:** "Write a short, kind email to a customer whose card was declined for a $312 order. Ask them to update their payment method. Use [Name] for the name."
 
-Read the privacy settings of any tool you use. Look for options about whether your conversations are used to improve the service, and whether you can delete your chat history.
+The answer will be just as useful. You add the name in your own email program.
 
-## Use work-approved tools at work
+- Names become "Client A" and "Client B".
+- Exact amounts can be rounded if the exact figure does not matter.
+- For a spreadsheet formula, describe the columns or make up three rows.
+- For a contract, paste only the clause you want explained, without the names, if your agreement allows it.
 
-If you work for a company, ask your manager or IT team which AI tools are allowed. Using an unapproved tool with company data can break policy.
+## Look for hidden details
 
-## When in doubt, leave it out
+Files and pictures carry more than you notice. Before you upload, check for other tabs in a spreadsheet, names in a document's comments, an open inbox in a screenshot, or a full address on a photographed receipt.
 
-If you would not post the information on a public website, do not paste it into a chat without checking the rules first.
+## Check four settings
+
+1. Can your chats be used to train or improve the product, and can you turn that off?
+2. How long are chats kept, and can you delete them?
+3. Who else can see them, for example the administrator of a work account or anyone with a shared link?
+4. Do business accounts have different terms from free ones? Often they do.
+
+These settings change, so look again every few months.
+
+## Health information has its own rules
+
+If you work for a doctor, dentist, therapist or a company that serves them, HIPAA probably applies to patient information. In that case a cloud service needs a signed business associate agreement before it handles that information ([HHS guidance on cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)). Ask your manager before you use any AI tool.
+
+## What to do if you already pasted something
+
+1. **Write down** what you pasted, when, and in which tool.
+2. **Work, client or customer data:** tell your manager or the client the same day, before you delete anything. The company may have legal duties of its own, and it needs to know exactly what was shared.
+3. **Otherwise, delete the chat** and any uploaded file. The AI company may still keep a copy for a time, so do not stop here.
+4. **Password or key:** change it now, everywhere you used it.
+5. **Card number:** call the number on the back of the card and ask for advice or a new card.
+6. **Social Security number:** if you are worried about misuse, you can place a free credit freeze with each of the three credit bureaus. IdentityTheft.gov, run by the FTC, explains the steps if you see signs of fraud.
+
+## A quick test before you press Enter
+
+> Would I be comfortable if this text were emailed to a stranger by mistake?  
+> If not, take out the private part or do not send it.
+
+If you run a team, put these rules in writing. Our [one-page AI policy template](https://velixohub.in/small-team-ai-use-policy.html) is ready to copy. The FTC's [guide to protecting personal information](https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business-0) covers the rest of your business.
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
 

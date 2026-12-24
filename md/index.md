@@ -231,7 +231,7 @@ Marketing
 
 ### [A Simple Workflow for Writing a Newsletter with AI](https://velixohub.in/ai-newsletter-writing-workflow.html)
 
-Plan, draft and polish a short email newsletter in under an hour, without losing your personal voice.
+Plan, draft and polish a short email newsletter in about an hour, without losing your personal voice.
 
 2 min read
 

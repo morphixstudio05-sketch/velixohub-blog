@@ -6,33 +6,72 @@ Learning
 # Using AI to Improve Your Resume and Cover Letter, Honestly
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 2 min read
+Updated December 2026 · 4 min read
 
-AI can tighten your writing and fix awkward sentences. It should not invent experience. Employers often check details, and a false claim can cost you the job later.
+AI is good at tightening sentences and spotting gaps. It is also quick to add a skill you do not have or a number you never gave. This guide shows how to use it for a US job search and still be able to defend every line in an interview.
 
-## 1. Start with your real facts
+## 1. Write your facts first
 
-List your jobs, dates, tasks and results. Use real numbers where you have them, such as "handled about 30 customer emails a day."
+For each job, note the title, employer, dates, what you did, and anything you can count: customers, calls, dollars, days, people trained. Rough numbers are fine if they are honest. "About 30 emails a day" is better than nothing.
 
-## 2. Improve wording, not facts
+Take your contact details out before you paste anything into an AI tool. Step 6 explains why.
 
-**Prompt:** "Improve the wording of these resume bullet points. Keep them truthful, start each with an action verb and do not add any facts or numbers I did not give. Bullets: [paste]"
+## 2. Improve the wording, not the facts
 
-## 3. Match the job post
+> **Prompt:** "Rewrite these resume bullets. Start each with an action verb and keep each under 20 words. Do not add any fact, tool or number I did not give. If a result is missing, ask me a question instead of guessing. Bullets: [paste]"
 
-Paste the job description and ask which of your real skills match it best. Move those to the top of your resume.
+> **Before:** Responsible for customer emails and helping with returns.  
+> **After:** Answered about 30 customer emails a day and handled returns for an online shoe store.  
+>   
+> **Before:** Helped train new staff.  
+> **After:** Helped train four new cashiers on the register and closing routine.
 
-## 4. Write a short cover letter
+The new details, such as the 30 emails and the four cashiers, came from the person's own notes in step 1. AI did not add them.
 
-Give the assistant two real reasons you want this job and one achievement. Ask for 150 words, then rewrite it so it sounds like you.
+Watch for upgrades you did not ask for. "Helped with" can turn into "led", and "used Excel" into "advanced Excel". Change them back.
 
-## 5. Check everything
+## 3. Match the job post honestly
 
-Read every line. Remove anything untrue or that you cannot explain in an interview.
+> **Prompt:** "Here is a job post and my resume. Make a table with three columns: what they ask for, where my resume shows it, and what is missing. Do not suggest adding anything I have not done."
 
-## 6. Proofread
+Then do three things. Move matching experience higher. Use the employer's words for skills you really have, because many companies search resumes by keyword. And decide how you will answer questions about the gaps.
 
-Have a friend read the final version for spelling and clarity.
+## 4. Follow US resume habits
+
+- One page is common early in a career. Two is fine with more experience.
+- Leave out your photo, age, marital status and Social Security number.
+- City and state are enough. You do not need your street address.
+- Use month and year for dates.
+- Keep the layout simple: standard headings, no text inside images. Complicated designs can confuse application software.
+- Send the file type the job post asks for.
+
+## 5. Write a cover letter that only you could send
+
+Give the assistant two real reasons you want this job and one story from your work. Ask for 150 words, then rewrite it in your own voice.
+
+> Dear Ms. Carter,  
+>   
+> I am applying for the front desk position at Lakeside Vet Clinic. I have worked the desk at a busy hair salon for three years, where I book about 40 appointments a day and calm the people whose booking went wrong.  
+>   
+> Your post says you want someone who stays patient when the lobby is full. Last December our booking system went down on a Saturday. I rebuilt the day's schedule on paper, called each client, and every appointment was honored.  
+>   
+> I also foster dogs, so a loud lobby does not bother me. I would be glad to talk about how I could help.  
+>   
+> Jordan Ellis
+
+## 6. Protect your information
+
+Before you paste a resume into an AI tool, take out your phone number, email, address, and the names of references. Do not paste confidential numbers from a past employer. See [what you should never paste into an AI tool](https://velixohub.in/what-not-to-paste-into-ai-tools.html).
+
+## 7. Test every line
+
+Read the finished resume and ask of each bullet: "Could I talk about this for two minutes?" If not, fix it or cut it. A false claim can cost you the offer, or the job later on.
+
+## 8. Practice with it too
+
+> **Prompt:** "Act as a hiring manager for this job. Ask me one interview question at a time based on my resume. After each answer, tell me what was unclear."
+
+Finally, ask a friend to proofread. You have read it too many times to see the typo.
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
 

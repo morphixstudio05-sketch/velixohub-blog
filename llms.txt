@@ -39,7 +39,7 @@ All guides are free to read. Guides explain a method step by step, include templ
 - [Build a Helpful FAQ Page with AI](https://velixohub.in/ai-faq-page-customer-support.html): Turn real customer questions into an FAQ.
 - [Better Customer Survey Questions with AI](https://velixohub.in/ai-customer-survey-questions.html): Short surveys and reading results honestly.
 - [Plan a Month of Social Media Posts with AI](https://velixohub.in/ai-social-media-content-calendar.html): 30-day content calendar.
-- [Newsletter Writing Workflow with AI](https://velixohub.in/ai-newsletter-writing-workflow.html): Plan and polish a newsletter in under an hour.
+- [Newsletter Writing Workflow with AI](https://velixohub.in/ai-newsletter-writing-workflow.html): Plan and polish a newsletter in about an hour.
 - [Outline a Blog Post with AI](https://velixohub.in/ai-blog-post-outline-method.html): Outline fast, write in your own words.
 - [Product Descriptions That Do Not Sound Generic](https://velixohub.in/ai-product-descriptions-not-generic.html): Specific, honest product copy.
 - [Translate Business Content with AI Carefully](https://velixohub.in/ai-translate-business-content-carefully.html): When AI translation is safe and how to check it.
