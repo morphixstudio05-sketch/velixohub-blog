@@ -33,7 +33,7 @@ A good invoice makes it easy to pay you on time. Include your name and contact d
 
 Press Print / Save as PDF and choose "Save as PDF" as the printer in your browser's print window. The page is styled so only the invoice prints, without the form or the site menu.
 
-This tool makes a simple, general invoice. In the US, whether you charge sales tax depends on the state and on what you sell, so check the rules of your state tax agency. Do not put your Social Security number on an invoice: if a client needs a taxpayer ID, they normally ask for it on Form W-9. Nothing you type is uploaded or stored.
+This tool makes a simple, general invoice. In the US, whether you charge sales tax depends on the state and on what you sell, so check the rules of your state tax agency. Do not put your Social Security number on an invoice: if a client needs a taxpayer ID, they normally ask for it on Form W-9. Your invoice details are not uploaded or stored.
 
 Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.
 

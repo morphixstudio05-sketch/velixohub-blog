@@ -45,7 +45,7 @@ The main prompt is plain English and works as a starting point in most image too
 
 ## Use images responsibly
 
-Do not ask for images of real people without their permission, and check the terms of the tool for commercial use. Always review a generated image before publishing it. This page only builds text prompts in your browser and does not store what you type. For general prompt writing, see our [AI Prompt Builder](https://velixohub.in/ai-prompt-builder.html) and the [five-part formula guide](https://velixohub.in/better-ai-prompts-five-part-formula.html).
+Do not ask for images of real people without their permission, and check the terms of the tool for commercial use. Always review a generated image before publishing it. This page only builds text prompts in your browser and does not store the prompts you make. For general prompt writing, see our [AI Prompt Builder](https://velixohub.in/ai-prompt-builder.html) and the [five-part formula guide](https://velixohub.in/better-ai-prompts-five-part-formula.html).
 
 Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.
 

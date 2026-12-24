@@ -5,7 +5,7 @@ AI Tools · Free tool
 
 # Free AI Image Generator
 
-Describe the picture you want and the generator creates it. Safe mode is always on, prompts are checked before they are sent, and nothing you type is saved by Velixohub.
+Describe the picture you want and the generator creates it. Safe mode is always on, prompts are checked before they are sent, and Velixohub does not save your prompts.
 
 Describe your image
 

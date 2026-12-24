@@ -31,7 +31,7 @@ Most late payments are an oversight, not a refusal. Start with a short, friendly
 
 State payment terms on every invoice, send invoices promptly, and make paying easy with clear details. Keep a record of each reminder you send. For larger amounts, check what your contract says about late fees or stopping work. This generator gives you a starting point. Read and adjust the email before you send it, and note that it is not legal advice.
 
-The email is built in your browser and nothing is stored. You can also read more in our [payment reminder templates guide](https://velixohub.in/polite-payment-reminder-templates.html).
+The email is built in your browser and what you type is not stored. You can also read more in our [payment reminder templates guide](https://velixohub.in/polite-payment-reminder-templates.html).
 
 Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.
 

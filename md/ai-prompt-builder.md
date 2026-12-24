@@ -31,7 +31,7 @@ Most weak AI answers come from vague requests. Telling the assistant who it shou
 
 Give real details such as amounts, dates and names instead of general descriptions. Ask for a specific length. If the first answer is not right, reply with what to change rather than starting again. Always read the result before you use it, and never paste private customer data or passwords into an AI tool. See [what not to paste into AI tools](https://velixohub.in/what-not-to-paste-into-ai-tools.html).
 
-The prompt is assembled in your browser. Nothing you type here is sent to us.
+The prompt is assembled in your browser. What you type in the prompt builder is not sent to us.
 
 Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.
 
