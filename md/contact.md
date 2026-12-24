@@ -3,6 +3,6 @@
 
 # Contact
 
-We read every message. For questions, corrections, or business enquiries, email us at [support.velixohub@gmail.com](mailto:support.velixohub@gmail.com).
+We read every message. For questions, corrections, or business inquiries, email us at [support.velixohub@gmail.com](mailto:support.velixohub@gmail.com).
 
 We usually reply within a few working days.

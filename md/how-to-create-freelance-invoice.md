@@ -30,7 +30,7 @@ Use a simple, unique number such as 2026-001. Add the issue date and the due dat
 
 ### 4. List the work clearly
 
-Describe each item in plain words, with quantity (or hours), rate and line total. Match the wording in your proposal so the client recognises it.
+Describe each item in plain words, with quantity (or hours), rate and line total. Match the wording in your proposal so the client recognizes it.
 
 ### 5. Show subtotal, tax and total
 

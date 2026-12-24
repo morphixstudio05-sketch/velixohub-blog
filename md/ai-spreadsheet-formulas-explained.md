@@ -25,7 +25,7 @@ You do not need to remember spreadsheet formulas. If you describe your sheet cle
 
 - `C2:C100` is the column to add up.
 - `B2:B100,"Travel"` keeps only Travel rows.
-- The two date parts keep dates from 1 December up to, but not including, 1 January.
+- The two date parts keep dates from December 1 up to, but not including, January 1.
 
 This works in both Excel and Google Sheets. If your data goes past row 100, change the numbers.
 
@@ -33,10 +33,10 @@ This works in both Excel and Google Sheets. If your data goes past row 100, chan
 
 Type these four rows and work out the answer yourself first:
 
-> 3 Dec 2026, Travel, 120  
-> 10 Dec 2026, Office, 45  
-> 28 Dec 2026, Travel, 80  
-> 2 Jan 2027, Travel, 60
+> Dec 3, 2026, Travel, 120  
+> Dec 10, 2026, Office, 45  
+> Dec 28, 2026, Travel, 80  
+> Jan 2, 2027, Travel, 60
 
 The right answer is 200. If you get 260, the date rule is not working. If you get 245, the category rule is not working. If you get 0, your dates may be stored as text. Test rows like these catch mistakes that are hard to see in a large sheet.
 
