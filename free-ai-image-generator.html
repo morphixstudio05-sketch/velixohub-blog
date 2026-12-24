@@ -47,8 +47,8 @@
 <p><strong>Why was my prompt blocked?</strong> Prompts that mention sexual, violent, hateful, illegal or real-person content are stopped automatically. Rephrase it as a harmless scene or object.</p>
 <p><strong>Does Velixohub keep my images?</strong> No. We keep no account, history or gallery.</p>
 <h2>Getting better pictures</h2>
-<p>Describe the subject, the style, the lighting and the view. If you want help writing a detailed description, use our <a href="ai-image-prompt-builder.html">AI Image Prompt Builder</a> first and paste its result here. Check the licence and terms of the image service before using generated pictures commercially.</p></div>
-<p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.</p>
+<p>Describe the subject, the style, the lighting and the view. If you want help writing a detailed description, use our <a href="ai-image-prompt-builder.html">AI Image Prompt Builder</a> first and paste its result here. Check the license and terms of the image service before using generated pictures commercially.</p></div>
+<p class="note">This tool is free to use. Your description is sent to a third-party image service to create the picture. Velixohub tools are provided for general information and are not professional financial, legal or tax advice.</p>
 <div class="related"><h2>Related guides</h2><div class="grid"><article class='card'><span class='tag'>Guide</span><h3><a href='ai-image-prompt-builder.html'>AI Image Prompt Builder (tool)</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='what-not-to-paste-into-ai-tools.html'>What Not to Paste Into AI Tools</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='how-to-fact-check-ai-answers.html'>How to Fact-Check AI Answers</a></h3></article></div></div>
 </article></div>
 <script>
@@ -65,7 +65,7 @@ function startCool(sec){cool=Date.now()+sec*1000;clearInterval(timer);timer=setI
 $("go").onclick=()=>{
  const p=$("pr").value.trim();
  if(p.length<5){$("msg").textContent="Please describe your image in a few words.";return}
- if(!$("ag").checked){$("msg").textContent="Please tick the box to confirm.";return}
+ if(!$("ag").checked){$("msg").textContent="Please check the box to confirm.";return}
  const b=blocked(p);
  if(b){$("msg").textContent="This prompt cannot be used because it may be unsafe. Please change your description.";return}
  const [w,h]=$("sz").value.split("x");

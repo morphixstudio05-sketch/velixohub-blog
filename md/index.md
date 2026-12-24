@@ -333,7 +333,7 @@ A short monthly routine to look at sales, costs and goals, spot patterns and cho
 
 ## Free tools
 
-Calculators and generators that run in your browser. [See all 10 tools →](https://velixohub.in/tools.html)
+Calculators and generators that run in your browser. [See all 21 tools →](https://velixohub.in/tools.html)
 
 Writing
 

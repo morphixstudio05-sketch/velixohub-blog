@@ -31,10 +31,10 @@
 <div class="two">
 <div><label class="lbl" for="cn">Client name</label><input id="cn" placeholder="e.g. Maria">
 <label class="lbl" for="inv">Invoice number</label><input id="inv" placeholder="e.g. 1042">
-<label class="lbl" for="am">Amount (with currency)</label><input id="am" placeholder="e.g. $450">
+<label class="lbl" for="am">Amount</label><input id="am" placeholder="e.g. $450">
 <label class="lbl" for="dd">Original due date</label><input id="dd" placeholder="e.g. December 1"></div>
 <div><label class="lbl" for="me">Your name</label><input id="me" placeholder="e.g. Sam">
-<label class="lbl" for="pay">How to pay (optional)</label><input id="pay" placeholder="e.g. bank transfer details are on the invoice">
+<label class="lbl" for="pay">How to pay (optional)</label><input id="pay" placeholder="e.g. ACH and check details are on the invoice">
 <label class="lbl" for="tn">Tone</label><select id="tn"><option value="f">Friendly first reminder</option><option value="m">Firm second reminder</option><option value="l">Final notice</option></select></div>
 </div>
 <h2 class="mini">Your email</h2><pre id="out" class="outbox"></pre>
@@ -57,7 +57,7 @@ function run(){
  const payl=pay?"\n\nPayment details: "+pay+".":"";
  const t=$("tn").value;let s="",b="";
  if(t==="f"){s="Friendly reminder: invoice "+i;b="Hi "+n+",\n\nI hope you are well. This is a quick reminder that invoice "+i+" for "+a+" was due on "+d+" and I have not yet seen the payment.\n\nIf it is already on its way, please ignore this note and thank you. If anything is unclear, just reply and I will gladly help."+payl+"\n\nThanks so much,\n"+me}
- if(t==="m"){s="Second reminder: invoice "+i+" is overdue";b="Hi "+n+",\n\nI am following up on invoice "+i+" for "+a+", which was due on "+d+" and is now overdue. I wrote earlier but have not had a reply.\n\nPlease arrange payment this week, or let me know if there is a problem so we can sort it out together."+payl+"\n\nKind regards,\n"+me}
+ if(t==="m"){s="Second reminder: invoice "+i+" is overdue";b="Hi "+n+",\n\nI am following up on invoice "+i+" for "+a+", which was due on "+d+" and is now overdue. I wrote earlier but have not had a reply.\n\nPlease arrange payment this week, or let me know if there is a problem so we can sort it out together."+payl+"\n\nBest regards,\n"+me}
  if(t==="l"){s="Final notice: invoice "+i;b="Hi "+n+",\n\nInvoice "+i+" for "+a+" (due "+d+") remains unpaid despite my earlier reminders.\n\nPlease pay in full within 7 days of this email. If I do not hear from you by then, I will have to pause further work and consider the next steps allowed under our agreement. I would much prefer to resolve this directly, so please get in touch today."+payl+"\n\nRegards,\n"+me}
  $("out").textContent="Subject: "+s+"\n\n"+b;}
 document.querySelectorAll("input,select").forEach(i=>i.addEventListener("input",run));

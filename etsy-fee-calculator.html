@@ -26,32 +26,36 @@
 <nav><a href="index.html#guides">Guides</a><a href="tools.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
 <div class="narrow"><div class="crumbs"><a href="index.html">Home</a> &rsaquo; <a href="tools.html">Free Tools</a> &rsaquo; Finance</div>
 <article class="art"><span class="tag">Finance &middot; Free tool</span><h1>Etsy Fee and Profit Calculator</h1>
-<p class="lead2">Enter your sale details to estimate fees and what you keep. Fee rates change, so the defaults are editable: check Etsy&#x27;s current fee page and update them if needed.</p>
+<p class="lead2">Enter your sale details to estimate fees and what you keep. Fee rates change, so the defaults are editable. They match Etsy&#x27;s published fees for US sellers as of December 2026.</p>
 <div class="tool">
 <div class="two"><div>
-<label class="lbl" for="pr">Item price</label><input id="pr" type="number" min="0" step="any" value="30">
-<label class="lbl" for="sh">Shipping charged to buyer</label><input id="sh" type="number" min="0" step="any" value="5">
-<label class="lbl" for="co">Your cost of item (materials, labour)</label><input id="co" type="number" min="0" step="any" value="10">
-<label class="lbl" for="ps">Shipping you pay</label><input id="ps" type="number" min="0" step="any" value="5">
+<label class="lbl" for="pr">Item price ($)</label><input id="pr" type="number" min="0" step="any" value="30">
+<label class="lbl" for="sh">Shipping charged to buyer ($)</label><input id="sh" type="number" min="0" step="any" value="5">
+<label class="lbl" for="st">Sales tax the buyer pays ($)</label><input id="st" type="number" min="0" step="any" value="0">
+<label class="lbl" for="co">Your cost of item (materials, labor) ($)</label><input id="co" type="number" min="0" step="any" value="10">
+<label class="lbl" for="ps">Shipping you pay ($)</label><input id="ps" type="number" min="0" step="any" value="5">
 </div><div>
-<label class="lbl" for="lf">Listing fee per item</label><input id="lf" type="number" min="0" step="any" value="0.20">
+<label class="lbl" for="lf">Listing fee per item ($)</label><input id="lf" type="number" min="0" step="any" value="0.20">
 <label class="lbl" for="tf">Transaction fee (%) on price + shipping</label><input id="tf" type="number" min="0" step="any" value="6.5">
 <label class="lbl" for="pp">Payment processing (%)</label><input id="pp" type="number" min="0" step="any" value="3">
-<label class="lbl" for="pf2">Payment processing fixed fee</label><input id="pf2" type="number" min="0" step="any" value="0.25">
-<label class="lbl" for="ad">Advertising fee (%) on price + shipping if the sale came from ads, else 0</label><input id="ad" type="number" min="0" step="any" value="0">
+<label class="lbl" for="pf2">Payment processing fixed fee ($)</label><input id="pf2" type="number" min="0" step="any" value="0.25">
+<label class="lbl" for="ad">Offsite Ads fee (%) if the sale came from an Etsy ad (15 or 12), else 0</label><input id="ad" type="number" min="0" step="any" value="0">
 </div></div>
 <div class="stats2"><div><b id="fees">0</b>Total fees</div><div><b id="prof">0</b>Profit</div><div><b id="mar">0%</b>Margin</div><div><b id="take">0</b>You receive</div></div>
 </div>
 <div class="prose"><h2>What this calculator counts</h2>
-<p>It adds up a listing fee, a transaction fee, payment processing (a percentage plus a fixed amount) and an optional advertising fee (charged on the price plus shipping), then subtracts your item cost and the shipping you pay. The result is your estimated profit and margin on one sale.</p>
+<p>It adds up a listing fee, a transaction fee on the price plus shipping, payment processing (a percentage plus a fixed amount) and an optional Offsite Ads fee, then subtracts your item cost and the shipping you pay. The result is your estimated profit and margin on one sale.</p>
+<h2>Etsy fees for US sellers (checked December 2026)</h2>
+<ul><li><b>Listing fee:</b> $0.20 per listing.</li><li><b>Transaction fee:</b> 6.5% of the item price plus shipping and gift wrap. For US sellers it does not apply to sales tax.</li><li><b>Payment processing:</b> 3% + $0.25 per order with a US bank account, charged on the full order total, including sales tax.</li><li><b>Offsite Ads:</b> 15% of the order, or 12% once your shop has made $10,000 in a 365-day period, only when the sale came from one of those ads. The fee is capped at $100 per order.</li></ul>
+<p>Source: <a href="https://www.etsy.com/legal/fees/" rel="nofollow">Etsy Fees &amp; Payments Policy</a>. If you charge for gift wrap, add it to the shipping amount.</p>
 <h2>Worked example</h2>
-<p>An item sells for 30 with 5 shipping charged. Your cost is 10 and you pay 5 for postage. With the default rates, fees are about 0.20 + 2.28 + 1.05 + 0.25 = 3.78, so profit is about 35 - 3.78 - 10 - 5 = 16.23, a margin of about 46%.</p>
+<p>An item sells for $30 with $5 shipping charged. Your cost is $10 and you pay $5 for shipping. With the default rates, fees are $0.20 + $2.28 + $1.05 + $0.25 = $3.78, so profit is $35 - $3.78 - $10 - $5 = $16.22, a margin of about 46%.</p>
 <h2>Why the rates are editable</h2>
 <p>Marketplace fees and rules change, and they can differ by country and account. The default numbers here are a starting point only. Always confirm current fees on the marketplace's own fee page before you set prices.</p>
 <h2>Using it to set prices</h2>
 <p>Try a few prices and watch the margin. If the margin is thin, raise the price, cut a cost or charge for shipping. For pricing theory see our guide to <a href="profit-margin-vs-markup-small-business.html">profit margin vs markup</a>.</p>
 <h2>FAQ</h2>
-<p><b>Does this include taxes?</b> No. Income tax and sales tax are not included.</p>
+<p><b>Does this include taxes?</b> Income tax and self-employment tax are not included. Etsy collects and sends in sales tax for buyers in most US states, so it is not your income, but the processing fee is charged on it. Enter the sales tax to see that effect.</p>
 <p><b>Is my data stored?</b> No. Everything runs in your browser.</p>
 <p>Velixohub is not affiliated with Etsy. Etsy is a trademark of its owner.</p></div>
 <p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.</p>
@@ -59,12 +63,14 @@
 </article></div>
 <script>
 const $=id=>document.getElementById(id);
-const f=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):"-";
+const f=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}):"-";
+const usd=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString("en-US",{style:"currency",currency:"USD"}):"-";
 function calc(){const pr=+$("pr").value,sh=+$("sh").value,co=+$("co").value,ps=+$("ps").value;
 const lf=+$("lf").value,tf=+$("tf").value/100,pp=+$("pp").value/100,pf=+$("pf2").value,ad=+$("ad").value/100;
-const gross=pr+sh;const fees=lf+gross*tf+gross*pp+pf+gross*ad;
+const st=+$("st").value,cents=n=>Math.round(n*100+1e-6)/100;
+const gross=pr+sh;const fees=cents(lf)+cents(gross*tf)+cents((gross+st)*pp+pf)+cents(Math.min(100,gross*ad));
 const prof=gross-fees-co-ps;
-$("fees").textContent=f(fees);$("prof").textContent=f(prof);$("take").textContent=f(gross-fees);
+$("fees").textContent=usd(fees);$("prof").textContent=usd(prof);$("take").textContent=usd(gross-fees);
 $("mar").textContent=gross>0?f(prof/gross*100)+"%":"-";}
 document.querySelectorAll(".tool input").forEach(i=>i.addEventListener("input",calc));calc();
 </script>

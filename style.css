@@ -76,9 +76,9 @@ footer.bot a:hover{color:var(--ac)}
 .tool textarea{resize:vertical}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 @media(max-width:720px){.two{grid-template-columns:1fr}}
-.stats2{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px;margin:20px 0 6px}
+.stats2{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:20px 0 6px}
 .stats2 div{background:var(--ac2);border-radius:12px;padding:12px 14px;font-size:13px;color:var(--mut)}
-.stats2 b{display:block;font-size:24px;color:var(--ac);line-height:1.2}
+.stats2 b{display:block;font-size:21px;overflow-wrap:anywhere;color:var(--ac);line-height:1.2}
 h2.mini{font-size:17px;margin:22px 0 8px}
 .kw{display:flex;gap:8px;flex-wrap:wrap;color:var(--mut)}
 .pill{background:var(--ac2);color:var(--ink);padding:4px 12px;border-radius:999px;font-size:14px}

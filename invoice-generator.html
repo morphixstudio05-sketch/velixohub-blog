@@ -29,22 +29,22 @@
 <p class="lead2">Fill in the form, add your line items, then use Print / Save as PDF. The invoice is built in your browser and never sent anywhere.</p>
 <div class="tool">
 <div class="two noprint">
-<div><label class="lbl" for="from">From (your business)</label><textarea id="from" rows="3" placeholder="Your name or business&#10;Address&#10;Email"></textarea>
-<label class="lbl" for="to">Bill to (client)</label><textarea id="to" rows="3" placeholder="Client name&#10;Address"></textarea></div>
+<div><label class="lbl" for="from">From (your business)</label><textarea id="from" rows="3" placeholder="Your name or business&#10;Street address&#10;City, State ZIP&#10;Email"></textarea>
+<label class="lbl" for="to">Bill to (client)</label><textarea id="to" rows="3" placeholder="Client name&#10;Street address&#10;City, State ZIP"></textarea></div>
 <div><label class="lbl" for="no">Invoice number</label><input id="no" value="1001">
 <label class="lbl" for="dt">Invoice date</label><input id="dt" type="date">
 <label class="lbl" for="du">Due date</label><input id="du" type="date">
 <label class="lbl" for="cur">Currency symbol</label><input id="cur" value="$" maxlength="4">
-<label class="lbl" for="tx">Tax / VAT / GST (%)</label><input id="tx" type="number" min="0" step="any" value="0"></div>
+<label class="lbl" for="tx">Sales tax (%), if it applies</label><input id="tx" type="number" min="0" step="any" value="0"></div>
 </div>
 <h2 class="mini noprint">Line items</h2>
 <div id="items"></div>
 <button class="btn2 noprint" id="add" type="button">+ Add item</button>
-<label class="lbl noprint" for="nt">Notes / payment details</label><textarea class="noprint" id="nt" rows="3" placeholder="Bank details, payment link, thank-you note"></textarea>
+<label class="lbl noprint" for="nt">Notes / payment details</label><textarea class="noprint" id="nt" rows="3" placeholder="Payment terms (e.g. Net 30), ACH or check details, payment link"></textarea>
 <div class="inv" id="inv"><h2>INVOICE <span id="p_no"></span></h2>
 <div class="invtop"><div><b>From</b><pre id="p_from"></pre></div><div><b>Bill to</b><pre id="p_to"></pre></div><div><b>Date</b><div id="p_dt"></div><b>Due</b><div id="p_du"></div></div></div>
 <table><thead><tr><th>Description</th><th class="r">Qty</th><th class="r">Price</th><th class="r">Amount</th></tr></thead><tbody id="p_rows"></tbody></table>
-<div class="tot"><div>Subtotal <b id="p_sub"></b></div><div>Tax <b id="p_tax"></b></div><div class="g">Total <b id="p_tot"></b></div></div>
+<div class="tot"><div>Subtotal <b id="p_sub"></b></div><div>Sales tax <b id="p_tax"></b></div><div class="g">Total <b id="p_tot"></b></div></div>
 <pre id="p_nt" class="pn"></pre></div>
 <button class="btn2 noprint" id="print" type="button">Print / Save as PDF</button>
 </div>
@@ -52,7 +52,7 @@
 <p>A good invoice makes it easy to pay you on time. Include your name and contact details, the client's name, a unique invoice number, the issue date and due date, a clear description of each item with quantity and price, any tax, the total, and how to pay. Keep numbers sequential so you and your client can find each one later.</p>
 <h2>How to save it as a PDF</h2>
 <p>Press Print / Save as PDF and choose "Save as PDF" as the printer in your browser's print window. The page is styled so only the invoice prints, without the form or the site menu.</p>
-<p>This tool makes a simple, general invoice. Legal requirements such as tax numbers or specific wording differ by country, so check what applies to you. Nothing you type is uploaded or stored.</p></div>
+<p>This tool makes a simple, general invoice. In the US, whether you charge sales tax depends on the state and on what you sell, so check the rules of your state tax agency. Do not put your Social Security number on an invoice: if a client needs a taxpayer ID, they normally ask for it on Form W-9. Nothing you type is uploaded or stored.</p></div>
 <p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice.</p>
 <div class="related"><h2>Related guides</h2><div class="grid"><article class='card'><span class='tag'>Guide</span><h3><a href='polite-payment-reminder-templates.html'>Polite Payment Reminder Templates</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='ai-onboarding-new-client-checklist.html'>A New-Client Onboarding Checklist</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='ai-prompts-freelancer-proposals.html'>AI Prompts for Freelancer Proposals</a></h3></article></div></div>
 </article></div>
@@ -64,7 +64,8 @@ function row(d="",q=1,p=0){const r=document.createElement("div");r.className="ir
  r.innerHTML="<input class='d' placeholder='Description' value=''><input class='q' type='number' min='0' step='any' value='1'><input class='p' type='number' min='0' step='any' value='0'><button type='button' class='x' aria-label='Remove'>&times;</button>";
  r.querySelector(".d").value=d;r.querySelector(".q").value=q;r.querySelector(".p").value=p;
  r.querySelector(".x").onclick=()=>{r.remove();run()};r.addEventListener("input",run);items.appendChild(r);}
-const money=(n,c)=>c+(Math.round(n*100)/100).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+const money=(n,c)=>c+(Math.round(n*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
+const usdate=v=>{const p=v.split("-");return p.length===3?p[1]+"/"+p[2]+"/"+p[0]:"-"};
 function run(){
  const c=$("cur").value||"";let sub=0;const rows=[];
  items.querySelectorAll(".irow").forEach(r=>{const d=r.querySelector(".d").value,q=+r.querySelector(".q").value,p=+r.querySelector(".p").value;
@@ -75,13 +76,13 @@ function run(){
   [d,q,money(p,c),money(a,c)].forEach((v,i)=>{const td=document.createElement("td");td.textContent=v;if(i)td.className="r";tr.appendChild(td)});tb.appendChild(tr)});
  $("p_no").textContent="#"+$("no").value;
  $("p_from").textContent=$("from").value;$("p_to").textContent=$("to").value;
- $("p_dt").textContent=$("dt").value||"-";$("p_du").textContent=$("du").value||"-";
+ $("p_dt").textContent=usdate($("dt").value);$("p_du").textContent=usdate($("du").value);
  $("p_sub").textContent=money(sub,c);$("p_tax").textContent=money(tax,c);$("p_tot").textContent=money(sub+tax,c);
  $("p_nt").textContent=$("nt").value;}
 $("add").onclick=()=>{row();};
 $("print").onclick=()=>window.print();
 document.querySelectorAll("textarea,input").forEach(i=>i.addEventListener("input",run));
-$("dt").value=new Date().toISOString().slice(0,10);
+const now=new Date();$("dt").value=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0");
 row("Service or product",1,100);run();
 
 </script>

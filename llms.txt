@@ -105,3 +105,8 @@ All guides are free to read. Guides explain a method step by step, include templ
 - [GPA Calculator](https://velixohub.in/gpa-calculator.html): Free GPA calculator on a 4.0 scale. Add your courses, credits and letter grades to get your semester GPA, and optionally your new cumulative GPA.
 - [Meeting Cost Calculator](https://velixohub.in/meeting-cost-calculator.html): Free meeting cost calculator. Enter attendees, average hourly cost and duration to see what a meeting costs, plus the yearly cost of a recurring meeting.
 - [Time Card Calculator](https://velixohub.in/time-card-calculator.html): Free time card calculator. Enter start, end and break times for each day to get daily and weekly hours, overtime and estimated pay. Handles overnight shifts.
+- [Self-Employment Tax Calculator](https://velixohub.in/self-employment-tax-calculator.html): Estimate Social Security and Medicare tax on your 1099 income for 2026 or 2027.
+- [Quarterly Estimated Tax Calculator](https://velixohub.in/quarterly-tax-calculator.html): Estimate federal income and self-employment tax, and what to pay each quarter.
+- [IRS Mileage Calculator](https://velixohub.in/mileage-calculator.html): Total your business miles with both 2026 IRS rates.
+- [Sales Tax Calculator](https://velixohub.in/sales-tax-calculator.html): Add sales tax to a price or remove it from a total.
+- [PayPal and Stripe Fee Calculator](https://velixohub.in/paypal-stripe-fee-calculator.html): See what you keep after fees and how much to charge.

@@ -29,16 +29,16 @@
 <p class="lead2">Enter start and end times and unpaid break minutes for each day. Get total hours, overtime and estimated pay for the week.</p>
 <div class="tool">
 <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;min-width:520px" id="tc"><thead><tr><th align="left">Day</th><th align="left">Start</th><th align="left">End</th><th align="left">Break (min)</th><th align="right">Hours</th></tr></thead><tbody></tbody></table></div>
-<div class="two"><div><label class="lbl" for="rt">Hourly rate (optional)</label><input id="rt" type="number" min="0" step="any" value="20"></div>
+<div class="two"><div><label class="lbl" for="rt">Hourly rate ($, optional)</label><input id="rt" type="number" min="0" step="any" value="20"></div>
 <div><label class="lbl" for="ot">Overtime after (hours per week)</label><input id="ot" type="number" min="0" step="any" value="40"></div></div>
 <div class="stats2"><div><b id="tot">0</b>Total hours</div><div><b id="reg">0</b>Regular</div><div><b id="ovt">0</b>Overtime</div><div><b id="pay">0</b>Est. pay</div></div>
 </div>
 <div class="prose"><h2>How it works</h2>
 <p>For each day, the calculator subtracts the start time from the end time, subtracts unpaid break minutes and converts the result to decimal hours. If the end time is earlier than the start time, it treats the shift as running past midnight.</p>
 <h2>Worked example</h2>
-<p>Start 09:00, end 17:30 and a 30-minute break gives 8.00 hours. Five such days make 40 hours. A sixth day of 4 hours makes 44 hours, so 4 hours count as overtime when overtime starts after 40.</p>
+<p>Start 9:00 AM, end 5:30 PM and a 30-minute break gives 8.00 hours. Five such days make 40 hours. A sixth day of 4 hours makes 44 hours, so 4 hours count as overtime when overtime starts after 40.</p>
 <h2>About overtime pay</h2>
-<p>The estimate pays overtime at 1.5 times your rate. Overtime rules differ by country, state, job type and contract, so treat the pay figure as an estimate and check your own rules. Set the overtime field to 0 if overtime does not apply.</p>
+<p>The estimate pays overtime at 1.5 times your rate after 40 hours in a workweek, which is the federal rule under the Fair Labor Standards Act (FLSA) for covered, nonexempt employees. Some states add their own rules, such as California, which also has daily overtime. This tool only counts weekly overtime, and some jobs are exempt, so check the US Department of Labor and your state labor agency. See <a href="how-to-calculate-overtime-pay.html">how to calculate overtime pay</a>. Set the overtime field to 0 if overtime does not apply.</p>
 <h2>Decimal hours</h2>
 <p>Payroll often uses decimals: 7 hours 45 minutes is 7.75 hours. This tool shows decimal hours so you can multiply directly by a rate.</p>
 <h2>FAQ</h2>
@@ -49,7 +49,7 @@
 </article></div>
 <script>
 const $=id=>document.getElementById(id);
-const f=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):"-";
+const usd=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString("en-US",{style:"currency",currency:"USD"}):"-";
 const days=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
 const tb=document.querySelector("#tc tbody");
 days.forEach((d,i)=>{const tr=document.createElement("tr");
@@ -60,7 +60,7 @@ if(s!==null&&e!==null){let d=e-s;if(d<0)d+=1440;h=Math.max(0,d-b)/60;}
 $("h"+i).textContent=h.toFixed(2);t+=h;}
 const ot=+$("ot").value,rate=+$("rt").value;const o=ot>0?Math.max(0,t-ot):0;const r=t-o;
 $("tot").textContent=t.toFixed(2);$("reg").textContent=r.toFixed(2);$("ovt").textContent=o.toFixed(2);
-$("pay").textContent=f(r*rate+o*rate*1.5);}
+$("pay").textContent=usd(r*rate+o*rate*1.5);}
 document.querySelectorAll(".tool input").forEach(i=>i.addEventListener("input",calc));calc();
 </script>
 <footer class="bot"><div class="wrap"><div class="cols">

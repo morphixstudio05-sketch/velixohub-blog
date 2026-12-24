@@ -30,7 +30,7 @@
 <div class="tool">
 <div class="two"><div>
 <label class="lbl" for="np">Number of attendees</label><input id="np" type="number" min="1" step="1" value="6">
-<label class="lbl" for="hr">Average hourly cost per person</label><input id="hr" type="number" min="0" step="any" value="40">
+<label class="lbl" for="hr">Average hourly cost per person ($)</label><input id="hr" type="number" min="0" step="any" value="40">
 </div><div>
 <label class="lbl" for="mn">Duration (minutes)</label><input id="mn" type="number" min="0" step="any" value="60">
 <label class="lbl" for="pw">Times per week (for recurring meetings)</label><input id="pw" type="number" min="0" step="any" value="1">
@@ -38,9 +38,9 @@
 <div class="stats2"><div><b id="c1">0</b>Cost of one meeting</div><div><b id="cm2">0</b>Cost per minute</div><div><b id="cy">0</b>Cost per year</div><div><b id="hy">0</b>People hours per year</div></div>
 </div>
 <div class="prose"><h2>The formula</h2>
-<p>Cost of a meeting = attendees x average hourly cost x hours. Six people at 40 an hour for one hour is 240. That is the cost in time, not a bill.</p>
+<p>Cost of a meeting = attendees x average hourly cost x hours. Six people at $40 an hour for one hour is $240. That is the cost in time, not a bill.</p>
 <h2>Yearly cost of a recurring meeting</h2>
-<p>The yearly figure assumes 50 working weeks. A weekly one-hour meeting with those six people costs about 12,000 a year in people time and uses 300 person-hours.</p>
+<p>The yearly figure assumes 50 working weeks. A weekly one-hour meeting with those six people costs about $12,000 a year in people time and uses 300 person-hours.</p>
 <h2>Why it is useful</h2>
 <p>Seeing a number makes it easier to ask: does this need everyone, could it be shorter, or could an email replace it? Consider a short agenda, fewer attendees and clear decisions.</p>
 <h2>Freelancers and small teams</h2>
@@ -51,9 +51,9 @@
 </article></div>
 <script>
 const $=id=>document.getElementById(id);
-const f=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):"-";
+const usd=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString("en-US",{style:"currency",currency:"USD"}):"-";
 function calc(){const n=+$("np").value,h=+$("hr").value,m=+$("mn").value,w=+$("pw").value;
-const one=n*h*m/60;$("c1").textContent=f(one);$("cm2").textContent=f(n*h/60);$("cy").textContent=f(one*w*50);$("hy").textContent=(n*m/60*w*50).toFixed(0);}
+const one=n*h*m/60;$("c1").textContent=usd(one);$("cm2").textContent=usd(n*h/60);$("cy").textContent=usd(one*w*50);$("hy").textContent=(n*m/60*w*50).toFixed(0);}
 document.querySelectorAll(".tool input").forEach(i=>i.addEventListener("input",calc));calc();
 </script>
 <footer class="bot"><div class="wrap"><div class="cols">

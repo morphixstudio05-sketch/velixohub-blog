@@ -29,20 +29,20 @@
 <p class="lead2">Enter your fixed costs, your price and what each unit costs to make or deliver. See how many units you need to sell to break even, or to hit a profit target.</p>
 <div class="tool">
 <div class="two"><div>
-<label class="lbl" for="fc">Fixed costs for the period (rent, software, salaries)</label><input id="fc" type="number" min="0" step="any" value="2000">
-<label class="lbl" for="sp">Selling price per unit</label><input id="sp" type="number" min="0" step="any" value="50">
+<label class="lbl" for="fc">Fixed costs for the period (rent, software, salaries) ($)</label><input id="fc" type="number" min="0" step="any" value="2000">
+<label class="lbl" for="sp">Selling price per unit ($)</label><input id="sp" type="number" min="0" step="any" value="50">
 </div><div>
-<label class="lbl" for="vc">Variable cost per unit</label><input id="vc" type="number" min="0" step="any" value="20">
-<label class="lbl" for="tp">Target profit (optional)</label><input id="tp" type="number" min="0" step="any" value="0">
+<label class="lbl" for="vc">Variable cost per unit ($)</label><input id="vc" type="number" min="0" step="any" value="20">
+<label class="lbl" for="tp">Target profit ($, optional)</label><input id="tp" type="number" min="0" step="any" value="0">
 </div></div>
 <div class="stats2"><div><b id="cm">0</b>Contribution per unit</div><div><b id="bu">0</b>Break-even units</div><div><b id="br">0</b>Break-even revenue</div><div><b id="tu">0</b>Units for target</div></div>
 </div>
 <div class="prose"><h2>The formula</h2>
 <p>Break-even units = fixed costs / (selling price - variable cost per unit). The difference between price and variable cost is called the contribution margin: the amount each sale contributes toward covering fixed costs.</p>
 <h2>Worked example</h2>
-<p>Fixed costs are 2,000 a month. You sell at 50 and each unit costs 20 to make, so each sale contributes 30. Break-even is 2,000 / 30 = 66.7, so you need 67 units. At 67 units revenue is 3,350.</p>
+<p>Fixed costs are $2,000 a month. You sell at $50 and each unit costs $20 to make, so each sale contributes $30. Break-even is 2,000 / 30 = 66.7, so you need 67 units. At 67 units revenue is $3,350.</p>
 <h2>Adding a profit goal</h2>
-<p>To earn 1,500 profit as well, add it to fixed costs: (2,000 + 1,500) / 30 = 116.7, so 117 units.</p>
+<p>To earn $1,500 profit as well, add it to fixed costs: (2,000 + 1,500) / 30 = 116.7, so 117 units.</p>
 <h2>What counts as fixed or variable</h2>
 <ul><li><b>Fixed:</b> rent, subscriptions, insurance, salaried staff.</li><li><b>Variable:</b> materials, packaging, payment fees, shipping you pay, commissions.</li></ul>
 <h2>Limits</h2>
@@ -52,12 +52,12 @@
 </article></div>
 <script>
 const $=id=>document.getElementById(id);
-const f=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):"-";
+const usd=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString("en-US",{style:"currency",currency:"USD"}):"-";
 function calc(){const fc=+$("fc").value,sp=+$("sp").value,vc=+$("vc").value,tp=+$("tp").value;const cm=sp-vc;
-$("cm").textContent=f(cm);
+$("cm").textContent=usd(cm);
 if(cm<=0){["bu","br","tu"].forEach(i=>$(i).textContent="-");return}
-$("bu").textContent=Math.ceil(fc/cm).toLocaleString();$("br").textContent=f(Math.ceil(fc/cm)*sp);
-$("tu").textContent=Math.ceil((fc+tp)/cm).toLocaleString();}
+$("bu").textContent=Math.ceil(fc/cm).toLocaleString("en-US");$("br").textContent=usd(Math.ceil(fc/cm)*sp);
+$("tu").textContent=Math.ceil((fc+tp)/cm).toLocaleString("en-US");}
 document.querySelectorAll(".tool input").forEach(i=>i.addEventListener("input",calc));calc();
 </script>
 <footer class="bot"><div class="wrap"><div class="cols">
