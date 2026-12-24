@@ -46,7 +46,7 @@ Show tax separately where it applies. Rules vary by location, so confirm yours w
 
 ### 9. Payment methods and details
 
-List how to pay and where to send the money. Give one or two options, not ten.
+List how to pay and where to send the money. Give one or two options, not ten. Our [fee comparison](https://velixohub.in/paypal-vs-stripe-vs-bank-transfer-fees.html) shows what each one costs you.
 
 ### 10. Payment terms
 

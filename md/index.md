@@ -5,7 +5,7 @@
 
 Work out your taxes, rates and fees. Send better invoices, proposals and emails. Written for the US, with nothing to sign up for.
 
-21 free tools, 53 guides, no sign-up needed.
+21 free tools, 58 guides, no sign-up needed.
 
 ## Popular tools
 
@@ -30,6 +30,11 @@ Federal dates for the 2026 tax year.
 
 - [Quarterly Estimated Taxes for Freelancers: Dates and Example](https://velixohub.in/quarterly-estimated-taxes-freelancers.html): Who has to pay quarterly estimated taxes, the IRS due dates including January 15, 2027, and a full worked example for a US freelancer.
 - [W-9 and 1099-NEC for Freelancers: What Changed for 2026](https://velixohub.in/w-9-and-1099-nec-for-freelancers.html): What Form W-9 and Form 1099-NEC do, the new $2,000 limit for 2026 payments, and how to fix a wrong 1099.
+- [Tax Deductions for Freelancers: A Plain 2026 List](https://velixohub.in/tax-deductions-for-freelancers.html): What US freelancers can deduct on Schedule C for 2026, what a deduction really saves, and which costs to leave out.
+- [Mileage Deduction for the Self-Employed: 2026 Rates and Log](https://velixohub.in/mileage-deduction-self-employed.html): How to deduct business miles with both 2026 IRS rates, which trips count, and what to write in your mileage log.
+- [Home Office Deduction for Freelancers: Two Methods Compared](https://velixohub.in/home-office-deduction-freelancers.html): Who can claim the home office deduction, and how the $5 per square foot method compares with actual expenses.
+- [Sales Tax for Online Sellers: When You Need to Collect It](https://velixohub.in/sales-tax-for-online-sellers.html): When US online sellers must collect sales tax: home state, $100,000 limits, the 200-order rule and marketplace sales.
+- [PayPal vs Stripe vs Bank Transfer: What Getting Paid Costs](https://velixohub.in/paypal-vs-stripe-vs-bank-transfer-fees.html): Compare US fees for PayPal, Stripe and bank transfer on $500, $2,000 and $5,000 invoices, and choose what to offer clients.
 - [Client Won't Pay a Freelance Invoice? Your Options in the US](https://velixohub.in/client-wont-pay-freelance-invoice-us.html): Steps for US freelancers when a client does not pay: state freelance laws, a demand letter template, small claims and late fees.
 - [Form 1099-K for Etsy and Online Sellers, Explained Simply](https://velixohub.in/1099-k-etsy-online-sellers.html): Who gets a 1099-K for 2026, why the amount is higher than your deposits, and how to work out your real profit from it.
 - [How to Calculate Overtime Pay (With US Examples)](https://velixohub.in/how-to-calculate-overtime-pay.html): Work out US overtime pay step by step, with examples for one rate, two rates, a bonus and California daily overtime.

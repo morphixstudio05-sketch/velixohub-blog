@@ -54,6 +54,7 @@ Unsold stock and large equipment have their own rules. Ask a tax professional if
 - A mileage log if you drive to the post office or to craft fairs
 - A list of refunds
 - A separate bank account for the shop, so personal payments do not get mixed in
+- Sales by state if you also sell on your own website, because you may need to [collect sales tax](https://velixohub.in/sales-tax-for-online-sellers.html)
 
 ## Selling your own used things
 
