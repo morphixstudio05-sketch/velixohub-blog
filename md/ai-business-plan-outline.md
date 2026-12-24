@@ -6,33 +6,72 @@ Business Basics
 # How to Use AI to Draft a Simple Business Plan Outline
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 2 min read
+Updated December 2026 · 3 min read
 
-A business plan does not need to be 40 pages. A clear one-page outline helps you think, talk to partners and apply for small loans. AI can structure it, but the facts must come from you.
+You can plan a small business on one page. That is enough to test the idea and explain it to a partner. A lender may want much more. AI helps with the structure and the hard questions, while the facts and numbers have to come from you.
 
-## 1. Describe your idea in five sentences
+## Which kind of plan do you need?
 
-Write what you sell, who buys it, why they need it, how you will reach them and how you will make money. Keep it plain.
+The [US Small Business Administration](https://www.sba.gov/counseling/plan-your-business/) describes two types:
 
-## 2. Ask for an outline
+- **Lean startup plan:** usually one page, and it can take as little as an hour. Good for testing an idea.
+- **Traditional plan:** detailed, and it can be dozens of pages. Lenders and investors commonly ask for this one. It covers areas such as the market, how the company is organized, marketing, the funding you want and financial projections.
 
-**Prompt:** "Create a one-page business plan outline for this idea: [paste]. Sections: problem, customers, offer, pricing, marketing, costs, first 90 days. Ask me questions about anything you cannot fill in."
+Start with one page either way. It becomes the skeleton of the longer plan.
 
-## 3. Answer the questions honestly
+## 1. Write five plain sentences
 
-The assistant will ask about prices, costs and competitors. Use real quotes and real research, not guesses.
+What you sell, who buys it, why they need it, how they will find you, and how you make money.
 
-## 4. Test the numbers
+> **Example:** I groom dogs at the owner's home in Boise. My customers are busy families and older people who find it hard to drive to a salon. They skip the drive, and the dog stays at home. They will find me through vets, local groups and map searches. I charge $85 a visit.
 
-Work out your monthly costs and the number of sales you need to break even. Do the math yourself or check it twice, because AI can make arithmetic mistakes.
+## 2. Let AI build the outline and question you
 
-## 5. Find the weak spots
+> **Prompt:** "Turn this idea into a one-page business plan outline: [paste]. Sections: problem, customers, offer, competitors, pricing, marketing, monthly costs, first 90 days. Do not make up facts, prices or market sizes. After the outline, ask me the ten questions a careful lender would ask."
 
-Ask: "What are the five biggest risks in this plan?" Then decide how you will reduce each one.
+The questions are the most useful part. If you cannot answer one, that is your next piece of research.
 
-## 6. Share and update
+## 3. Do the numbers yourself
 
-Show the plan to someone who runs a business. Update it every three months as you learn what works.
+Here is the math for the dog grooming example.
+
+> Fixed costs each month (van, insurance, software, phone): $1,800  
+> Price per visit: $85  
+> Supplies and fuel per visit: $15  
+> Left from each visit: $85 - $15 = $70  
+>   
+> **To cover costs:** $1,800 / $70 = 25.7, so 26 visits a month  
+> **To also pay the owner $3,000:** $4,800 / $70 = 68.6, so 69 visits a month  
+> Over 22 working days, that is a little more than 3 visits a day
+
+Now the plan has a real question to answer: can one person do 3 visits a day, including driving? Taxes come out of the owner's $3,000 too. Try your own numbers in the [Break-Even Calculator](https://velixohub.in/break-even-calculator.html).
+
+## 4. Check the market with real sources
+
+AI may give you a market size that sounds exact and is invented. Use things you can verify:
+
+- Call or visit three competitors and note their prices.
+- Ask ten possible customers what they do now and what it costs them.
+- Look up local population and business counts at census.gov.
+- Get written quotes for your three biggest costs.
+
+## 5. Attack your own plan
+
+> **Prompt:** "Here is my plan: [paste]. Argue against it. What are the five most likely reasons it fails in the first year? For each, what is the cheapest way to test it this month?"
+
+Pick the two that worry you most and test them before you spend real money.
+
+## 6. Plan the first 90 days
+
+- **Days 1 to 30:** registration, licenses, insurance, bank account, first five customers
+- **Days 31 to 60:** ask for reviews, fix what went wrong, contact ten possible referral partners
+- **Days 61 to 90:** compare real numbers with the plan and adjust the price or the costs
+
+Licenses depend on your state, city and type of work, so check each one's official website.
+
+## 7. Show it to someone who will be honest
+
+The SBA works with local partners, such as SCORE mentors and Small Business Development Centers, that help small business owners. Bring your one page and your numbers. Then update the plan every three months. It is a tool, not a certificate.
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
 

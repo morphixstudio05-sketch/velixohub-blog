@@ -6,35 +6,84 @@ Productivity
 # How to Turn Meeting Notes into Action Items with AI
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 2 min read
+Updated December 2026 · 3 min read
 
-Meetings often end with good ideas and no clear next steps. An AI assistant can turn rough notes into a tidy action list in under a minute.
+Most meetings do not fail in the room. They fail the next day, when nobody remembers who agreed to do what. AI can turn messy notes into a clear list in about a minute. Your job is to give it honest notes and check the result.
 
-## Step 1: Capture the notes
+## Take notes the AI can use
 
-Type quick notes during the meeting, or use a transcript from your meeting tool if everyone agreed to it. Include names, dates and decisions, even if the writing is messy.
+You do not need full sentences. You need names, dates and the word "decided". Three habits help:
 
-## Step 2: Ask for a structured summary
+- Write the person's name next to anything they agreed to do.
+- Mark decisions with a D and questions with a Q.
+- In the last two minutes, read the tasks out loud and let people correct you.
 
-Paste the notes and ask for three sections: decisions made, action items, and open questions. For each action item, ask for the owner and deadline, and tell the assistant to write "not stated" if the notes do not include one.
+## The prompt
 
-**Prompt:** "From the notes below, list decisions, action items (task, owner, due date) and open questions. If an owner or date is missing, write 'not stated'. Do not invent anything. Notes: [paste]"
+> **Prompt:** "From the notes below, make three lists: decisions, action items (task, owner, due date) and open questions. If an owner or date is missing, write 'not stated'. Do not guess and do not add tasks. Notes: [paste]"
 
-## Step 3: Check against your memory
+## See it work
 
-Compare the list with what you remember. AI can misread who agreed to do what, so a quick check prevents confusion later.
+> **Rough notes, Tuesday, January 12**  
+> spring sale - D starts Mar 1, 15% off not 20  
+> Maria will do flyer, draft by Fri  
+> Tom asks printer price for 500 flyers  
+> Q do we include gift cards??  
+> website banner - someone needs to  
+> next mtg Tues 19th 9am
 
-## Step 4: Share within the hour
+> **Clean result**  
+>   
+> **Decisions**  
+> - The spring sale starts March 1.  
+> - The discount is 15%.  
+>   
+> **Action items**  
+> - Draft the flyer. Owner: Maria. Due: Friday, January 15.  
+> - Get a printer price for 500 flyers. Owner: Tom. Due: not stated.  
+> - Make the website banner. Owner: not stated. Due: not stated.  
+>   
+> **Open questions**  
+> - Are gift cards included in the sale?  
+>   
+> **Next meeting:** Tuesday, January 19, 9 AM
 
-Send the list to everyone while the meeting is fresh. Ask people to reply only if something is wrong.
+The "not stated" lines are the valuable ones. They show you that Tom has no deadline and the banner has no owner, while there is still time to fix it.
 
-## Step 5: Follow up
+## Check four things
 
-Copy the action items into your task app or calendar. A list nobody looks at again does not help.
+1. **Owners.** "Tom asked about the banner" is not "Tom will make the banner".
+2. **Dates.** Turn "Friday" into a real date and check it against a calendar.
+3. **Numbers.** Compare prices and amounts with your notes.
+4. **Ideas and decisions.** Something that was only discussed should not be listed as decided.
 
-## A privacy reminder
+## Send it the same day
 
-Do not paste confidential client information or private personal details into tools your company has not approved.
+> **Subject:** Spring sale: who does what by when  
+>   
+> Hi all,  
+>   
+> Here is what we agreed today. [Paste the lists]  
+>   
+> Two gaps: who can take the website banner, and can Tom have the printer price by Friday?  
+>   
+> If anything is wrong, please reply by noon tomorrow.
+
+Then copy your own tasks into your calendar or task app. Start the next meeting by reading this list.
+
+## If you record the meeting
+
+Many meeting apps can record and transcribe. Ask everyone first and wait for a yes. The law depends on the state. Some states, such as California, make it a crime to record a confidential conversation without the consent of everyone in it ([California Penal Code 632](https://california.public.law/codes/penal_code_section_632)). When people join from different states, asking everyone is the safe rule. It is also good manners.
+
+A transcript is not perfect either. Names, prices and people talking over each other often come out wrong.
+
+## What to leave out
+
+Do not paste notes about pay, performance, health, legal matters or a client's confidential plans into a tool your company has not approved. Write those action items by hand. See [what you should never paste into an AI tool](https://velixohub.in/what-not-to-paste-into-ai-tools.html).
+
+## Did you need the meeting?
+
+If your list has no decisions and no action items, next time an email may be enough. The [Meeting Cost Calculator](https://velixohub.in/meeting-cost-calculator.html) shows what an hour with six people really costs.
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
 
