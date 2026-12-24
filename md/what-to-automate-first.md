@@ -6,39 +6,75 @@ Productivity
 # AI vs Manual Work: How to Decide What to Automate First
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 2 min read
+Updated December 2026 · 3 min read
 
-It is tempting to try AI on everything. A better approach is to start with the tasks that give the biggest time saving for the smallest risk. Use this simple scoring method.
+It is tempting to try AI on everything. It works better to start with a task that takes time, repeats often and does little harm if it goes wrong. This scoring method takes less than an hour and gives you one clear place to start.
 
 ## Step 1: List your weekly tasks
 
-Write down everything you do in a normal week, from invoicing to social posts to answering messages. Aim for 15 to 20 tasks.
+Write down what you did last week, not what you think you do. Look at your calendar and sent emails. Aim for 15 to 20 tasks, and be specific: "answer questions about opening hours", not "customer service".
 
 ## Step 2: Score each task from 1 to 5
 
-**Time spent:** 1 is a few minutes a week, 5 is several hours.  
-**Repetition:** 1 is different every time, 5 is nearly identical each time.  
-**Risk if wrong:** 1 is harmless, 5 is costly or sensitive.
+- **Time:** 1 is a few minutes a week, 5 is several hours.
+- **Repetition:** 1 is different every time, 5 is nearly the same every time.
+- **Risk if wrong:** 1 is harmless, 5 is costly or sensitive.
 
-## Step 3: Calculate a priority
+> **Score = time + repetition - risk**
 
-Add the time score and the repetition score, then subtract the risk score. High numbers mean the task is a great first candidate for AI help.
+## An example: a small catering company
 
-## Good first tasks
+> Social media captions: 3 + 4 - 1 = **6**  
+> Turning meeting notes into tasks: 3 + 4 - 2 = **5**  
+> First drafts of payment reminders: 2 + 5 - 2 = **5**  
+> Event proposals: 4 + 3 - 3 = **4**  
+> Running payroll: 2 + 5 - 5 = **2**  
+> Allergy questions from guests: 2 + 3 - 5 = **0**
 
-Drafting social media captions, summarizing long documents, turning meeting notes into action lists, and writing first drafts of routine emails usually score well. They take time, repeat often, and mistakes are easy to catch.
+Captions come first. Allergy questions stay with a person, however often they come in, because a wrong answer could hurt someone. One rule goes above the score: **if the risk is 5, a person does it.**
 
-## Tasks to keep human
+## AI is not always the answer
 
-Legal decisions, medical advice, financial filings, hiring choices and anything involving sensitive personal data should stay under human control. AI can assist with research, but a qualified person must decide.
+Before you use AI, ask whether something simpler would do the job.
 
-## Run a two-week test
+- **Same words every time?** Use a saved template.
+- **Same math every time?** Use a spreadsheet formula or a calculator.
+- **Same steps on a schedule?** Use the automatic reminders in software you already pay for, such as your invoicing program. Routine payment reminders often belong here.
+- **Words that change each time?** This is where AI helps.
 
-Pick one task, use AI for two weeks, and track the time saved and any errors you caught. If the saving is real and errors are rare, keep going. If not, drop it and try the next task on your list.
+## Step 3: Test one task for two weeks
 
-## Summary
+Do not start three at once, or you will not know what worked. Each time you do the task, write down the minutes it took, including checking and fixing, and any mistake you found.
 
-Automate high-time, high-repetition, low-risk tasks first, test for two weeks, and keep humans in charge of anything sensitive.
+> **Is it worth it?**  
+> Time saved: 2 hours a week  
+> Time spent checking: 30 minutes a week  
+> Real saving: 1.5 hours x 4 weeks = 6 hours a month  
+> Value at $30 an hour: $180  
+> Tool cost: $20 a month  
+> **Left over: about $160 a month**
+
+## Step 4: Keep it, change it or drop it
+
+- **Keep it** if it saves time and the mistakes are small and easy to see.
+- **Change it** if the drafts are nearly right. Better instructions often fix this. Try our [five-part prompt formula](https://velixohub.in/better-ai-prompts-five-part-formula.html).
+- **Drop it** if checking takes as long as doing the work yourself.
+
+When you keep a task, save the prompt and write down the steps, so someone else can do it. Our guide to [writing standard operating procedures](https://velixohub.in/ai-standard-operating-procedures.html) shows how. Then go to the next task on your list.
+
+## Tasks to keep with a person
+
+- Hiring, firing and pay decisions
+- Tax filings and legal documents
+- Health and safety answers
+- Refund disputes and serious complaints
+- Anything with Social Security numbers, card numbers or health information
+
+AI can still help you prepare, for example by listing questions for your accountant. The decision stays with you.
+
+## Score again every six months
+
+Your business changes, and so do the tools. A task that scored low in January may be worth a test in July.
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
 

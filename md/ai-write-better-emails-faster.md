@@ -6,33 +6,80 @@ Productivity
 # How to Write Clear Work Emails Faster with AI
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 2 min read
+Updated December 2026 · 3 min read
 
-Most work emails fail for one reason: the reader cannot tell what you want. AI can help you draft quickly, but you still decide the message.
+A work email has one job: the reader should know what you want within a few seconds. AI can draft one quickly, but it tends to add polite filler that hides the point. Here is how to get short drafts that sound like you.
 
-## 1. Write the goal first
+## Write one sentence first
 
-Before you open any tool, write one sentence: "I need [person] to [do something] by [date]." If you cannot write it, the email is not ready.
+> I need **[person]** to **[do something]** by **[date]**.
 
-## 2. Give the assistant the facts
+If you cannot fill this in, the email is not ready, and AI cannot fix that. If the answer is "nothing, I just want them to know", say that in the first line: "No action needed."
 
-**Prompt:** "Write a short, polite email (under 120 words) to [role]. Goal: [goal]. Key facts: [facts]. End with one clear question. Tone: friendly and professional."
+## Give the assistant the facts
 
-## 3. Edit for your voice
+> **Prompt:** "Write an email to [role]. I need them to [action] by [date]. Facts: [list]. Put the request in the first two sentences. Under 100 words. Plain and friendly. No 'I hope this email finds you well'. Do not add facts."
 
-Cut filler words, replace stiff phrases with the way you really talk, and check names, dates and amounts.
+## Before and after
 
-## 4. Use a clear subject line
+> **Before:**  
+> Subject: Update  
+>   
+> Hi Dana, I hope this email finds you well. I wanted to reach out regarding the brochure we discussed. As you may recall, there were several items still outstanding, and I was wondering if you might have had a chance to look at them. Please let me know your thoughts at your earliest convenience.
 
-A good subject says what the email is about and what you need, such as "Invoice 214: payment needed by Friday."
+> **After:**  
+> Subject: Brochure: please approve page 2 by Thursday  
+>   
+> Hi Dana,  
+>   
+> Can you approve the text on page 2 by Thursday at noon? The printer needs it by 3 PM to deliver on Monday.  
+>   
+> The only change since last week is the new phone number.  
+>   
+> If Thursday does not work, tell me today and I will ask the printer for one more day.  
+>   
+> Thanks,  
+> Alex
 
-## 5. Read it out loud
+The second one has a subject that works on its own, one request, one reason and a plan if the answer is no.
 
-If you stumble while reading, your reader will too. Shorten long sentences.
+## Subject lines that do the work
 
-## 6. Never paste private data
+- "Invoice 214: payment due Friday"
+- "Question about your Tuesday order"
+- "Meeting moved to 2 PM, no reply needed"
+- "Two options for the lobby sign, please pick one"
 
-Remove bank details, passwords and personal information before using an AI tool.
+## Three emails people put off
+
+> **Saying no:**  
+> Hi [Name], thank you for thinking of us. We cannot take this on in March because our schedule is full. If May works for you, I can hold a place until Friday. If not, I understand.
+
+> **Reporting a mistake:**  
+> Hi [Name], we sent you the wrong size this morning. The right one ships today, and you should have it by Wednesday. Please keep the first one. You do not need to return it. I am sorry for the trouble.
+
+> **Asking again:**  
+> Hi [Name], is your delivery address still 40 Pine Street? I asked on Monday, and we need to know by noon tomorrow to ship this week.
+
+## Shorten a long thread
+
+> **Prompt:** "Summarize this email thread in four lines: what was decided, what is still open, who is waiting for whom, and the next date. Quote the sentence for each decision. Thread: [paste without private details]"
+
+Check the quotes against the thread before you act on them.
+
+## Sixty-second check before you send
+
+1. Is the request in the first two sentences?
+2. Are the names, dates and amounts right?
+3. Did AI add a promise, such as "we will refund you today"? Take it out unless it is true.
+4. Would you say it like this out loud?
+5. Is the file attached, and is the right person in the "To" line?
+
+## When not to use AI
+
+Write bad news about someone's job, a condolence note or a serious apology yourself. In those moments, people deserve your own words. If you are angry, write the draft with the "To" line empty and read it again tomorrow.
+
+Take out account numbers, passwords and personal details before you paste anything. For customer replies, see [how to use AI to answer customer emails](https://velixohub.in/ai-customer-emails-small-business.html).
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
 

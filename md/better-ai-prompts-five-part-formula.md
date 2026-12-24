@@ -6,39 +6,78 @@ Getting Started
 # How to Write Better AI Prompts: A Simple Five-Part Formula
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 2 min read
+Updated December 2026 · 4 min read
 
-Most disappointing AI answers come from vague requests. A clear prompt takes one extra minute to write and often saves ten minutes of fixing. Use this five-part formula.
+When an AI answer is bland or wrong, the request was often missing something. A good prompt takes a little longer to write and can save you a lot of fixing. Use these five parts: role, task, context, format and limits.
 
-## 1. Role
+## The five parts
 
-Tell the assistant who it should act as. Example: "You are an experienced bookkeeper who explains things in plain language."
+- **Role:** who the assistant should write as. "You are a friendly bookkeeper."
+- **Task:** one clear action. "Write a payment reminder email", not "help with an email".
+- **Context:** the facts it cannot know, such as who the reader is, what happened before, and dates and amounts.
+- **Format:** how the answer should look. "Under 90 words", "a table with three columns", "a numbered checklist".
+- **Limits:** what it must not do. "Use only the facts I gave."
 
-## 2. Task
+Context and limits do the most work. Without context you get something that could be for anyone. Without limits, the assistant may fill the gaps with made-up details.
 
-State exactly what you want done. "Write a polite reminder email" is better than "help with an email."
+## Before and after
 
-## 3. Context
+> **Weak:** "Write an email about a late invoice."  
+>   
+> **Better:** "You are a friendly bookkeeper. Write a payment reminder to a client we have worked with for two years and want to keep. Invoice 1042 for $450 was due December 1 and is 10 days late. Keep it under 90 words, polite and clear, with one question at the end. Use only these facts. Do not mention late fees."
 
-Give the facts the assistant cannot know: who the reader is, what happened before, and any dates or amounts. The more real details you give, the less it has to guess.
+Here is the kind of email the second prompt leads to:
 
-## 4. Format
+> **Subject:** Invoice 1042, due December 1  
+>   
+> Hi [Name],  
+>   
+> I hope your week is going well. Invoice 1042 for $450 was due on December 1, and we have not received the payment yet.  
+>   
+> If it is already on its way, thank you, and please ignore this note. If something is holding it up, I am happy to help.  
+>   
+> Could you let me know when we can expect it?
 
-Say how the answer should look: three bullet points, a table, under 100 words, or a numbered checklist.
+## A blank version to copy
 
-## 5. Limits
+> You are [role].  
+> [Action verb] a [thing] for [reader].  
+> What you need to know: [facts, dates, amounts, history].  
+> Format: [length, layout, tone].  
+> Do not [limits]. If something important is missing, ask me before you write.
 
-Add rules such as "use only the facts I gave" or "do not use technical terms." This reduces made-up details.
+The last line is worth keeping in most prompts. A question from the assistant is better than a guess.
 
-**Full example:** "You are a friendly bookkeeper. Write a payment reminder email to a client whose invoice of $450 is 10 days late. Keep it under 90 words, polite and clear, and use only these facts: invoice number 1042, due date December 1."
+## Three more examples
 
-## Improve with follow-ups
+> **Product description:** "You write for a small candle shop. Describe this candle for people buying a gift. Facts: soy wax, 8 oz, burns for about 45 hours, cedar and orange. Two sentences and three bullet points. Do not claim health benefits."  
+>   
+> **Spreadsheet:** "Column A has dates, B has categories, C has amounts, rows 2 to 200. Give me one Google Sheets formula for the total of 'Travel' in March 2026. Explain it in one sentence."  
+>   
+> **Decision:** "I run a two-person cleaning company. Compare hiring a part-time employee with using a subcontractor, in a table: cost, control, paperwork, risk. List what decides whether this worker is legally an employee, and what I should check with an accountant or lawyer."
 
-The first answer is rarely perfect. Reply with short changes such as "make it shorter," "more formal," or "add a deadline." Treat it as a conversation instead of a single question.
+## Show an example of what you like
 
-## Always check the result
+If you want your own style, paste two short things you wrote and say, "Match the tone of these, but do not copy the sentences." This often works better than words like "professional" or "engaging", which mean different things to different people.
 
-Read the answer carefully before using it. A good prompt lowers errors but never removes them.
+## Fix the answer in steps
+
+The first answer is a draft. Change one thing at a time:
+
+- "Cut it by half."
+- "The second paragraph sounds stiff. Make it sound like a person talking."
+- "Give me three different openings."
+- "Which facts in this answer did I not give you?"
+
+The last one helps you find invented details, but it does not catch them all. If the chat has gone in circles, start a new one with a better first prompt.
+
+## Save the ones that work
+
+Keep a document with your five best prompts and replace the details with [brackets]. After a month you will have a small library that fits your business.
+
+## Before you use the result
+
+Check names, numbers and claims. A good prompt lowers the number of mistakes, but it does not remove them. Our [fact-checking guide](https://velixohub.in/how-to-fact-check-ai-answers.html) takes a few minutes. Leave private details out of the prompt too: here is [what not to paste](https://velixohub.in/what-not-to-paste-into-ai-tools.html).
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
 
