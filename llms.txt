@@ -76,3 +76,24 @@ All guides are free to read. Guides explain a method step by step, include templ
 - [Privacy policy](https://velixohub.in/privacy.html)
 - [Terms](https://velixohub.in/terms.html)
 - [Disclaimer](https://velixohub.in/disclaimer.html)
+
+## More guides
+
+- [AI Images for Small Business Social Posts: A Practical Guide](https://velixohub.in/ai-image-generator-for-small-business-social-posts.html): How to write better AI image prompts for small business social media posts, what to avoid, and a simple workflow with examples.
+- [10 AI Prompts for Small Business Tasks (With a Simple Prompt Formula)](https://velixohub.in/ai-prompts-for-small-business-tasks.html): A five-part prompt formula and ten ready-to-adapt AI prompts for customer replies, product descriptions, emails, social posts and more.
+- [How to Calculate Freelance Project Profit Before Accepting a Client](https://velixohub.in/calculate-freelance-project-profit-before-accepting.html): Estimate the profit of a freelance project before you say yes. A simple formula, a worked example and ways to protect your margin.
+- [Email Subject Line Examples for Business: 18 Ideas You Can Adapt](https://velixohub.in/email-subject-line-examples-for-business.html): Eighteen practical business email subject line examples, simple rules for writing them, and a way to test your own lines before sending.
+- [How Many Words Should a Blog Post Have? A Practical Guide](https://velixohub.in/how-many-words-should-a-blog-post-have.html): There is no perfect blog post length. Learn practical word count ranges for common post types and how to decide the right length for your topic.
+- [How to Calculate Your Break-Even Point (With Example)](https://velixohub.in/how-to-calculate-break-even-point-small-business.html): Learn the break-even formula, see a worked example and use it to set prices and sales targets for a small business.
+- [How to Calculate Your GPA Step by Step](https://velixohub.in/how-to-calculate-gpa.html): A clear walkthrough of how GPA works, with a worked example, weighted vs unweighted GPA and how to combine semesters.
+- [How to Calculate a Percentage Discount (Formulas and Examples)](https://velixohub.in/how-to-calculate-percentage-discount.html): Simple formulas for sale price, savings, discount percentage and stacked discounts, with worked examples.
+- [How to Price Handmade Products on Etsy (Fees Included)](https://velixohub.in/how-to-price-handmade-products-for-etsy.html): A step-by-step way to price handmade items so Etsy fees, materials and your time are covered and you still make a profit.
+
+## More free tools
+
+- [Break-Even Calculator](https://velixohub.in/break-even-calculator.html): Free break-even calculator. Enter fixed costs, price and variable cost per unit to find break-even units, revenue and units for a profit goal.
+- [Discount and Sale Price Calculator](https://velixohub.in/discount-calculator.html): Free discount calculator. Enter the original price, discount percentage and optional tax to see the sale price, how much you save and the final price at checkout.
+- [Etsy Fee and Profit Calculator](https://velixohub.in/etsy-fee-calculator.html): Free Etsy fee calculator. Enter price, shipping and costs to estimate fees, profit and margin. Fee rates are editable.
+- [GPA Calculator](https://velixohub.in/gpa-calculator.html): Free GPA calculator on a 4.0 scale. Add your courses, credits and letter grades to get your semester GPA, and optionally your new cumulative GPA.
+- [Meeting Cost Calculator](https://velixohub.in/meeting-cost-calculator.html): Free meeting cost calculator. Enter attendees, average hourly cost and duration to see what a meeting costs, plus the yearly cost of a recurring meeting.
+- [Time Card Calculator](https://velixohub.in/time-card-calculator.html): Free time card calculator. Enter start, end and break times for each day to get daily and weekly hours, overtime and estimated pay. Handles overnight shifts.

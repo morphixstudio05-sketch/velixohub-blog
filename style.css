@@ -121,3 +121,4 @@ nav a{white-space:nowrap}
 @media(max-width:480px){header.top .wrap{padding:0 14px}nav a{margin-left:11px;font-size:14px}.brand{font-size:19px}}
 
 .toolcta{margin:28px 0}.toolcta h2{font-size:20px;margin:0 0 12px}.toolcta-g{display:grid;grid-template-columns:1fr 1fr;gap:12px}.toolcta-i{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;text-decoration:none;color:inherit}.toolcta-i b{display:block;color:var(--ac);margin-bottom:4px}.toolcta-i span{font-size:14px;color:var(--mut)}@media(max-width:560px){.toolcta-g{grid-template-columns:1fr}}
+.prose code{font-size:.85em;overflow-wrap:anywhere}
