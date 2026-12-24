@@ -7,7 +7,7 @@ Simple calculators and generators for US freelancers and small sellers. No sign-
 
 ## All tools
 
-21 free tools, each with a short guide to using the result.
+22 free tools, each with a short guide to using the result.
 
 Taxes
 
@@ -104,6 +104,12 @@ Finance
 ### [Etsy Fee and Profit Calculator](https://velixohub.in/etsy-fee-calculator.html)
 
 Estimate Etsy fees and your profit on a sale. Rates are editable.
+
+Finance
+
+### [Embroidery Pricing Calculator](https://velixohub.in/embroidery-pricing-calculator.html)
+
+Work out what to charge for machine embroidery, per item and by order size.
 
 Productivity
 
