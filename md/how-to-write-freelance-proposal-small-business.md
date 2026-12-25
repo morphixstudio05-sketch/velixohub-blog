@@ -42,7 +42,7 @@ Keep this to a short paragraph: one or two relevant projects or skills, and how 
 
 ### 7. Next steps
 
-Tell the client exactly what to do: "Reply to this email to accept. I will send the invoice and a start date within one business day." Add an expiry date for the offer, for example 14 days.
+Tell the client exactly what to do: "Reply to this email to accept. I will send the invoice and a start date within one business day." Add an expiration date for the offer, for example 14 days.
 
 ## A worked example
 
@@ -80,7 +80,7 @@ Follow up once after three or four days with a short, friendly message. Once the
 - Dates and what you need from the client
 - Total price and payment schedule
 - One short "why me" paragraph
-- One clear next step and an expiry date
+- One clear next step and an expiration date
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
 

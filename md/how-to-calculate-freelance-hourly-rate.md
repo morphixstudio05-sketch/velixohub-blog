@@ -18,7 +18,7 @@ Other freelancers have different costs, skills, taxes and hours. A rate that wor
 
 ### 1. Decide your yearly income goal
 
-This is the amount you want to take home before tax, to live on and save. Be honest and specific, for example $40,000 a year.
+This is the amount you want to take home after tax, to live on and save. Be honest and specific, for example $40,000 a year.
 
 ### 2. Add your yearly business costs
 
@@ -26,7 +26,7 @@ Include software, equipment, internet, courses, insurance, accounting and anythi
 
 ### 3. Add a tax allowance
 
-Freelancers usually pay their own taxes. The percentage depends on your country and income, so check with a local tax professional. Many people set aside a fixed share of income so there is no surprise at tax time.
+Freelancers usually pay their own taxes. The percentage depends on your income, filing status and state, so check with a tax professional. Many people set aside a fixed share of income so there is no surprise at tax time.
 
 ### 4. Count your real billable hours
 
@@ -41,14 +41,16 @@ Required income = income goal + business costs + tax allowance. Hourly rate = re
 **Example (fictional, for illustration only):**  
  Income goal: $36,000  
 Business costs: $3,000  
-Tax allowance: 15% of the total needed  
+Tax allowance: 20% of your income before tax  
  Working weeks: 46 (after vacation and sick days)  
 Hours per week: 30, of which 60% are billable  
   
- Before tax allowance: $36,000 + $3,000 = $39,000  
- With tax allowance: $39,000 / 0.85 = about $45,900  
+ Income with tax allowance: $36,000 / 0.80 = $45,000  
+ With business costs: $45,000 + $3,000 = $48,000  
  Billable hours: 46 weeks x 30 hours x 0.60 = 828 hours  
- **Hourly rate: $45,900 / 828 = about $55 per hour**
+ **Hourly rate: $48,000 / 828 = about $58 per hour**
+
+The 20% is close to the 2026 federal income and self-employment tax for a single person with $45,000 of profit and no other income. Many states also tax income, so your share may need to be higher.
 
 Try your own figures in our [Freelance Hourly Rate Calculator](https://velixohub.in/freelance-hourly-rate-calculator.html). It runs in your browser and does not store anything.
 

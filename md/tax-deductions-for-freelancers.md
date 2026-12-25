@@ -35,7 +35,7 @@ So do not buy things only for the deduction. You would spend $1,000 to save abou
 - **Office supplies and postage** (line 18).
 - **Phone and internet:** the business share (line 25). The basic charge for the first landline in your home does not count.
 - **Professional fees:** an accountant, a lawyer for a contract, and the cost of preparing the business part of your return (line 17).
-- **Business insurance**, such as liability cover (line 15).
+- **Business insurance**, such as liability coverage (line 15).
 - **Bank fees and interest** on business accounts and debt.
 
 ## People you pay

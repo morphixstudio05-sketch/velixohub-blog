@@ -54,7 +54,7 @@ Invoice [number] for [amount] is now 14 days overdue. Please confirm by [date] w
 Thank you,  
 [Your name]
 
-Only mention fees or consequences that you agreed in writing beforehand. If a large amount is at stake, get advice that applies to your country before taking formal steps.
+Only mention fees or consequences that you agreed in writing beforehand. If a large amount is at stake, get advice that applies to your state before taking formal steps.
 
 ## Tips for getting paid faster
 
