@@ -5,7 +5,7 @@
 
 Work out your taxes, rates and fees. Send better invoices, proposals and emails. Written for the US, with nothing to sign up for.
 
-23 free tools, 58 guides, no sign-up needed.
+23 free tools, 59 guides, no sign-up needed.
 
 ## You sent the invoice. What do you really keep?
 
@@ -37,6 +37,7 @@ Federal dates for the 2026 tax year.
 - [Tax Deductions for Freelancers: A Plain 2026 List](https://velixohub.in/tax-deductions-for-freelancers.html): What US freelancers can deduct on Schedule C for 2026, what a deduction really saves, and which costs to leave out.
 - [Mileage Deduction for the Self-Employed: 2026 Rates and Log](https://velixohub.in/mileage-deduction-self-employed.html): How to deduct business miles with both 2026 IRS rates, which trips count, and what to write in your mileage log.
 - [Home Office Deduction for Freelancers: Two Methods Compared](https://velixohub.in/home-office-deduction-freelancers.html): Who can claim the home office deduction, and how the $5 per square foot method compares with actual expenses.
+- [Year-End Inventory Count for Handmade Sellers (With Example)](https://velixohub.in/year-end-inventory-handmade-sellers.html): How to count unsold stock on December 31, work out cost of goods sold for Schedule C, and why a late December supply order may not cut your tax.
 - [Sales Tax for Online Sellers: When You Need to Collect It](https://velixohub.in/sales-tax-for-online-sellers.html): When US online sellers must collect sales tax: home state, $100,000 limits, the 200-order rule and marketplace sales.
 - [PayPal vs Stripe vs Bank Transfer: What Getting Paid Costs](https://velixohub.in/paypal-vs-stripe-vs-bank-transfer-fees.html): Compare US fees for PayPal, Stripe and bank transfer on $500, $2,000 and $5,000 invoices, and choose what to offer clients.
 - [Client Won't Pay a Freelance Invoice? Your Options in the US](https://velixohub.in/client-wont-pay-freelance-invoice-us.html): Steps for US freelancers when a client does not pay: state freelance laws, a demand letter template, small claims and late fees.

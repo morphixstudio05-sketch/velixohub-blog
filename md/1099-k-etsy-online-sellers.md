@@ -45,7 +45,7 @@ This is a made-up Etsy seller with 640 orders in the year.
 
 In this example the taxable profit is about $11,000, not $22,500. Other business costs, such as mileage or booth fees, could lower it further. Without records of those costs, it would be hard to prove the difference. Marketplaces usually let you download yearly statements with your sales, fees and shipping labels, so save them each January.
 
-Unsold stock and large equipment have their own rules. Ask a tax professional if those are a big part of your costs.
+Unsold stock and large equipment have their own rules. For stock, see [how to do a year-end inventory count](https://velixohub.in/year-end-inventory-handmade-sellers.html). Ask a tax professional if those are a big part of your costs.
 
 ## What to keep during the year
 
