@@ -136,7 +136,7 @@ const presets={single:[400,1.5,1,2],multi:[550,0,1,2],heads:[550,0,4,5]};
 const dur=m=>{const t=Math.round(m),h=Math.floor(t/60);return h?h+" hr "+t%60+" min":t+" min";};
 const row=(cells,cls)=>{const r=document.createElement("tr");if(cls)r.className=cls;cells.forEach(c=>{const d=document.createElement("td");d.textContent=c;r.append(d);});return r;};
 function problem(v){
-for(const i of ids)if($(i).validity.badInput||!isFinite(v[i])||v[i]<0)return"Please use numbers of 0 or more in every box.";
+for(const i of ids)if($(i).value===""||$(i).validity.badInput||!isFinite(v[i])||v[i]<0)return"Please use numbers of 0 or more in every box.";
 if(v.sc<=0)return"Enter the number of stitches.";
 if(v.qt<1||v.qt%1)return"The number of items must be a whole number, 1 or more.";
 if(v.hd<1||v.hd%1)return"Heads must be a whole number, 1 or more.";

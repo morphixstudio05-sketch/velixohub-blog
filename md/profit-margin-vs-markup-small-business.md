@@ -59,7 +59,7 @@ Break-even tells you how many sales you need to cover your fixed costs. The form
 
 ## How to use our calculator
 
-Enter your cost and price, or your cost and target margin, in the [Profit Margin Calculator](https://velixohub.in/profit-margin-calculator.html). It shows profit, margin, markup and the price needed for the margin you want. Nothing you enter is stored.
+Enter your cost and price, or your cost and target margin, in the [Profit Margin Calculator](https://velixohub.in/profit-margin-calculator.html). It shows profit, margin, markup and the price needed for the margin you want. Nothing you enter is stored. Florists can see markup and real profit side by side in the [Floral Pricing Calculator](https://velixohub.in/floral-pricing-calculator.html).
 
 ## If your margin is too low
 

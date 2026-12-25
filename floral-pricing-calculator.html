@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Floral Pricing Calculator for Florists | Velixohub</title>
+<meta name="description" content="Free floral pricing calculator for US florists. Price a bouquet by stems, markup and labor, check your real profit, and see how many bunches to buy.">
+<link rel="canonical" href="https://velixohub.in/floral-pricing-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6e4f'/%3E%3Cpath d='M16 18l16 30 16-30' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0b6e4f">
+<meta property="og:type" content="website"><meta property="og:title" content="Free Floral Pricing Calculator for Florists | Velixohub">
+<meta property="og:description" content="Free floral pricing calculator for US florists. Price a bouquet by stems, markup and labor, check your real profit, and see how many bunches to buy."><meta property="og:url" content="https://velixohub.in/floral-pricing-calculator.html"><meta property="og:site_name" content="Velixohub">
+<meta property="og:image" content="https://velixohub.in/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Velixohub: practical AI guides for small businesses and freelancers">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://velixohub.in/og-image.png">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Velixohub" href="rss.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Floral Pricing Calculator", "description": "Free floral pricing calculator for US florists. Price a bouquet by stems, markup and labor, check your real profit, and see how many bunches to buy.", "url": "https://velixohub.in/floral-pricing-calculator.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Velixohub"}}</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6Z5ZVXF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script src="/webmcp.js" defer></script>
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></a>
+<nav><a href="index.html#guides">Guides</a><a href="tools.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+<div class="narrow"><div class="crumbs"><a href="index.html">Home</a> &rsaquo; <a href="tools.html">Free Tools</a> &rsaquo; Finance</div>
+<article class="art"><span class="tag">Finance &middot; Free tool</span><h1>Floral Pricing Calculator</h1>
+<p class="lead2">Price a bouquet or arrangement from its stems. See the usual florist markup price, what you really earn at that price, and how many bunches to buy. Free, with no sign-up and no email needed.</p>
+<style>.hint{font-size:13px;color:var(--mut);margin:5px 0 0;line-height:1.45}.tool h2{font-size:18px;margin:26px 0 0}.tool h2:first-child{margin-top:0}.warn{font-size:14.5px;margin:12px 0 0;font-weight:600}.warn:empty{display:none}.scroll{overflow-x:auto}.etab{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 0}.etab th,.etab td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line)}.etab th:first-child,.etab td:first-child{text-align:left;overflow-wrap:anywhere}.etab .now td{font-weight:700;color:var(--ac)}
+.frow{display:grid;grid-template-columns:minmax(0,1fr) 90px 104px 104px 44px;gap:8px;margin:10px 0 0;align-items:end}.frow label{display:block;font-size:12.5px;color:var(--mut);margin:0 0 4px}.frow input{padding:11px 9px}.frow .x{height:46px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;font-size:20px;cursor:pointer}@media(max-width:560px){.frow{grid-template-columns:repeat(3,minmax(0,1fr));padding-bottom:12px;border-bottom:1px solid var(--line)}.frow .nm{grid-area:1/1/2/3}.frow .x{grid-area:1/3/2/4;width:44px;justify-self:end}}</style>
+<div class="tool">
+<h2>1. Flowers and greenery in one arrangement</h2>
+<div id="fl"></div>
+<button class="btn2" id="add" type="button">+ Add a flower</button>
+<div class="two"><div>
+<label class="lbl" for="qt">How many of this arrangement?</label><input id="qt" type="number" min="0" step="any" inputmode="decimal" value="1">
+<label class="lbl" for="ls">Stem loss (%)</label><input id="ls" type="number" min="0" max="100" step="any" inputmode="decimal" value="10" aria-describedby="ls-h"><p class="hint" id="ls-h">Stems that break or are not good enough to use. This also affects your real cost and how many stems to buy. If your markup already covers loss, keep your real loss here and lower the flower markup instead.</p>
+</div><div>
+<label class="lbl" for="vs">Vase or container, each ($)</label><input id="vs" type="number" min="0" step="any" inputmode="decimal" value="6" aria-describedby="vs-h"><p class="hint" id="vs-h">Enter 0 for a hand-held bouquet with no vase.</p>
+<label class="lbl" for="su">Other supplies, each ($)</label><input id="su" type="number" min="0" step="any" inputmode="decimal" value="3" aria-describedby="su-h"><p class="hint" id="su-h">Foam, tape, ribbon, wrap, card.</p>
+</div></div>
+<h2>2. Your markup</h2>
+<div class="two"><div>
+<label class="lbl" for="ty">Type of design</label><select id="ty" aria-describedby="ty-h"><option value="20">Standard arrangement</option><option value="35">Hand-held bouquet</option><option value="50">Hand-wired or taped work</option></select><p class="hint" id="ty-h">Fills in a usual labor share. You can change it.</p>
+<label class="lbl" for="lb">Design labor (% of the retail price)</label><input id="lb" type="number" min="0" max="100" step="any" inputmode="decimal" value="20">
+</div><div>
+<label class="lbl" for="mf">Flower and greenery markup (times cost)</label><input id="mf" type="number" min="0" step="any" inputmode="decimal" value="3.5">
+<label class="lbl" for="ms">Container and supplies markup (times cost)</label><input id="ms" type="number" min="0" step="any" inputmode="decimal" value="2">
+<label class="lbl" for="rd">Round the price up to</label><select id="rd"><option value="0.01">The next cent</option><option value="1" selected>The next dollar</option><option value="5">The next $5</option></select>
+</div></div>
+<h2>3. Your real costs</h2>
+<div class="two"><div>
+<label class="lbl" for="mk">Minutes to make each one</label><input id="mk" type="number" min="0" step="any" inputmode="decimal" value="30">
+<label class="lbl" for="st">Other minutes for the order</label><input id="st" type="number" min="0" step="any" inputmode="decimal" value="20" aria-describedby="st-h"><p class="hint" id="st-h">Talking to the customer, buying, cleaning stems, packing.</p>
+<label class="lbl" for="rt">Pay for your time ($ per hour)</label><input id="rt" type="number" min="0" step="any" inputmode="decimal" value="25">
+<label class="lbl" for="lo">Leftover stems from the bunches</label><select id="lo" aria-describedby="lo-h"><option value="use">I use them in other orders</option><option value="waste">They go to waste</option></select><p class="hint" id="lo-h">If you have no other orders, choose &ldquo;They go to waste.&rdquo; This changes your profit, not the florist markup price.</p>
+</div><div>
+<label class="lbl" for="oh">Overhead (% of your sales)</label><input id="oh" type="number" min="0" max="100" step="any" inputmode="decimal" value="25" aria-describedby="oh-h"><p class="hint" id="oh-h">Rent, cooler, van, ads, software. Often lower for a home studio.</p>
+<label class="lbl" for="fp">Card fee (%)</label><input id="fp" type="number" min="0" max="100" step="any" inputmode="decimal" value="3">
+<label class="lbl" for="ff">Fixed card fee per order ($)</label><input id="ff" type="number" min="0" step="any" inputmode="decimal" value="0.30">
+<label class="lbl" for="mg">Profit you want after your pay (%)</label><input id="mg" type="number" min="0" max="100" step="any" inputmode="decimal" value="10">
+</div></div>
+<h2>4. Your price</h2>
+<div class="two"><div><label class="lbl" for="us">Price to use</label><select id="us"><option value="markup">Florist markup price</option><option value="target">Price for the profit I want</option><option value="own">My own price</option></select></div><div><label class="lbl" for="my">My own price, each ($)</label><input id="my" type="number" min="0" step="any" inputmode="decimal" placeholder="For example 95"></div></div>
+<div class="stats2" aria-live="polite"><div><b id="oP">-</b>Price each</div><div><b id="oT">-</b>Order total</div><div><b id="oR">-</b>Profit after your pay</div><div><b id="oH">-</b>You earn per hour of work</div></div>
+<p class="warn" id="msg" role="status"></p>
+<div class="scroll"><table class="etab"><thead><tr><th scope="col">Compare prices</th><th scope="col">Each</th><th scope="col">Profit on the order</th></tr></thead><tbody id="cmp"></tbody></table></div>
+<h2>Where the money goes</h2>
+<div class="scroll"><table class="etab"><tbody id="brk"></tbody></table></div>
+<h2>What to buy</h2>
+<div class="scroll"><table class="etab"><thead><tr><th scope="col">Flower</th><th scope="col">Stems needed</th><th scope="col">Bunches</th><th scope="col">Cost</th><th scope="col">Stems left</th></tr></thead><tbody id="buy"></tbody></table></div>
+<p class="hint">Stems needed include your stem loss. You usually have to buy whole bunches, so the bill can be higher than the cost of the stems you use.</p>
+<h2>Quote for your customer</h2>
+<label class="lbl" for="qo">Ready to copy (you can edit it)</label><textarea id="qo" rows="5"></textarea>
+<button class="btn2" id="cp" type="button">Copy the quote</button> <span class="hint" id="cpd" role="status"></span>
+</div>
+<div id="ratings"></div><script src="/ratings.js?v=1" defer></script>
+<div class="prose"><h2>How the florist markup price works</h2>
+<ol><li><b>Flower cost</b> = stems used &times; price per stem &divide; (1 &minus; stem loss).</li><li><b>Marked-up goods</b> = flower cost &times; flower markup, plus container and supplies &times; their markup.</li><li><b>Price</b> = marked-up goods &divide; (1 &minus; labor share), rounded up. If labor is 20% of the retail price, the goods are the other 80%.</li></ol>
+<p>The starting markups and labor shares follow a Society of American Florists <a href="https://safnow.org/wp-content/uploads/2015/09/Wed-Bliss-Price-and-Profit_Mar15.pdf" rel="nofollow">pricing article from 2015</a>: 3.5 times cost for flowers and foliage, 2 times for containers and supplies, and labor at 20% of the retail price for standard arrangements, 35% for hand-held bouquets and 50% for hand-wired or taped work. A <a href="https://safnow.org/wp-content/uploads/2018/09/SAFconv18_AreYouSellingYourselfShort-Handout.pdf" rel="nofollow">2018 handout from the same group</a> uses 2.5 times for hard goods. These are customs, not rules, so set the numbers that fit your shop. The other starting numbers, such as stem loss, pay and overhead, are our examples. Replace them with your own.</p>
+<p>Some florists add labor on top of the marked-up goods instead. Adding 20% on top gives a lower price than making labor 20% of the retail price.</p>
+<h2>Why check the real profit too</h2>
+<p>A markup does not know how long you worked, what your rent is, or that you had to buy 25 roses to use 8. The second part of the calculator takes away your pay, overhead, card fees and flowers to show what is left. It also works out the lowest price that covers all of that, and the price for the profit you want.</p>
+<h2>Worked example</h2>
+<p>These are the numbers filled in above. One arrangement uses 8 roses at $1.30 a stem, 4 spray roses at $1.60 and 4 stems of eucalyptus at $1.20. That is $21.60 of flowers, or $24.00 with a 10% stem loss. Marked up 3.5 times, it is $84.00. The vase and supplies cost $9.00, marked up 2 times to $18.00. The total of $102.00 divided by 0.80 for labor gives $127.50, which rounds up to $128. Your 50 minutes cost $20.83 at $25 an hour, overhead is $32.00 and the card fee $4.14, so $38.03 is left as profit. But the whole bunches cost $60.50. If the leftover stems go to waste, the profit drops to $1.53.</p>
+<h2>Numbers to compare with</h2>
+<ul><li>The Society of American Florists <a href="https://safnow.org/wp-content/uploads/2015/09/COGSLaborFacilit_Mar14.pdf" rel="nofollow">suggested in 2014</a> that flowers and greens should cost no more than 25% of the retail price of an arrangement, and all goods in it no more than 33%.</li><li>The same article called 10% of sales a realistic profit goal for a retail florist, and gave 10% of sales as the most to spend on rent, utilities and other facility costs. Overhead here also includes things like ads, a van and software, so it is higher.</li></ul>
+<h2>Pricing wedding flowers</h2>
+<p>Price each design on its own, for example the bridal bouquet first and then the centerpieces, and add the totals. The buying list is for one design at a time, so if the same flower is in several designs, add up the stems before you round to whole bunches. Delivery, setup, rentals and teardown are not included here. Price them as separate lines, with your team&#x27;s hours and travel.</p>
+<h2>FAQ</h2>
+<p><b>How do I find the price per stem?</b> Divide the bunch price by the number of stems. A $32.50 bunch of 25 roses is $1.30 a stem. The calculator does this for you. Add freight to the bunch price if you pay for shipping.</p>
+<p><b>Is my own pay part of the profit?</b> No. Your hourly pay is counted as a cost. &ldquo;You earn per hour of work&rdquo; adds your pay and the profit together, before income tax. It counts only the minutes you enter, so include time for quotes, buying and cleanup.</p>
+<p><b>Does the price include sales tax?</b> No. Many states tax flower sales, and the rules differ, so check with your state. The <a href="sales-tax-calculator.html">Sales Tax Calculator</a> can add your rate.</p>
+<p><b>Are my numbers stored?</b> No. The calculator runs in your browser and your numbers are not sent to us.</p></div>
+<p class="note">Velixohub tools are free to use and run entirely in your browser. They are provided for general information and are not professional financial, legal or tax advice. Velixohub is not affiliated with the Society of American Florists.</p>
+<div class="related"><h2>Related guides</h2><div class="grid"><article class='card'><span class='tag'>Guide</span><h3><a href='profit-margin-vs-markup-small-business.html'>Profit Margin vs Markup for Small Business</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='how-to-calculate-break-even-point-small-business.html'>How to Calculate Your Break-Even Point</a></h3></article><article class='card'><span class='tag'>Guide</span><h3><a href='paypal-vs-stripe-vs-bank-transfer-fees.html'>PayPal vs Stripe vs Bank Transfer Fees</a></h3></article></div></div>
+</article></div>
+<script>
+/*CALC*/
+// v: numbers from the form; v.flowers: [{name,stems,bunch,per}], stems are for one arrangement.
+function floral(v){
+const pct=x=>x/100,q=v.qt,keep=1-pct(v.ls);
+const upTo=(n,step)=>Math.ceil(n/step-1e-7)*step;
+const buy=v.flowers.map(f=>{const need=Math.ceil(q*f.stems/keep-1e-7),bunches=Math.ceil(need/f.per);
+return{name:f.name,need,bunches,cost:bunches*f.bunch,left:bunches*f.per-need};});
+const stemCost=v.flowers.reduce((s,f)=>s+q*f.stems*f.bunch/f.per/keep,0);
+const buyCost=buy.reduce((s,b)=>s+b.cost,0);
+const goods=q*(v.vs+v.su),flowers=v.lo==="waste"?buyCost:stemCost;
+const workMin=q*v.mk+v.st,labor=workMin/60*v.rt;
+const fixed=flowers+goods+labor+v.ff,share=pct(v.oh)+pct(v.fp);
+const markup=upTo((stemCost*v.mf+goods*v.ms)/(1-pct(v.lb))/q,v.rd);
+const at=each=>{const total=each*q,over=total*pct(v.oh),fees=total*pct(v.fp)+v.ff,profit=total-flowers-goods-labor-over-fees;
+return{each,total,over,fees,profit,perHour:workMin>0?(profit+labor)/(workMin/60):NaN,margin:total>0?profit/total*100:NaN};};
+const need=m=>1-share-m>1e-9?upTo(fixed/(1-share-m)/q,v.rd):null;
+return{buy,buyCost,stemCost,flowers,goods,labor,workMin,at,markup,target:need(pct(v.mg)),even:need(0)};
+}
+/*END*/
+const $=id=>document.getElementById(id);
+const usd=n=>{if(n===null||!isFinite(n))return"-";const r=Math.round(n*100)/100;return(r===0?0:r).toLocaleString("en-US",{style:"currency",currency:"USD"});};
+const p1=n=>isFinite(n)?Math.round(n*10)/10+"%":"-";
+const ids=["qt","ls","vs","su","lb","mf","ms","mk","st","rt","oh","fp","ff","mg"];
+const dur=m=>{const t=Math.round(m),h=Math.floor(t/60);return h?h+" hr "+t%60+" min":t+" min";};
+const row=(cells,cls)=>{const r=document.createElement("tr");if(cls)r.className=cls;cells.forEach(c=>{const d=document.createElement("td");d.textContent=c;r.append(d);});return r;};
+let n=0;
+function addFlower(name,stems,bunch,per,focus){
+const r=document.createElement("div");r.className="frow";n++;
+[["nm","Flower","text",name],["fs","Stems used","number",stems],["fb","Bunch price ($)","number",bunch],["fc","Stems in bunch","number",per]].forEach(([c,l,t,val])=>{
+const d=document.createElement("div"),la=document.createElement("label"),i=document.createElement("input");d.className=c;la.textContent=l;la.htmlFor=i.id=c+n;i.type=t;i.value=val;
+if(t==="number"){i.min=0;i.step="any";i.inputMode="decimal";}else{i.maxLength=60;i.placeholder="Name";}
+i.addEventListener("input",calc);d.append(la,i);r.append(d);});
+const x=document.createElement("button");x.type="button";x.className="x";x.textContent="\u00d7";x.setAttribute("aria-label","Remove this flower");
+x.addEventListener("click",()=>{r.remove();calc();$("add").focus();});r.append(x);$("fl").append(r);
+if(focus)r.querySelector("input").focus();}
+function read(){
+const v={lo:$("lo").value,rd:+$("rd").value};let bad="";
+for(const i of ids){v[i]=+$(i).value;if($(i).value===""||$(i).validity.badInput||!isFinite(v[i])||v[i]<0)bad="Please use numbers of 0 or more in every box.";}
+v.flowers=[...document.querySelectorAll(".frow")].map((r,k)=>{const g=c=>r.querySelector("."+c+" input");
+const f={name:g("nm").value.trim()||"Flower "+(k+1),stems:+g("fs").value,bunch:+g("fb").value,per:+g("fc").value};
+if(["fs","fb","fc"].some(c=>g(c).validity.badInput)||f.stems<0||f.bunch<0||f.per<0)bad=bad||"Please use numbers of 0 or more for "+f.name+".";
+else if(f.stems>0&&(f.per<1||f.per%1))bad=bad||"Enter how many stems are in a bunch of "+f.name+" (a whole number, 1 or more).";
+return f;}).filter(f=>f.stems>0);
+if(!bad){
+if(v.qt<1||v.qt%1)bad="The number of arrangements must be a whole number, 1 or more.";
+else if(!v.flowers.length)bad="Add at least one flower and the stems you use.";
+else if(v.ls>=100||v.lb>=100)bad="Stem loss and labor must each be below 100%.";
+else if($("us").value==="own"&&($("my").value===""||!(+$("my").value>=0)))bad="Enter your own price to see the result.";}
+return[v,bad];}
+function calc(){
+const[v,bad]=read();
+if(bad){$("msg").textContent=bad;["oP","oT","oR","oH"].forEach(i=>$(i).textContent="-");["cmp","brk","buy"].forEach(i=>$(i).replaceChildren());$("qo").value="";$("cpd").textContent="";return;}
+const r=floral(v),us=$("us").value,each=us==="own"?+$("my").value:r[us];
+$("buy").replaceChildren(...r.buy.map(b=>row([b.name,b.need,b.bunches,usd(b.cost),b.left])),row(["Total","",r.buy.reduce((s,b)=>s+b.bunches,0),usd(r.buyCost),""],"now"));
+const cell=(l,e,c)=>row([l,usd(e),e===null?"-":usd(r.at(e).profit)],c);
+$("cmp").replaceChildren(cell("Lowest price that covers everything, rounded up",r.even,""),cell("Price for the "+v.mg+"% profit you want",r.target,us==="target"?"now":""),cell("Florist markup price",r.markup,us==="markup"?"now":""),...(us==="own"?[cell("My own price",each,"now")]:[]));
+if(each===null){$("msg").textContent="Overhead, card fee and profit add up to 100% or more, so no price can reach that profit. Lower one of them.";["oP","oT","oR","oH"].forEach(i=>$(i).textContent="-");$("brk").replaceChildren();$("qo").value="";return;}
+const a=r.at(each),near=a.total>0&&a.margin>=v.mg-.05;
+$("oP").textContent=usd(each);$("oT").textContent=usd(a.total);$("oR").textContent=usd(a.profit);$("oH").textContent=usd(a.perHour);
+$("msg").textContent=a.profit<-.004?"At this price you lose "+usd(-a.profit)+" on the order after paying yourself.":near?"This price covers your costs, your pay and the profit you want.":"This price covers your costs and pay, but the profit is below the "+v.mg+"% you want.";
+$("brk").replaceChildren(row([v.lo==="waste"?"Flowers (whole bunches)":"Flowers used, with loss",usd(r.flowers)]),row(["Containers and supplies",usd(r.goods)]),row(["Your pay ("+dur(r.workMin)+")",usd(r.labor)]),row(["Overhead",usd(a.over)]),row(["Card fees",usd(a.fees)]),row(["Profit ("+p1(a.margin)+" of the price)",usd(a.profit)]),row(["Order total",usd(a.total)],"now"),row(["Flowers as a share of the price",a.total>0?p1(r.flowers/a.total*100):"-"]),row(["All goods as a share of the price",a.total>0?p1((r.flowers+r.goods)/a.total*100):"-"]));
+$("qo").value="Flower quote\n"+v.qt+(v.qt===1?" arrangement":" arrangements")+" at "+usd(each)+" each: "+usd(a.total)+"\nSales tax, delivery and setup are not included.";
+$("cpd").textContent="";
+}
+$("ty").addEventListener("change",()=>{$("lb").value=$("ty").value;calc();});
+$("my").addEventListener("input",()=>{if($("my").value!=="")$("us").value="own";calc();});
+ids.forEach(i=>$(i).addEventListener("input",calc));["rd","lo","us"].forEach(i=>$(i).addEventListener("change",calc));
+$("add").addEventListener("click",()=>{addFlower("",0,0,10,true);calc();});
+$("cp").addEventListener("click",async()=>{let ok=true;try{await navigator.clipboard.writeText($("qo").value);}catch{$("qo").select();ok=document.execCommand("copy");}$("cpd").textContent=ok?"Copied.":"Press Ctrl+C to copy.";});
+addFlower("Roses",8,32.5,25);addFlower("Spray roses",4,16,10);addFlower("Eucalyptus",4,12,10);
+calc();
+</script>
+<footer class="bot"><div class="wrap"><div class="cols">
+<div><div class="brand" style="margin-bottom:10px"><svg width='30' height='30' viewBox='0 0 64 64' aria-hidden='true'><rect width='64' height='64' rx='14' fill='#0b6e4f'/><path d='M16 18l16 30 16-30' fill='none' stroke='#fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Velixo<b>hub</b></span></div><p style="margin:0;max-width:340px">Practical AI guides and free tools for small businesses and freelancers. Clear steps, honest limits, no hype.</p></div>
+<div><h4>Explore</h4><a href="index.html#guides">All guides</a><a href="tools.html">Free tools</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+<div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a></div>
+</div><div class="copy">&copy; 2026 Velixohub. All rights reserved.</div></div></footer>
+</body></html>

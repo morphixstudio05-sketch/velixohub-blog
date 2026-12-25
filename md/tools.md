@@ -7,7 +7,7 @@ Simple calculators and generators for US freelancers and small sellers. No sign-
 
 ## All tools
 
-22 free tools, each with a short guide to using the result.
+23 free tools, each with a short guide to using the result.
 
 Taxes
 
@@ -110,6 +110,12 @@ Finance
 ### [Embroidery Pricing Calculator](https://velixohub.in/embroidery-pricing-calculator.html)
 
 Work out what to charge for machine embroidery, per item and by order size.
+
+Finance
+
+### [Floral Pricing Calculator](https://velixohub.in/floral-pricing-calculator.html)
+
+Price a bouquet by stems and markup, check your real profit and plan what to buy.
 
 Productivity
 
