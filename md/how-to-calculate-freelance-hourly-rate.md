@@ -26,7 +26,7 @@ Include software, equipment, internet, courses, insurance, accounting and anythi
 
 ### 3. Add a tax allowance
 
-Freelancers usually pay their own taxes. The percentage depends on your income, filing status and state, so check with a tax professional. Many people set aside a fixed share of income so there is no surprise at tax time.
+Freelancers usually pay their own taxes. The percentage depends on your income, filing status and state, so check with a tax professional. Many people set aside a fixed share of income so there is no surprise at tax time. In the US, see [quarterly estimated taxes for freelancers](https://velixohub.in/quarterly-estimated-taxes-freelancers.html).
 
 ### 4. Count your real billable hours
 

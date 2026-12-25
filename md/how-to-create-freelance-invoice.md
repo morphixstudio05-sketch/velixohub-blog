@@ -38,7 +38,7 @@ Add the subtotal, then any tax that applies, then the total due. Sales tax rules
 
 ### 6. State payment terms and methods
 
-Say how many days the client has to pay, which payment methods you accept, and where to send money. Mention any late-payment terms that you agreed in advance.
+Say how many days the client has to pay, which payment methods you accept, and where to send money. Mention any late-payment terms that you agreed on in advance.
 
 ### 7. Add a short thank-you line
 

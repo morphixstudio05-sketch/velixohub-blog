@@ -54,11 +54,11 @@ Invoice [number] for [amount] is now 14 days overdue. Please confirm by [date] w
 Thank you,  
 [Your name]
 
-Only mention fees or consequences that you agreed in writing beforehand. If a large amount is at stake, get advice that applies to your state before taking formal steps.
+Only mention fees or consequences that you agreed to in writing beforehand. If a large amount is at stake, get advice that applies to your state before taking formal steps.
 
 ## Tips for getting paid faster
 
-- Agree payment terms before you start work
+- Agree on payment terms before you start work
 - Send invoices promptly
 - Make paying easy with clear details
 - Ask for a deposit on larger projects
