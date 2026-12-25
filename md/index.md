@@ -5,7 +5,7 @@
 
 Work out your taxes, rates and fees. Send better invoices, proposals and emails. Written for the US, with nothing to sign up for.
 
-22 free tools, 58 guides, no sign-up needed.
+23 free tools, 58 guides, no sign-up needed.
 
 ## You sent the invoice. What do you really keep?
 
@@ -20,7 +20,7 @@ Enter one payment and see what goes to fees, job costs and federal tax, and how 
 - [Etsy Fee and Profit Calculator](https://velixohub.in/etsy-fee-calculator.html): Estimate Etsy fees and your profit on a sale. Rates are editable.
 - [IRS Mileage Calculator](https://velixohub.in/mileage-calculator.html): Total your business miles with both 2026 IRS rates.
 
-[See all 22 tools](https://velixohub.in/tools.html)
+[See all 23 tools](https://velixohub.in/tools.html)
 
 ## Tax dates to remember
 

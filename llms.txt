@@ -116,3 +116,4 @@ All guides are free to read. Guides explain a method step by step, include templ
 - [Sales Tax Calculator](https://velixohub.in/sales-tax-calculator.html): Add sales tax to a price or remove it from a total.
 - [PayPal and Stripe Fee Calculator](https://velixohub.in/paypal-stripe-fee-calculator.html): See what you keep after fees and how much to charge.
 - [Embroidery Pricing Calculator](https://velixohub.in/embroidery-pricing-calculator.html): Work out what to charge for machine embroidery, per item and by order size.
+- [Floral Pricing Calculator](https://velixohub.in/floral-pricing-calculator.html): Price a bouquet by stems and markup, check your real profit and plan what to buy.
