@@ -42,7 +42,7 @@ Show hours or units, the rate and the amount for every line.
 
 ### 8. Subtotal, tax and total due
 
-Show tax separately where it applies. Rules vary by location, so confirm yours with a qualified local professional.
+Show tax separately where it applies. Sales tax rules differ by state, and many services are not taxed, so check with your state tax agency.
 
 ### 9. Payment methods and details
 
@@ -50,7 +50,7 @@ List how to pay and where to send the money. Give one or two options, not ten. O
 
 ### 10. Payment terms
 
-State the number of days allowed and any late-payment terms you agreed in advance.
+State the number of days allowed and any late-payment terms you agreed on in advance.
 
 ## Useful extras
 

@@ -18,7 +18,7 @@ An invoice is a written request for payment. It tells the client what you did, h
 
 ### 1. Add your details
 
-Put your name or business name, address and contact email at the top. If you have a tax or business registration number, include it where your local rules require.
+Put your name or business name, address and contact email at the top. Do not put your Social Security number on an invoice. If a client needs your taxpayer ID, they normally ask for it on Form W-9.
 
 ### 2. Add the client's details
 
@@ -34,11 +34,11 @@ Describe each item in plain words, with quantity (or hours), rate and line total
 
 ### 5. Show subtotal, tax and total
 
-Add the subtotal, then any tax that applies, then the total due. Tax rules differ between countries and regions, so check what applies to you with a local professional.
+Add the subtotal, then any tax that applies, then the total due. Sales tax rules differ by state, and many services are not taxed, so check with your state tax agency.
 
 ### 6. State payment terms and methods
 
-Say how many days the client has to pay, which payment methods you accept, and where to send money. Mention any late-payment terms that you agreed in advance.
+Say how many days the client has to pay, which payment methods you accept, and where to send money. Mention any late-payment terms that you agreed on in advance.
 
 ### 7. Add a short thank-you line
 

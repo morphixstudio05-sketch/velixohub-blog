@@ -45,13 +45,13 @@ Your cost should include more than materials. Consider:
 - Payment processing fees
 - Marketplace or platform fees
 - Your own time, if you are not paying yourself
-- A share of rent, software and other overheads
+- A share of rent, software and other overhead
 
 A product that looks profitable before these costs can lose money after them.
 
 ## What is a "good" margin?
 
-It depends on your industry, so there is no single right answer. Compare with similar businesses and check that your margin is enough to cover overheads and leave something for you. A low margin can be fine for high volume, but it leaves little room for mistakes.
+It depends on your industry, so there is no single right answer. Compare with similar businesses and check that your margin is enough to cover overhead and leave something for you. A low margin can be fine for high volume, but it leaves little room for mistakes.
 
 ## Break-even in one line
 
