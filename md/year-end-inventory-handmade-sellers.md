@@ -122,7 +122,7 @@ Count as soon as you can, then work backward. Add what left your shelf since Dec
 
 If this is your shop's first year, you have no earlier method to change. Count on December 31 and use that as your ending number.
 
-If you filed for the shop in earlier years, do not just start with a new number. Materials you already deducted in an earlier year cannot be deducted again when the item sells. Changing how you account for inventory generally means filing [Form 3115](https://www.irs.gov/forms-pubs/about-form-3115). Do the count now anyway, then take it and last year's return to a CPA or enrolled agent.
+If you filed for the shop in earlier years, do not just start with a new number. Materials you already deducted in an earlier year cannot be deducted again when the item sells. Changing how you account for inventory generally means filing [Form 3115](https://www.irs.gov/forms-pubs/about-form-3115). Do the count now anyway, and take it and last year's return to a CPA or enrolled agent before you change your books.
 
 ## Next steps
 
