@@ -46,7 +46,7 @@
 const $=id=>document.getElementById(id);
 const spam=["free","winner","act now","urgent","guarantee","guaranteed","click here","buy now","limited time","100%","cash","earn money","no obligation","risk-free","congratulations","!!!"];
 // Match whole words only, so "freelance" is not flagged as "free". A plural s still counts.
-const hasSpam=(t,w)=>w==="!!!"?t.includes(w):new RegExp("(^|[^a-z0-9])"+w+"s?(?![a-z0-9])").test(t);
+const hasSpam=(t,w)=>/\W$/.test(w)?t.includes(w):new RegExp("(^|[^a-z0-9])"+w+"s?(?![a-z0-9])").test(t);
 function run(){
  const s=$("sj").value.trim();const tips=[];let sc=0;
  const words=s?s.split(/\s+/).length:0;
