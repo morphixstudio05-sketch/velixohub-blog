@@ -49,8 +49,8 @@ function syl(w){w=w.toLowerCase().replace(/[^a-z]/g,"");if(!w)return 0;if(w.leng
  w=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,"").replace(/^y/,"");const m=w.match(/[aeiouy]{1,2}/g);return m?m.length:1}
 function run(){
  const t=$("t").value.trim();
- const words=t.match(/[A-Za-z'’-]+/g)||[];
- const sents=(t.match(/[^.!?]+[.!?]+(\s|$)/g)||(t?[t]:[])).length;
+ const words=t.match(/[A-Za-z][A-Za-z'’-]*/g)||[];
+ const sents=t.split(/[.!?](?=\s|$)/).filter(x=>/[A-Za-z]/.test(x)).length;
  if(words.length<5||!sents){["fe","gl","asl","lbl"].forEach(i=>$(i).textContent="-");$("tips").innerHTML="<li>Paste at least a couple of sentences.</li>";return}
  const sy=words.reduce((a,w)=>a+syl(w),0);
  const asl=words.length/sents,asw=sy/words.length;

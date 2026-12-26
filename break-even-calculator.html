@@ -54,11 +54,13 @@
 <script>
 const $=id=>document.getElementById(id);
 const usd=n=>isFinite(n)?(Math.round(n*100)/100).toLocaleString("en-US",{style:"currency",currency:"USD"}):"-";
+// Ignore tiny floating-point leftovers (19.99 - 9.99 is not exactly 10) before rounding up.
+const units=n=>Math.ceil(+n.toFixed(6));
 function calc(){const fc=+$("fc").value,sp=+$("sp").value,vc=+$("vc").value,tp=+$("tp").value;const cm=sp-vc;
 $("cm").textContent=usd(cm);
 if(cm<=0){["bu","br","tu"].forEach(i=>$(i).textContent="-");return}
-$("bu").textContent=Math.ceil(fc/cm).toLocaleString("en-US");$("br").textContent=usd(Math.ceil(fc/cm)*sp);
-$("tu").textContent=Math.ceil((fc+tp)/cm).toLocaleString("en-US");}
+$("bu").textContent=units(fc/cm).toLocaleString("en-US");$("br").textContent=usd(units(fc/cm)*sp);
+$("tu").textContent=units((fc+tp)/cm).toLocaleString("en-US");}
 document.querySelectorAll(".tool input").forEach(i=>i.addEventListener("input",calc));calc();
 </script>
 <footer class="bot"><div class="wrap"><div class="cols">
