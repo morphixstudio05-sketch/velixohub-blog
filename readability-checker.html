@@ -50,7 +50,7 @@ function syl(w){w=w.toLowerCase().replace(/[^a-z]/g,"");if(!w)return 0;if(w.leng
 function run(){
  const t=$("t").value.trim();
  const words=t.match(/[A-Za-z][A-Za-z'’-]*/g)||[];
- const sents=t.split(/[.!?]+(?=\s|$)|[.!?]+["'”’)\]]+(?=\s+[^a-z\s]|\s*$)/).filter(x=>/[A-Za-z]/.test(x)).length;
+ const sents=t.split(/[.!?](?=\s|$)/).filter(x=>/[A-Za-z]/.test(x)).length;
  if(words.length<5||!sents){["fe","gl","asl","lbl"].forEach(i=>$(i).textContent="-");$("tips").innerHTML="<li>Paste at least a couple of sentences.</li>";return}
  const sy=words.reduce((a,w)=>a+syl(w),0);
  const asl=words.length/sents,asw=sy/words.length;

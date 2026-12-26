@@ -56,7 +56,7 @@ function run(){
  $("w").textContent=words.length;
  $("c").textContent=t.length;
  $("cn").textContent=t.replace(/\s/g,"").length;
- $("s").textContent=t.split(/[.!?]+(?=\s|$)|[.!?]+["'”’)\]]+(?=\s+[^a-z\s]|\s*$)/).filter(x=>/[\p{L}\p{N}]/u.test(x)).length;
+ $("s").textContent=t.split(/[.!?](?=\s|$)/).filter(x=>/[\p{L}\p{N}]/u.test(x)).length;
  $("p").textContent=t.split(/\n\s*\n/).filter(x=>x.trim()).length;
  $("r").textContent=mins(words.length/225);
  $("sp").textContent=mins(words.length/150);
