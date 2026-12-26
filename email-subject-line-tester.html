@@ -45,6 +45,8 @@
 
 const $=id=>document.getElementById(id);
 const spam=["free","winner","act now","urgent","guarantee","guaranteed","click here","buy now","limited time","100%","cash","earn money","no obligation","risk-free","congratulations","!!!"];
+// Match whole words only, so "freelance" is not flagged as "free". A plural s still counts.
+const hasSpam=(t,w)=>w==="!!!"?t.includes(w):new RegExp("(^|[^a-z0-9])"+w+"s?(?![a-z0-9])").test(t);
 function run(){
  const s=$("sj").value.trim();const tips=[];let sc=0;
  const words=s?s.split(/\s+/).length:0;
@@ -54,7 +56,7 @@ function run(){
  add(s.length>=25&&s.length<=60,"Length is in a good range (25 to 60 characters), so it is less likely to be cut off on phones.",s.length<25?"A bit short. Add a few words so the reader knows what is inside.":"Long subject lines get cut off on mobile. Try to stay under 60 characters.",25);
  const letters=s.replace(/[^A-Za-z]/g,"");const caps=letters.length?s.replace(/[^A-Z]/g,"").length/letters.length:0;
  add(caps<0.5||letters.length<6,"Capital letters look normal.","Too many capital letters can look like shouting and may trigger spam filters.",20);
- const low=s.toLowerCase();const hit=spam.filter(w=>low.includes(w));
+ const low=s.toLowerCase();const hit=spam.filter(w=>hasSpam(low,w));
  add(hit.length===0,"No common spam trigger words found.","Spam-style words found: "+hit.join(", ")+". Consider plainer wording.",25);
  add((s.match(/[!?]/g)||[]).length<=1,"Punctuation is under control.","Several exclamation or question marks can look spammy. Use at most one.",10);
  add(/\d/.test(s)||/\?$/.test(s)||/\b(your|you)\b/i.test(low),"Includes a number, a question or direct address, which often helps it feel specific.","Try adding a specific detail such as a number, a date or the word 'you'.",10);

@@ -52,11 +52,11 @@ const stop=new Set("the a an and or but of to in on for with at by from is are w
 function mins(n){if(n===0)return"0 min";const m=n;return m<1?"under 1 min":(m<10?m.toFixed(1):Math.round(m))+" min"}
 function run(){
  const t=$("t").value;
- const words=(t.match(/[\p{L}\p{N}'’-]+/gu)||[]);
+ const words=(t.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu)||[]);
  $("w").textContent=words.length;
  $("c").textContent=t.length;
  $("cn").textContent=t.replace(/\s/g,"").length;
- $("s").textContent=(t.match(/[^.!?]+[.!?]+(\s|$)/g)||(t.trim()?[t]:[])).length;
+ $("s").textContent=t.split(/[.!?]+["'”’)\]]*(?=\s|$)/).filter(x=>/[\p{L}\p{N}]/u.test(x)).length;
  $("p").textContent=t.split(/\n\s*\n/).filter(x=>x.trim()).length;
  $("r").textContent=mins(words.length/225);
  $("sp").textContent=mins(words.length/150);
