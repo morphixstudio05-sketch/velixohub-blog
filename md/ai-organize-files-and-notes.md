@@ -60,7 +60,7 @@ A cloud folder that syncs is useful, but if you delete a file by mistake, the de
 
 ## How long to keep tax records
 
-In the US, the IRS says to keep records for 3 years in most cases, and longer in some. Keep employment tax records for at least 4 years after the tax is due or paid, whichever is later ([IRS: How long should I keep records?](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records)). Your state, bank or insurer may want longer, so check before you delete anything from the Money folder.
+In the US, the IRS says to keep records for 3 years in most cases, and longer in some. Keep employment tax records for at least 4 years after the tax is due or paid, whichever is later ([IRS: How long should I keep records?](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records)). Your state, bank or insurer may want longer, so check before you delete anything from the Money folder. For each time limit with an example, see [how long to keep business records](https://velixohub.in/how-long-to-keep-business-records.html).
 
 ## Protect the sensitive files
 

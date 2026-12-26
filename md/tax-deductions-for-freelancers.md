@@ -87,7 +87,7 @@ Costs from before your business opened follow a separate rule. You can generally
 1. Use a separate bank account and card for the business.
 2. Save each receipt as a photo or PDF, and note the business reason.
 3. Once a month, sort the costs into the groups above. Our [month-end review](https://velixohub.in/ai-end-of-month-business-review.html) can be the same 30 minutes.
-4. Keep the records at least three years after you file. Some situations need longer ([IRS: How long to keep records](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records)).
+4. Keep the records at least three years after you file. Some situations need longer ([IRS: How long to keep records](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records)). See [how long to keep business records](https://velixohub.in/how-long-to-keep-business-records.html).
 
 Once you know your real profit, use the [Self-Employment Tax Calculator](https://velixohub.in/self-employment-tax-calculator.html) to see what you owe on it. The amounts here are for tax year 2026, and states may differ. Ask a CPA or enrolled agent about large purchases or a mixed-use item you are unsure about.
 
