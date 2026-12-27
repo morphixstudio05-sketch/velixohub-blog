@@ -97,7 +97,7 @@ Customer Support
 
 A simple method for turning real customer questions into a clear FAQ page that reduces repeat emails.
 
-2 min read
+4 min read
 
 Customer Support
 
@@ -105,4 +105,4 @@ Customer Support
 
 A simple approach to answering positive and negative reviews quickly while sounding human and caring.
 
-2 min read
+3 min read

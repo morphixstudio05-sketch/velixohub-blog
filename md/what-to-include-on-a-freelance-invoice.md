@@ -6,7 +6,7 @@ Freelancing
 # What to Include on a Freelance Invoice: 10 Things Every Invoice Needs
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 4 min read
+Updated December 2026 · 2 min read
 
 Missing information is the most common reason an invoice is paid late. This checklist covers the ten things a freelance invoice should include so your client can approve and pay it without asking questions.
 
@@ -91,7 +91,7 @@ Freelancing
 
 A simple seven-part proposal structure with a worked example.
 
-2 min read
+4 min read
 
 Freelancing
 
@@ -99,7 +99,7 @@ Freelancing
 
 A five-step formula with a worked example.
 
-2 min read
+3 min read
 
 Freelancing
 
@@ -107,4 +107,4 @@ Freelancing
 
 Four short, polite templates for late invoices.
 
-2 min read
+4 min read

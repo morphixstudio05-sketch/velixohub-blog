@@ -78,7 +78,7 @@ Productivity
 
 A simple scoring method to choose which business tasks are worth handing to AI first.
 
-2 min read
+3 min read
 
 Productivity
 
@@ -86,7 +86,7 @@ Productivity
 
 A step-by-step method for turning messy meeting notes into a clear list of tasks, owners and deadlines.
 
-2 min read
+3 min read
 
 Productivity
 
@@ -94,4 +94,4 @@ Productivity
 
 A simple method for drafting short, clear emails with AI, then editing them so they sound like you.
 
-2 min read
+3 min read

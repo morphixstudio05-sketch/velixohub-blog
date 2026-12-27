@@ -89,7 +89,7 @@ Learning
 
 A practical method for turning an AI assistant into a study partner and building a realistic learning plan.
 
-2 min read
+3 min read
 
 Learning
 
@@ -97,7 +97,7 @@ Learning
 
 Practical tips for using AI to polish your job application without exaggerating or inventing experience.
 
-2 min read
+4 min read
 
 Customer Support
 

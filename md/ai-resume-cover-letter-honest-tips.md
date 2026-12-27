@@ -87,7 +87,7 @@ Learning
 
 A practical method for turning an AI assistant into a study partner and building a realistic learning plan.
 
-2 min read
+3 min read
 
 Learning
 
@@ -95,7 +95,7 @@ Learning
 
 How to describe what you need in plain English and get working spreadsheet formulas, plus how to test them.
 
-2 min read
+3 min read
 
 Customer Support
 

@@ -93,7 +93,7 @@ Getting Started
 
 Ten questions to ask before you pay for or rely on any AI tool in your business.
 
-2 min read
+3 min read
 
 Getting Started
 
@@ -101,7 +101,7 @@ Getting Started
 
 Avoid these seven common mistakes when you start using AI tools in a small business.
 
-2 min read
+3 min read
 
 Customer Support
 

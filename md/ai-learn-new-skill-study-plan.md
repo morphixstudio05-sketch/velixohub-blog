@@ -84,7 +84,7 @@ Learning
 
 How to describe what you need in plain English and get working spreadsheet formulas, plus how to test them.
 
-2 min read
+3 min read
 
 Learning
 
@@ -92,7 +92,7 @@ Learning
 
 Practical tips for using AI to polish your job application without exaggerating or inventing experience.
 
-2 min read
+4 min read
 
 Customer Support
 

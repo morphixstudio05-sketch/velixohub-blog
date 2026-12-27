@@ -79,7 +79,7 @@ Safety & Privacy
 
 AI assistants can sound confident and still be wrong. These five checks help you catch mistakes before they cost you.
 
-2 min read
+3 min read
 
 Safety & Privacy
 
@@ -87,7 +87,7 @@ Safety & Privacy
 
 A privacy checklist that explains which information to keep out of AI chat tools, and safer alternatives.
 
-2 min read
+3 min read
 
 Customer Support
 

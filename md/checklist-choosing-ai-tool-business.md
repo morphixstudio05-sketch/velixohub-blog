@@ -89,7 +89,7 @@ Getting Started
 
 A five-part prompt formula that gives clearer, more useful answers from any AI assistant.
 
-2 min read
+4 min read
 
 Getting Started
 
@@ -97,7 +97,7 @@ Getting Started
 
 Avoid these seven common mistakes when you start using AI tools in a small business.
 
-2 min read
+3 min read
 
 Customer Support
 

@@ -90,7 +90,7 @@ Productivity
 
 A step-by-step method for turning messy meeting notes into a clear list of tasks, owners and deadlines.
 
-2 min read
+3 min read
 
 Productivity
 
@@ -98,7 +98,7 @@ Productivity
 
 A realistic 60-minute weekly routine that uses AI to plan, follow up and review, without taking over your week.
 
-2 min read
+3 min read
 
 Productivity
 
@@ -106,4 +106,4 @@ Productivity
 
 A simple method for drafting short, clear emails with AI, then editing them so they sound like you.
 
-2 min read
+3 min read

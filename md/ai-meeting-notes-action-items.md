@@ -99,7 +99,7 @@ Productivity
 
 A simple scoring method to choose which business tasks are worth handing to AI first.
 
-2 min read
+3 min read
 
 Productivity
 
@@ -107,7 +107,7 @@ Productivity
 
 A realistic 60-minute weekly routine that uses AI to plan, follow up and review, without taking over your week.
 
-2 min read
+3 min read
 
 Productivity
 
@@ -115,4 +115,4 @@ Productivity
 
 A simple method for drafting short, clear emails with AI, then editing them so they sound like you.
 
-2 min read
+3 min read

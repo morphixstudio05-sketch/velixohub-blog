@@ -6,7 +6,7 @@ Freelancing
 # How to Create a Freelance Invoice (Free Template and Example)
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 5 min read
+Updated December 2026 · 3 min read
 
 A clear invoice gets you paid faster and avoids awkward questions. This guide shows how to create a freelance invoice from scratch, with a plain-text template and a worked example you can adapt.
 
@@ -100,7 +100,7 @@ Freelancing
 
 A simple seven-part proposal structure with a worked example.
 
-2 min read
+4 min read
 
 Freelancing
 
@@ -108,7 +108,7 @@ Freelancing
 
 A five-step formula with a worked example.
 
-2 min read
+3 min read
 
 Freelancing
 
@@ -116,4 +116,4 @@ Freelancing
 
 Four short, polite templates for late invoices.
 
-2 min read
+4 min read

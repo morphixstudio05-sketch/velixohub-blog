@@ -6,7 +6,7 @@ Freelancing
 # How to Write a Freelance Proposal for a Small Business (With Template)
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 5 min read
+Updated December 2026 · 4 min read
 
 A freelance proposal has one job: help a small business owner say "yes" with confidence. This guide shows what to include, in what order, with a template and a worked example you can adapt.
 
@@ -96,7 +96,7 @@ Freelancing
 
 Seven practical prompts that help freelancers draft clearer, more persuasive proposals in less time.
 
-2 min read
+4 min read
 
 Freelancing
 
@@ -104,7 +104,7 @@ Freelancing
 
 Use AI to organize your costs and prepare for pricing conversations.
 
-2 min read
+3 min read
 
 Freelancing
 
@@ -112,4 +112,4 @@ Freelancing
 
 Create a repeatable checklist that makes new clients feel welcome.
 
-2 min read
+3 min read

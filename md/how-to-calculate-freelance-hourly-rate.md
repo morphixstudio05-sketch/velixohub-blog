@@ -6,7 +6,7 @@ Freelancing
 # How to Calculate Your Freelance Hourly Rate (Step by Step)
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 5 min read
+Updated December 2026 · 3 min read
 
 Setting an hourly rate by guessing, or by copying what others charge, often leaves freelancers underpaid. This guide shows a simple way to work out a rate from your own numbers, step by step, with a worked example.
 
@@ -94,7 +94,7 @@ Freelancing
 
 A simple seven-part proposal structure with a worked example.
 
-2 min read
+4 min read
 
 Freelancing
 
@@ -102,7 +102,7 @@ Freelancing
 
 Use AI to organize your costs and prepare for pricing conversations.
 
-2 min read
+3 min read
 
 Freelancing
 
@@ -110,4 +110,4 @@ Freelancing
 
 Four short, polite templates for late invoices.
 
-2 min read
+4 min read

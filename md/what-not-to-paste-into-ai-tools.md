@@ -84,7 +84,7 @@ Safety & Privacy
 
 AI assistants can sound confident and still be wrong. These five checks help you catch mistakes before they cost you.
 
-2 min read
+3 min read
 
 Safety & Privacy
 
@@ -92,7 +92,7 @@ Safety & Privacy
 
 A one-page policy template that tells your team how to use AI tools safely and responsibly.
 
-2 min read
+3 min read
 
 Customer Support
 
