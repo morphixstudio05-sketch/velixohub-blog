@@ -7,7 +7,7 @@ Simple calculators and generators for US freelancers and small sellers. No sign-
 
 ## All tools
 
-23 free tools, each with a short guide to using the result.
+24 free tools, each with a short guide to using the result.
 
 Taxes
 
@@ -116,6 +116,12 @@ Finance
 ### [Floral Pricing Calculator](https://velixohub.in/floral-pricing-calculator.html)
 
 Price a bouquet by stems and markup, check your real profit and plan what to buy.
+
+Finance
+
+### [Commercial Cleaning Bid Calculator](https://velixohub.in/commercial-cleaning-bid-calculator.html)
+
+Turn square feet into hours, a monthly price, real profit and a bid you can send.
 
 Productivity
 
