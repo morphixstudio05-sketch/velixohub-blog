@@ -25,7 +25,7 @@ Do this before you open any AI tool. Copy the list and fill it in for each produ
 > What it does not do or fit:  
 > One thing that is different from similar products:
 
-Measure and weigh the item yourself. If you do not know something, leave it empty and do not let the AI guess.
+Measure and weigh the item yourself. If you do not know something, leave it empty and do not let the AI guess. For clothes you make yourself, the fiber and origin should match [what the label must say](https://velixohub.in/handmade-clothing-label-requirements.html).
 
 ## Step 2: Use a prompt with limits
 
