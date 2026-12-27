@@ -102,7 +102,7 @@ Marketing
 
 A practical way to build a 30-day content calendar with AI, without sounding robotic.
 
-2 min read
+3 min read
 
 Marketing
 
@@ -110,7 +110,7 @@ Marketing
 
 Plan, draft and polish a short email newsletter in about an hour, without losing your personal voice.
 
-2 min read
+3 min read
 
 Marketing
 
@@ -118,4 +118,4 @@ Marketing
 
 Build a clear outline in minutes, then write the article in your own words so it stays original and useful.
 
-2 min read
+3 min read

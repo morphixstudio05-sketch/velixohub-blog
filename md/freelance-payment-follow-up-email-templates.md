@@ -6,7 +6,7 @@ Freelancing
 # Freelance Payment Follow-Up Emails: What to Send Before and After the Due Date
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 5 min read
+Updated December 2026 · 2 min read
 
 Chasing a late payment is uncomfortable, but a calm, well-timed sequence of messages usually works. This guide gives you a simple follow-up schedule and short email templates for before and after the due date.
 
@@ -82,7 +82,7 @@ Freelancing
 
 A simple seven-part proposal structure with a worked example.
 
-2 min read
+4 min read
 
 Freelancing
 
@@ -90,7 +90,7 @@ Freelancing
 
 A five-step formula with a worked example.
 
-2 min read
+3 min read
 
 Freelancing
 
@@ -98,4 +98,4 @@ Freelancing
 
 Four short, polite templates for late invoices.
 
-2 min read
+4 min read

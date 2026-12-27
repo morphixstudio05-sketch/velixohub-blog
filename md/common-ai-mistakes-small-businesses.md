@@ -81,7 +81,7 @@ Getting Started
 
 A five-part prompt formula that gives clearer, more useful answers from any AI assistant.
 
-2 min read
+4 min read
 
 Getting Started
 
@@ -89,7 +89,7 @@ Getting Started
 
 Ten questions to ask before you pay for or rely on any AI tool in your business.
 
-2 min read
+3 min read
 
 Customer Support
 

@@ -82,7 +82,7 @@ Marketing
 
 A practical way to build a 30-day content calendar with AI, without sounding robotic.
 
-2 min read
+3 min read
 
 Marketing
 
@@ -90,7 +90,7 @@ Marketing
 
 Make AI-written product descriptions specific, honest and useful, so they actually help customers decide.
 
-2 min read
+4 min read
 
 Marketing
 
@@ -98,4 +98,4 @@ Marketing
 
 Plan, draft and polish a short email newsletter in about an hour, without losing your personal voice.
 
-2 min read
+3 min read

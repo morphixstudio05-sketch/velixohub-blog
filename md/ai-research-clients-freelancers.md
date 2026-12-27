@@ -94,7 +94,7 @@ Freelancing
 
 Seven practical prompts that help freelancers draft clearer, more persuasive proposals in less time.
 
-2 min read
+4 min read
 
 Freelancing
 
@@ -102,7 +102,7 @@ Freelancing
 
 Use AI to organize your costs, test pricing ideas and prepare for pricing conversations, without letting it set your price.
 
-2 min read
+3 min read
 
 Freelancing
 
@@ -110,4 +110,4 @@ Freelancing
 
 Create a repeatable checklist that makes new clients feel welcome and prevents missed steps.
 
-2 min read
+3 min read

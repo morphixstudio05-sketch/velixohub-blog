@@ -80,7 +80,7 @@ Business Basics
 
 Use AI to draft a clear, honest job post, then edit it so candidates know exactly what the job involves.
 
-2 min read
+4 min read
 
 Business Basics
 
@@ -88,7 +88,7 @@ Business Basics
 
 Use AI as a planning partner to build a one-page business plan outline, then fill it with your own real numbers.
 
-2 min read
+3 min read
 
 Business Basics
 
@@ -96,4 +96,4 @@ Business Basics
 
 A step-by-step way to turn what is in your head into clear written procedures your team can follow.
 
-2 min read
+4 min read

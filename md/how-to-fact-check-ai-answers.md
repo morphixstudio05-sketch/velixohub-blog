@@ -91,7 +91,7 @@ Safety & Privacy
 
 A privacy checklist that explains which information to keep out of AI chat tools, and safer alternatives.
 
-2 min read
+3 min read
 
 Safety & Privacy
 
@@ -99,7 +99,7 @@ Safety & Privacy
 
 A one-page policy template that tells your team how to use AI tools safely and responsibly.
 
-2 min read
+3 min read
 
 Customer Support
 

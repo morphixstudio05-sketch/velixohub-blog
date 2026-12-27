@@ -6,7 +6,7 @@ Small Business
 # Profit Margin vs Markup: How Small Businesses Should Price Products
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 5 min read
+Updated December 2026 · 3 min read
 
 Many small businesses mix up profit, margin and markup, and end up pricing too low. This guide explains each term in plain English, shows the formulas, and walks through a worked example you can copy with your own numbers.
 
@@ -93,7 +93,7 @@ Small Business
 
 A short monthly routine to look at sales, costs and goals.
 
-2 min read
+3 min read
 
 Small Business
 
@@ -101,7 +101,7 @@ Small Business
 
 A careful way to organize quotes side by side.
 
-2 min read
+3 min read
 
 Productivity
 
@@ -109,4 +109,4 @@ Productivity
 
 A simple scoring method to choose what to automate first.
 
-2 min read
+3 min read

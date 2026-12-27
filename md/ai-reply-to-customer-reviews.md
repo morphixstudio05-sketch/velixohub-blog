@@ -107,7 +107,7 @@ Customer Support
 
 A simple method for turning real customer questions into a clear FAQ page that reduces repeat emails.
 
-2 min read
+4 min read
 
 Customer Support
 
@@ -115,4 +115,4 @@ Customer Support
 
 Learn how to create short customer surveys that get honest answers, and how to read the results without fooling yourself.
 
-2 min read
+4 min read

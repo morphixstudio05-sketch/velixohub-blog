@@ -135,7 +135,7 @@ Freelancing
 
 Seven practical prompts that help freelancers draft clearer, more persuasive proposals in less time.
 
-2 min read
+4 min read
 
 Productivity
 
@@ -143,4 +143,4 @@ Productivity
 
 A simple scoring method to choose which business tasks are worth handing to AI first.
 
-2 min read
+3 min read

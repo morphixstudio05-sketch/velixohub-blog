@@ -111,7 +111,7 @@ Freelancing
 
 Seven practical prompts that help freelancers draft clearer, more persuasive proposals in less time.
 
-2 min read
+4 min read
 
 Freelancing
 
@@ -119,7 +119,7 @@ Freelancing
 
 A practical way to research prospects and draft personal outreach messages faster, without spamming anyone.
 
-2 min read
+4 min read
 
 Freelancing
 
@@ -127,4 +127,4 @@ Freelancing
 
 Use AI to organize your costs, test pricing ideas and prepare for pricing conversations, without letting it set your price.
 
-2 min read
+3 min read
