@@ -25,6 +25,7 @@ The first three come from the federal textile and wool labeling rules. The Feder
 - **Socks:** the first three parts. Care instructions are needed too, but they can go on a hang tag or the package.
 - **Scarves:** the first three parts. The FTC care guide does not name scarves, so adding care instructions is the safe choice.
 - **Quilts, blankets, towels, cloth napkins, curtains:** the first three parts. The care rule is written for clothing, but buyers will still want to know how to wash them.
+- **Gloves and mittens:** the first three parts. The care rule leaves gloves out. A pair with the same fiber content needs only one label.
 - **Hats with no wool:** outside both rules.
 - **Hats with any wool:** the first three parts, because the wool rules cover them.
 - **Tote bags and pet clothes:** on the FTC list of items the textile rules do not cover. If they contain wool, the wool rules may still apply.
@@ -84,6 +85,7 @@ You need a reasonable basis for what you write. A practical way to get one is to
 ## Where the label goes
 
 - **Anything with a neck:** the country of origin goes at the inside center of the neck, midway between the shoulder seams, on the front of the label. Fiber content and your name can be on the back or on a second label.
+- **Socks:** for most socks, the country of origin goes on the front of the package or label, next to the size.
 - **Skirts and pants:** an easy place to find is inside the waistband.
 - **How firmly:** the fiber, origin and name label has to stay on until the item reaches the customer. The care label is stricter. It must be permanent and readable for the life of the garment, so a paper hang tag is usually not enough.
 
@@ -112,7 +114,7 @@ Online listings have a rule of their own. The description must say whether the i
 
 ## If you decorate blank shirts
 
-If you embroider or print on blank T-shirts, leave the original label in place. If you replace it, the new label needs the same required information plus your own business name or RN, and you must keep a record of the old label for three years. Embroidery that covers no more than 15% of the surface does not need its own fiber listing, but the label should then say "exclusive of decoration". To price that work, use the [Embroidery Pricing Calculator](https://velixohub.in/embroidery-pricing-calculator.html).
+If you embroider or print on blank T-shirts, leave the original label in place. If you replace it, the new label needs the same required information plus your own business name or RN, and you must keep a record of the old label for three years. Embroidery that covers no more than 15% of the surface does not need its own fiber listing. If its fiber is different from the shirt and you do not name it, add "exclusive of decoration" after the shirt's fiber content. To price that work, use the [Embroidery Pricing Calculator](https://velixohub.in/embroidery-pricing-calculator.html).
 
 ## Children's clothes need more
 
