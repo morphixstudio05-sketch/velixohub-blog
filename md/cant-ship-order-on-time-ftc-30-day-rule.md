@@ -39,7 +39,7 @@ Small shops, custom items and made-to-order goods are not on that list. If a sup
 
 **The clock stops** when the package is in the carrier's hands. Printing a label is not enough. The rule is about when you ship, not when the package arrives.
 
-**On Etsy,** buyers see a "ship by" date, so treat it as your promise. Etsy lets you [change that date once](https://help.etsy.com/hc/en-us/articles/115015588087-How-to-Set-Processing-Times-and-Ship-By-Dates), before it passes, by up to 21 days. Etsy asks you to check with the buyer that the new date works before you change it. So send the short delay message below first, then change the date.
+**On Etsy,** buyers see a "ship by" date, so treat it as your promise. Etsy lets you [change that date once](https://help.etsy.com/hc/en-us/articles/115015588087-How-to-Set-Processing-Times-and-Ship-By-Dates), before it passes, by up to 21 days. Etsy asks you to check with the buyer that the new date works before you change it. So send the short delay message below early and ask for a reply. Once the buyer agrees, change the date before the original one passes.
 
 ## An example with dates
 
@@ -139,7 +139,7 @@ If there is ever a complaint, it is up to you to show that you followed the rule
 
 > Order number and date paid | Original ship date | Date of notice, with a copy | New date | Customer's answer and date | Date shipped or refunded, and amount
 
-The FTC guide says the agency can go back five years when it seeks fines, and some state limits are longer, so keep the log at least that long. It can sit with your other [business records](https://velixohub.in/how-long-to-keep-business-records.html).
+The FTC guide says the agency can go back five years when it seeks fines, and some state limits are longer, so keep the log for at least five years. It can sit with your other [business records](https://velixohub.in/how-long-to-keep-business-records.html).
 
 ## How to avoid the next late order
 
