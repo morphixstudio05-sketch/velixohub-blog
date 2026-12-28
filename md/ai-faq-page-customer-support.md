@@ -48,7 +48,7 @@ The good one has a yes, a limit, the steps and a time.
 
 ## Be careful with shipping promises
 
-Your FAQ is a promise. Under FTC rules, you need a reasonable basis for any shipping time you state. If you state none, you need a reasonable basis to believe that you can ship within 30 days. If you cannot ship on time, you must tell the customer, give a new date and explain that they can cancel for a full and prompt refund ([FTC: prompt delivery rules](https://www.ftc.gov/business-guidance/resources/selling-internet-prompt-delivery-rules)). Do this before the original ship date passes. If the delay is longer than 30 days, has no clear end or is the second one, the customer must agree to wait. If they do not, refund them without being asked.
+Your FAQ is a promise. Under FTC rules, you need a reasonable basis for any shipping time you state. If you state none, you need a reasonable basis to believe that you can ship within 30 days. If you cannot ship on time, you must tell the customer, give a new date and explain that they can cancel for a full and prompt refund ([FTC: prompt delivery rules](https://www.ftc.gov/business-guidance/resources/selling-internet-prompt-delivery-rules)). Do this before the original ship date passes. If the delay is longer than 30 days, has no clear end or is the second one, the customer must agree to wait. If they do not, refund them without being asked. For the exact dates and emails to copy, see [what to do when you can't ship on time](https://velixohub.in/cant-ship-order-on-time-ftc-30-day-rule.html).
 
 So "usually ships in 2 business days" is fine only if it is true. AI likes to write "fast shipping", so check for that.
 

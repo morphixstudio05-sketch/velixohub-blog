@@ -20,7 +20,7 @@ Write five or six sentences about how your business talks. For example: friendly
 
 ## 3. Give the AI your facts
 
-AI assistants can guess wrong. Always paste your real policy in the request, such as your refund rules or delivery times, and tell the assistant to use only that information. If something is missing, ask it to say so instead of inventing an answer.
+AI assistants can guess wrong. Always paste your real policy in the request, such as your refund rules or delivery times, and tell the assistant to use only that information. If something is missing, ask it to say so instead of inventing an answer. For late orders, start from [these four delay emails](https://velixohub.in/cant-ship-order-on-time-ftc-30-day-rule.html), because a federal rule decides what they must say.
 
 **Sample request:** "You write replies for a small bakery. Tone: warm and brief. Use only the facts below. Facts: orders ship in 2 business days; refunds within 14 days. Customer email: [paste email]. Write a reply under 100 words."
 
