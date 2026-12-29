@@ -18,7 +18,7 @@ Enter one payment and see what goes to fees, job costs and federal tax, and how 
 - [Simple Invoice Generator](https://velixohub.in/invoice-generator.html): Fill in the details, add line items and print or save your invoice as a PDF.
 - [Freelance Hourly Rate Calculator](https://velixohub.in/freelance-hourly-rate-calculator.html): Turn the income you want into an hourly rate that covers costs, tax and time off.
 - [Etsy Fee and Profit Calculator](https://velixohub.in/etsy-fee-calculator.html): Estimate Etsy fees and your profit on a sale. Rates are editable.
-- [IRS Mileage Calculator](https://velixohub.in/mileage-calculator.html): Total your business miles with both 2026 IRS rates.
+- [IRS Mileage Calculator](https://velixohub.in/mileage-calculator.html): Total your business miles with the 2026 and 2027 IRS rates.
 
 [See all 24 tools](https://velixohub.in/tools.html)
 
