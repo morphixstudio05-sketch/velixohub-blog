@@ -15,7 +15,7 @@ If you drive for your own business, each mile can lower your tax. In 2026 the IR
 - January 1 to June 30, 2026: **72.5 cents** a business mile
 - July 1 to December 31, 2026: **76 cents** a business mile
 
-The rate depends on the day you drove, not the day you file ([IRS: Standard mileage rates](https://www.irs.gov/tax-professionals/standard-mileage-rates)). The IRS had not published the 2027 rate when we checked on December 24, 2026.
+The rate depends on the day you drove, not the day you file ([IRS: Standard mileage rates](https://www.irs.gov/tax-professionals/standard-mileage-rates)). For business miles you drive in 2027, the rate is 76.5 cents all year ([IRS Notice 2027-2](https://www.irs.gov/pub/irs-drop/n-27-02.pdf)).
 
 ## A worked example
 

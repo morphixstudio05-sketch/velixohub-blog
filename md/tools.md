@@ -25,7 +25,7 @@ Taxes
 
 ### [IRS Mileage Calculator](https://velixohub.in/mileage-calculator.html)
 
-Total your business miles with both 2026 IRS rates.
+Total your business miles with the 2026 and 2027 IRS rates.
 
 Finance
 
