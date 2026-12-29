@@ -29,7 +29,7 @@ A W-9 request from a US business that is paying you is normal. Take a few minute
 1. Download the current form from the [IRS page for Form W-9](https://www.irs.gov/forms-pubs/about-form-w-9), not from a link in an email.
 2. Enter your name as it appears on your tax return. If you use a business name, it goes on the second line.
 3. Check the box for your tax status. A freelancer who has not set up a company is usually an individual or sole proprietor. If you have a single-member LLC that has not chosen to be taxed as a corporation, put your own name on line 1 and the LLC's name on line 2.
-4. Enter your taxpayer number. A sole proprietor can use a Social Security number or, if they have one, an employer identification number (EIN).
+4. Enter your taxpayer number. A sole proprietor can use a Social Security number or, if they have one, an employer identification number (EIN). See [whether you need an EIN](https://velixohub.in/do-i-need-an-ein-freelancer-sole-proprietor.html).
 5. Sign it and send it to the client, not to the IRS.
 
 The form shows your taxpayer number, so do not send it as a plain email attachment. Use the client's secure upload page or a password-protected file. If you do not recognize the person asking, call the company on a number you find yourself.
