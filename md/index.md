@@ -5,7 +5,7 @@
 
 Work out your taxes, rates and fees. Send better invoices, proposals and emails. Written for the US, with nothing to sign up for.
 
-24 free tools, 62 guides, no sign-up needed.
+24 free tools, 63 guides, no sign-up needed.
 
 ## You sent the invoice. What do you really keep?
 
@@ -41,6 +41,7 @@ Federal dates for the 2026 tax year.
 - [How Long to Keep Business Records: A Freelancer Guide](https://velixohub.in/how-long-to-keep-business-records.html): IRS time limits for freelancer tax records: the 3, 6 and 7 year rules, equipment records, a worked example and a simple year-end filing setup.
 - [Handmade Clothing Labels: What US Sellers Must Include](https://velixohub.in/handmade-clothing-label-requirements.html): What a US label on handmade clothing must say: fiber content, origin, business name and care, with label examples and the fiber math worked out.
 - [Can't Ship an Order on Time? The 30-Day Rule and What to Write](https://velixohub.in/cant-ship-order-on-time-ftc-30-day-rule.html): What US online sellers must do when an order will ship late: the FTC deadlines, a dated example, and four customer emails you can copy.
+- [Do I Need an EIN as a Freelancer or Small Seller?](https://velixohub.in/do-i-need-an-ein-freelancer-sole-proprietor.html): When a US freelancer or sole proprietor needs an EIN, when an SSN is enough, and how to apply free, with a worksheet and the January 2027 outage dates.
 - [Sales Tax for Online Sellers: When You Need to Collect It](https://velixohub.in/sales-tax-for-online-sellers.html): When US online sellers must collect sales tax: home state, $100,000 limits, the 200-order rule and marketplace sales.
 - [PayPal vs Stripe vs Bank Transfer: What Getting Paid Costs](https://velixohub.in/paypal-vs-stripe-vs-bank-transfer-fees.html): Compare US fees for PayPal, Stripe and bank transfer on $500, $2,000 and $5,000 invoices, and choose what to offer clients.
 - [Client Won't Pay a Freelance Invoice? Your Options in the US](https://velixohub.in/client-wont-pay-freelance-invoice-us.html): Steps for US freelancers when a client does not pay: state freelance laws, a demand letter template, small claims and late fees.
