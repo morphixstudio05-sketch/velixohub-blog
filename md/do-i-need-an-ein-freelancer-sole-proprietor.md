@@ -17,9 +17,9 @@ You are filling in a form for a client or a bank, and it asks for an EIN. Most p
 > **You may still want one** so that you can put it on forms in place of your SSN, or because a bank or a state asks for it.  
 > **The price is $0.** The IRS never charges for an EIN.
 
-An EIN is an employer identification number: nine digits that identify a business to the IRS. A sole proprietor is someone who runs a business alone and has not set up a company. If you started freelancing or selling and registered nothing, that is probably you.
+An EIN is an employer identification number: nine digits that identify a business to the IRS. A sole proprietor is someone who owns a business by themselves and has not set up a company. If you started freelancing or selling and registered nothing, that is probably you.
 
-## Applying this week? The online form is closed December 29 to January 4
+## Applying this week? The online form closes at 2 p.m. Eastern on December 29 and reopens January 4
 
 The IRS says its online EIN application is **unavailable from 2 p.m. Eastern time on December 29, 2026, to 6 a.m. Eastern time on January 4, 2027**, for planned maintenance. Check the [IRS application page](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number) for any change. Before the closing time on December 29 you can still apply online. After that, the best plan for most people is to wait until January 4. A fax application takes about 4 business days, so faxing now is unlikely to be faster.
 
@@ -36,7 +36,7 @@ The IRS lists the cases for sole proprietors in the [Schedule C instructions](ht
 
 One more case can surprise you. If you pay a freelancer who will not give you a taxpayer number, you may have to hold back part of the pay for the IRS. This is backup withholding, and reporting it takes an EIN.
 
-A partnership or a corporation needs its own EIN. That includes two friends who run a shop together and share the profit.
+A partnership or a corporation needs its own EIN. That includes two friends who run a shop together and share the profit. If you own an LLC by yourself, the rules are a little different, so check the [IRS page with the LLC cases](https://www.irs.gov/businesses/small-businesses-self-employed/when-to-get-a-new-ein).
 
 ## When your SSN is enough
 
@@ -62,7 +62,7 @@ These people are made up.
 
 You may need to send a 1099-NEC if your business paid a freelancer $2,000 or more in 2026. On that form, a sole proprietor who does not need an EIN [should use their own SSN](https://www.irs.gov/publications/p1099) as the payer's number. That means the freelancer sees your SSN on their copy, which is a good reason to have an EIN.
 
-The free IRS website for filing 1099s, called IRIS, is stricter. You need an access code to use it, and you need an EIN to ask for the code. The IRS says a typical request takes [up to 45 business days](https://www.irs.gov/pub/irs-pdf/p5903.pdf). If you start in January, the code may not come before the February 1, 2027 deadline, so plan on another way to file this year. Our [W-9 and 1099-NEC guide](https://velixohub.in/w-9-and-1099-nec-for-freelancers.html) explains who gets the form.
+The free IRS website for filing 1099s, called IRIS, is stricter. You need an access code to use it, and you need an EIN to ask for the code. The IRS says to allow [up to 45 days](https://www.irs.gov/pub/irs-pdf/p5717.pdf) for the code. If you start in January, the code may not come before the February 1, 2027 deadline, so plan on another way to file this year, such as a paid e-filing service. If you have fewer than 10 information returns in total, you can also file on paper. Our [W-9 and 1099-NEC guide](https://velixohub.in/w-9-and-1099-nec-for-freelancers.html) explains who gets the form.
 
 ## What an EIN does not do
 
@@ -88,8 +88,8 @@ You can apply online if your main place of business is in the US or a US territo
 > What I sell or do, in a few words: ______
 
 1. Type **irs.gov/ein** into your browser. Do not use a search ad.
-2. Check that the address ends in **irs.gov** before you enter your SSN.
-3. Apply during opening hours, which are in Eastern time: Monday to Friday 6 a.m. to 1 a.m., Saturday 6 a.m. to 9 p.m., Sunday 6 p.m. to midnight.
+2. Look at the site name, the part before the first single slash. It must end in **irs.gov**. Check this before you enter your SSN.
+3. Apply during opening hours, which are in Eastern time: Monday to Friday 6 a.m. to 1 a.m. the next day, Saturday 6 a.m. to 9 p.m., Sunday 6 p.m. to midnight.
 4. If you are approved, you get the number right away. Save and print the confirmation letter before you close the page.
 
 You can also fax or mail [Form SS-4](https://www.irs.gov/pub/irs-pdf/iss4.pdf). Fax takes about 4 business days and mail about 4 weeks. Applying by phone is only for businesses formed outside the US.
@@ -114,6 +114,6 @@ If you lose the number, look at the IRS letter, an old tax return or your bank r
 
 ## So, should you get one?
 
-If you give your taxpayer number to more than one or two clients, a free EIN is worth the few minutes. If you have one client you trust and no plans to hire, you can wait. Either way, the number does not change what you owe. To see that, try the [Self-Employment Tax Calculator](https://velixohub.in/self-employment-tax-calculator.html).
+If you give your taxpayer number to several clients, a free EIN is worth the few minutes. If you have one client you trust and no plans to hire, you can wait. Either way, the number does not change what you owe. To see that, try the [Self-Employment Tax Calculator](https://velixohub.in/self-employment-tax-calculator.html).
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
