@@ -37,6 +37,8 @@ Selling price: $10.00
 
 The same $4 profit is a 40% margin but a 66.7% markup. If you wanted a 50% margin on that notebook, you would need a price of $6 / (1 - 0.5) = $12.00, not $9.00 (which is what a 50% markup would give).
 
+> **Video (39 seconds):** Why adding 50% to your cost is not a 50% margin. Watch it on [YouTube](https://www.youtube.com/shorts/w7TYCcA61x0) or [Facebook](https://www.facebook.com/reel/1211803158036022/).
+
 ## Do not forget the hidden costs
 
 Your cost should include more than materials. Consider:

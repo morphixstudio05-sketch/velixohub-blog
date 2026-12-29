@@ -51,6 +51,8 @@ Two things stand out. The card fees are close to each other, so switching from o
 
 Without Stripe Invoicing, for example with your own invoice and a Stripe payment page, the Stripe card fee on $5,000 is $145.30. For other amounts, use the [PayPal and Stripe Fee Calculator](https://velixohub.in/paypal-stripe-fee-calculator.html).
 
+> **Video (38 seconds):** How much of a $100 PayPal payment you keep. Watch it on [YouTube](https://www.youtube.com/shorts/fy-_jPWsNgE) or [Facebook](https://www.facebook.com/reel/1211024561272636/).
+
 ## Which one to offer
 
 - **Small, one-time jobs:** offer cards or PayPal. The fee is small, and an easy payment often arrives sooner.
