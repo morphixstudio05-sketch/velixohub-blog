@@ -126,6 +126,6 @@ For a copyright claim, registration matters:
 
 ## Fix it now for a job you already finished
 
-If nothing was signed and the client wants to own the work, you can still sign a transfer today. Use the first sentence of clause B, name the work and the date you delivered it, and sign it. If you have already been paid in full, replace the part about payment with "effective today". If you both want to keep things simple, send an email that says what the client may use the work for. That is enough for a nonexclusive license, and it can prevent an argument later.
+If nothing was signed and the client wants to own the work, you can still sign a transfer today. Use the first sentence of clause B, name the work and the date you delivered it, and sign it. If the work includes tools, code or templates you made earlier, add clause C too. If you have already been paid in full, replace the part about payment with "effective today". If you both want to keep things simple, send an email that says what the client may use the work for. That is enough for a nonexclusive license, and it can prevent an argument later.
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
