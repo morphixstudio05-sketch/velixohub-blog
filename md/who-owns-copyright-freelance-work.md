@@ -6,7 +6,7 @@ Freelancing
 # Who Owns the Work, You or the Client? Copyright for Freelancers
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 8 min read
+Updated December 2026 · 9 min read
 
 A client pays you for a logo, an article or a website. Who owns it now? In the US, a freelancer usually owns the copyright until they sign it over, even after the client has paid. Here is how the rule works, the one phrase in a contract to look out for, and wording you can copy.
 
@@ -85,10 +85,12 @@ Choose A or B, then add C and D if they fit. This is a plain starting point, not
 > "Freelancer assigns to Client the copyright in the final work listed in [section], effective when the full price has been paid. Until then, Client may review the work but has no license to use or publish it."  
 >   
 > **C. What stays yours**  
-> "This does not include drafts and ideas Client did not choose, or tools, code and templates Freelancer made before this project. Client may use those tools, code and templates as part of the final work. Fonts, stock photos and other items from third parties stay under their own licenses."  
+> "Freelancer keeps all rights in drafts and ideas Client did not choose, and in tools, code and templates Freelancer made before this project. When the full price is paid, Client receives a nonexclusive license to use those tools, code and templates only as part of the final work, for as long as Client has the right to use the final work. Fonts, stock photos and other items from third parties stay under their own licenses."  
 >   
 > **D. Portfolio**  
 > "Freelancer may show the final work in a portfolio after Client has made it public."
+
+Clause B only works in a document that you sign.
 
 Clause D matters most with a full transfer. Once the client owns the copyright, you may need their permission to show the work.
 
@@ -119,11 +121,11 @@ For a copyright claim, registration matters:
 
 - **You own the copyright without registering.** For US works, you normally need to register before you can sue in federal court.
 - **Early registration helps.** If you register before the copying starts, or within three months after the work is first published, you can ask the court for set damages and lawyer's fees.
-- **The fee is going up.** The simplest online form, for one work by one author that is not made for hire, costs [$45](https://www.copyright.gov/about/fees.html). It costs [$55 from January 5, 2027](https://www.govinfo.gov/content/pkg/FR-2026-11-18/pdf/2026-23415.pdf). The standard online form goes from $65 to $85.
-- **There is a smaller option than federal court.** The [Copyright Claims Board](https://ccb.gov/about/) hears claims of up to $30,000. You need to have registered or applied to register. The other side can opt out.
+- **The fee goes up on January 5, 2027.** The simplest online form, for one work by one author that is not made for hire, costs [$45](https://www.copyright.gov/about/fees.html) until January 4, 2027, and [$55 from January 5, 2027](https://www.govinfo.gov/content/pkg/FR-2026-11-18/pdf/2026-23415.pdf). The standard online form goes from $65 to $85 on the same day.
+- **There is a smaller option than federal court.** The [Copyright Claims Board](https://ccb.gov/about/) hears claims of up to $30,000. You need to have [registered or applied to register](https://ccb.gov/faq/). The other side can opt out.
 
 ## Fix it now for a job you already finished
 
-If nothing was signed and the client wants to own the work, you can still sign a transfer today. Use clause B, name the work and the date you delivered it, and sign it. If you both want to keep things simple, send an email that says what the client may use the work for. That is enough for a nonexclusive license, and it can prevent an argument later.
+If nothing was signed and the client wants to own the work, you can still sign a transfer today. Use the first sentence of clause B, name the work and the date you delivered it, and sign it. If you have already been paid in full, replace the part about payment with "effective today". If you both want to keep things simple, send an email that says what the client may use the work for. That is enough for a nonexclusive license, and it can prevent an argument later.
 
 This guide is for general information only and is not professional advice. Please read our [disclaimer](https://velixohub.in/disclaimer.html).
