@@ -83,7 +83,7 @@ It is much easier if the fee was in your contract before the work began. Adding 
 - Ask for a deposit, for example 30% to 50%, from new clients.
 - Split large projects into stages, and start the next one only after the last is paid.
 - Send the invoice on the day you deliver. The [Free Invoice Generator](https://velixohub.in/invoice-generator.html) takes a few minutes.
-- State when the client gets the final files or the right to use them.
+- State when the client gets the final files or the right to use them. See [who owns freelance work](https://velixohub.in/who-owns-copyright-freelance-work.html) for wording you can copy.
 
 A clear proposal prevents many disputes. See [how to write a freelance proposal](https://velixohub.in/how-to-write-freelance-proposal-small-business.html).
 

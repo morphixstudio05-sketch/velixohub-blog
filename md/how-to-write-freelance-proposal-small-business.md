@@ -34,7 +34,7 @@ Give a start date, key milestones and a delivery date. Say what you need from th
 
 ### 5. Price and payment terms
 
-Show the total clearly. A fixed price with a short breakdown is easy to approve. State the payment schedule, such as a deposit before you start and the balance on delivery. Use our [Freelance Hourly Rate Calculator](https://velixohub.in/freelance-hourly-rate-calculator.html) to check that the price covers your costs, time off and taxes before you send it. If you clean offices or stores, the [Commercial Cleaning Bid Calculator](https://velixohub.in/commercial-cleaning-bid-calculator.html) works out the hours and the monthly price.
+Show the total clearly. A fixed price with a short breakdown is easy to approve. State the payment schedule, such as a deposit before you start and the balance on delivery. Say whether the client is buying the copyright or permission to use the work, because [paying for freelance work does not transfer the copyright](https://velixohub.in/who-owns-copyright-freelance-work.html). Use our [Freelance Hourly Rate Calculator](https://velixohub.in/freelance-hourly-rate-calculator.html) to check that the price covers your costs, time off and taxes before you send it. If you clean offices or stores, the [Commercial Cleaning Bid Calculator](https://velixohub.in/commercial-cleaning-bid-calculator.html) works out the hours and the monthly price.
 
 ### 6. Why you
 
