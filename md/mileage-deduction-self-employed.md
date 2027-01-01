@@ -28,6 +28,8 @@ Sam is a made-up photographer who drove 3,200 business miles in the first half o
 
 This is a deduction, not a refund. It lowers the profit that Sam pays income tax and self-employment tax on. The [IRS Mileage Calculator](https://velixohub.in/mileage-calculator.html) does the same sum with your miles.
 
+> **Video (46 seconds):** What 1,000 business miles give you at the 2026 and 2027 IRS rates. Watch it on [YouTube](https://www.youtube.com/shorts/i1ezZW8VuR8) or [Facebook](https://www.facebook.com/reel/2005269290446659/).
+
 ## Which miles count
 
 These usually count:

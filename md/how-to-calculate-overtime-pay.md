@@ -61,6 +61,8 @@ This is the federal method. California uses a different formula for flat bonuses
 
 Source: [Fact Sheet 22, Hours Worked](https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked).
 
+> **Video (40 seconds):** Why paid holiday hours do not count toward federal overtime. Watch it on [YouTube](https://www.youtube.com/shorts/n-AW4XUqZjg) or [Facebook](https://www.facebook.com/reel/1728379998634866/).
+
 ## Turn minutes into decimals
 
 Divide the minutes by 60 before you multiply by a rate. 8 hours and 20 minutes is 8.33 hours, not 8.20.
