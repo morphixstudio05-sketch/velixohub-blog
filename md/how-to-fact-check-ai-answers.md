@@ -6,7 +6,7 @@ Safety & Privacy
 # How to Fact-Check AI Answers: Five Quick Checks
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 3 min read
+Updated January 2027 · 3 min read
 
 AI can be wrong and sound completely sure. The tone tells you nothing, so you need a routine. These five checks take a few minutes and catch the mistakes that cost the most.
 
@@ -48,8 +48,8 @@ Put the numbers into a calculator or spreadsheet. Check that parts add up to the
 > **The answer:** "A business must send you a 1099-NEC if it paid you $600 or more during the year."  
 >   
 > **Mark it:** 1099-NEC, $600, "must".  
-> **Go to the source:** the [IRS instructions](https://www.irs.gov/instructions/i1099mec) say $2,000 for payments made after 2025.  
-> **Where and when:** $600 was right for 2025 payments. It is wrong for 2026.  
+> **Go to the source:** the [IRS instructions](https://www.irs.gov/instructions/i1099mec) say $2,000 for payments made in 2026.  
+> **Where and when:** $600 was right for 2025 payments. It is wrong for 2026, and the amount goes up again, to $2,100, for 2027 payments ([Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)).  
 > **Check "must":** there are exceptions, such as payments by card and most payments to corporations.  
 > **Result:** do not use the sentence. Write the new amount, the year and the main exceptions.
 

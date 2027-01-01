@@ -6,7 +6,7 @@ Freelancing
 # W-9 and 1099-NEC for Freelancers: What Changed for 2026
 
 **Velixohub Editorial Team**  
-Updated December 2026 · 5 min read
+Updated January 2027 · 5 min read
 
 A client asks for a W-9 before paying you. In January, a 1099-NEC arrives. These two forms are connected, and the rules changed for 2026. Here is what each one does, what you need to do, and how to fix a mistake.
 
@@ -18,7 +18,7 @@ A client asks for a W-9 before paying you. In January, a 1099-NEC arrives. These
 
 ## What changed: $600 is now $2,000
 
-For years, a business had to send a 1099-NEC once it paid a freelancer $600 or more in a year. For payments made in 2026, the reporting threshold is **$2,000**. It may go up with inflation from 2027 ([IRS instructions for Forms 1099-MISC and 1099-NEC](https://www.irs.gov/instructions/i1099mec)).
+For years, a business had to send a 1099-NEC once it paid a freelancer $600 or more in a year. For payments made in 2026, the reporting threshold is **$2,000**. For payments made in 2027, it is **$2,100** ([Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf), section 3.52; [IRS instructions for Forms 1099-MISC and 1099-NEC](https://www.irs.gov/instructions/i1099mec)).
 
 So you may get fewer forms in early 2027 than you did a year before. That does not mean you owe less tax. If a client paid you $1,500 and sends no form, the $1,500 is still income.
 
@@ -78,7 +78,7 @@ If a client paid you by card and also sent a 1099-NEC for the same work, the mon
 
 ## If you hire other freelancers
 
-The same rule works the other way. If your business pays another freelancer $2,000 or more in 2026 for services, you may need to send them a 1099-NEC. The exceptions above work the same way for you. Get a W-9 before you make the first payment, because it is harder to get later. The IRS has a page on [who must file](https://www.irs.gov/businesses/small-businesses-self-employed/am-i-required-to-file-a-form-1099-or-other-information-return).
+The same rule works the other way. If your business pays another freelancer $2,000 or more in 2026, or $2,100 or more in 2027, for services, you may need to send them a 1099-NEC. The exceptions above work the same way for you. Get a W-9 before you make the first payment, because it is harder to get later. The IRS has a page on [who must file](https://www.irs.gov/businesses/small-businesses-self-employed/am-i-required-to-file-a-form-1099-or-other-information-return).
 
 ## A simple record that solves most problems
 
