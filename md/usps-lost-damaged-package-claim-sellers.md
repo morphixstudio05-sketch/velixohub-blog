@@ -127,7 +127,7 @@ Common reasons for a no, from the postal rules:
 
 Try not to make the customer wait for your claim. A claim can be denied, and a lost package cannot even be claimed until day 15. Under federal law, a customer who paid by credit card can also [dispute a charge](https://consumer.ftc.gov/node/77547) for something that never came.
 
-**On Etsy, check one thing before you refund.** Its [Purchase Protection](https://help.etsy.com/hc/articles/5850122619287) may pay the customer up to $250 and let you keep the sale, if the order meets its rules. Etsy asks you to claim first from any insurance or carrier coverage you have, which can include the $100 from USPS. The program starts only after the customer asks for help with the order and opens a case, and Etsy sends the refund itself. Reply to that help request within 48 hours. For damage, it covers only the first case in a calendar year. Read the current rules first, because Etsy changed them in 2026.
+**On Etsy, check the rules before you refund.** Its [Purchase Protection](https://help.etsy.com/hc/articles/5850122619287) may pay the customer up to $250 and let you keep the sale, if the order meets its rules. Etsy asks you to claim first from any insurance or carrier coverage you have, which can include the $100 from USPS. The program starts only after the customer asks for help with the order and opens a case, and Etsy sends the refund itself. Reply to that help request within 48 hours. For damage, it covers only the first case in a calendar year. Read the current rules first, because Etsy changed them in 2026.
 
 If you bought Shipsurance coverage, file that claim before you cancel the order. Etsy says you cannot file it afterward.
 
