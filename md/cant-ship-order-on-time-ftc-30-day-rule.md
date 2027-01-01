@@ -37,7 +37,7 @@ Small shops, custom items and made-to-order goods are not on that list. If a sup
 
 **The clock starts** when you have the payment and all the details you need to fill the order. If a customer orders a name sign and forgets to give the name, the clock starts when they send it.
 
-**The clock stops** when the package is in the carrier's hands. Printing a label is not enough. The rule is about when you ship, not when the package arrives.
+**The clock stops** when the package is in the carrier's hands. Printing a label is not enough. The rule is about when you ship, not when the package arrives. If USPS loses or breaks it on the way, see [how to file a USPS claim](https://velixohub.in/usps-lost-damaged-package-claim-sellers.html).
 
 **On Etsy,** buyers see a "ship by" date, so treat it as your promise. Etsy lets you [change that date once](https://help.etsy.com/hc/en-us/articles/115015588087-How-to-Set-Processing-Times-and-Ship-By-Dates), before it passes, by up to 21 days. Etsy asks you to check with the buyer that the new date works before you change it. So send the short delay message below early and ask for a reply. Once the buyer agrees, change the date before the original one passes.
 
