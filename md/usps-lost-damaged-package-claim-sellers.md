@@ -6,7 +6,7 @@ Customer Support
 # USPS Lost or Damaged a Package? How Sellers File a Claim
 
 **Velixohub Editorial Team**  
-Updated January 2027 · 8 min read
+Updated January 2027 · 9 min read
 
 A customer writes that the box never came, or that it came in pieces. If you sent it with USPS, you may be able to get some of the money back. The rules on dates and proof are strict, and there is a catch for handmade goods. Here is when to file, what to send, and three messages you can copy.
 
@@ -30,7 +30,7 @@ These come from the USPS pages on [domestic claims](https://www.usps.com/help/cl
 
 Either of you can. For a lost package, the person who files needs the original mailing receipt or the online label record, so it is usually the seller. If you both file, USPS pays the one whose claim comes in first and is approved ([USPS Publication 122](https://about.usps.com/policy/pub122.pdf)). Tell the customer that you will file, so this does not turn into an argument.
 
-Also check who sold you the insurance. **Extra coverage added to a label on a marketplace is often not from USPS.** On Etsy, the included $100 is claimed from USPS, but extra coverage is bought through [Shipsurance](https://help.etsy.com/hc/en-in/articles/360001988847-Insurance-and-Claims-for-Postage-Labels), with its own claim form and dates. On eBay, the added coverage is called [ShipCover](https://www.ebay.com/help/selling/shipping-items/shipping-insurance?id=4643).
+Also check who sold you the insurance. **Extra coverage added to a label on a marketplace is often not from USPS.** On Etsy, the included $100 is claimed from USPS, but extra coverage is bought through [Shipsurance](https://help.etsy.com/hc/en-us/articles/360001988847-Insurance-and-Claims-for-Postage-Labels), with its own claim form and dates. On eBay, the added coverage is called [ShipCover](https://www.ebay.com/help/selling/shipping-items/shipping-insurance?id=4643).
 
 ## An example with dates and money
 
@@ -44,7 +44,7 @@ This is a made-up order. You sell a handmade bag for $140 plus $9 shipping. You 
 > **The most USPS could pay:** $100 + $9 postage = $109  
 > **Your gap:** at least $149 − $109 = $40
 
-When an insured package is lost, USPS adds back the postage, but not any insurance fee you paid. The $100 is a limit, not a promise. USPS never pays more than what the item was worth when you mailed it.
+When an insured package is lost, USPS adds back the postage, but not any insurance fee you paid. For a damaged package it does not pay back the postage. The $100 is a limit, not a promise. USPS never pays more than what the item was worth when you mailed it.
 
 ## The catch for handmade sellers
 
@@ -57,10 +57,10 @@ A finished item that a customer already bought has a stronger kind of proof: the
 1. **Tracking or label number** and the mailing date.
 2. **Proof of insurance.** The Post Office receipt, or the record of the label you printed online. For an online label, the rules also ask for proof that USPS took the package, such as an acceptance scan in tracking.
 3. **Proof of value.** The paid order should show the buyer and seller, the price, the date, the item, and that the sale is complete. A paid invoice, a sales receipt or a card statement can also work.
-4. **For damage:** photos of the item, the inside packing, and all sides of the box with the label.
+4. **For damage:** photos that show how bad it is. We suggest the item, the inside packing, and all sides of the box with the label.
 5. **For a repair:** an estimate from a reputable dealer.
 
-Save the order as a PDF before you refund it, because the page may change afterward. In an [eBay seller discussion](https://community.ebay.com/forum/selling-57920/topic/usps-now-rejecting-ebay-screenshots-as-proof-for-insurance-claims-474167/), several people said USPS turned down a screenshot of the order page but accepted a PDF order receipt. That is their experience, not a USPS rule, but a PDF is easy to make.
+Save the order as a PDF before you refund it, because the page may change afterward. In an [eBay seller discussion](https://community.ebay.com/forum/selling-57920/topic/usps-now-rejecting-ebay-screenshots-as-proof-for-insurance-claims-474167/), some people said USPS turned down a screenshot of the order page. Others were paid after sending a PDF of the order or the order receipt, and one was denied even with a PDF. These are their experiences, not USPS rules, but a PDF is easy to make.
 
 File [on the USPS claims page](https://www.usps.com/help/claims.htm) with a free USPS.com account. To file by mail, call 800-332-0317 and ask for a form. USPS says it usually decides within 5 to 10 days, and generally pays an approved online claim within 7 to 10 business days.
 
@@ -70,9 +70,11 @@ The box, the padding and the broken item must be kept until the claim is settled
 
 ## Three messages to copy
 
-Change the parts in brackets.
+Change the parts in brackets. **Sold on Etsy?** Read the Etsy part further down before you promise a refund or a replacement.
 
 ### 1. The package is late or lost
+
+Send this after you have filed the Missing Mail search.
 
 > **Subject:** Your order [number]: what I am doing about it
 >
@@ -104,7 +106,7 @@ Change the parts in brackets.
 >
 > The reason given was: [copy the reason].
 >
-> I have attached: [for example, the PDF receipt for the paid order, which shows the buyer, seller, item, price, date and completed payment].
+> I have attached: a copy of the decision letter and [for example, the PDF receipt for the paid order, which shows the buyer, seller, item, price, date and completed payment].
 >
 > This shows that [one sentence that answers the reason]. Please review the claim again. I am asking for $[amount].
 
@@ -125,7 +127,9 @@ Common reasons for a no, from the postal rules:
 
 Try not to make the customer wait for your claim. A claim can be denied, and a lost package cannot even be claimed until day 15. Under federal law, a customer who paid by credit card can also [dispute a charge](https://consumer.ftc.gov/node/77547) for something that never came.
 
-**On Etsy, check one thing before you refund.** Its [Purchase Protection](https://help.etsy.com/hc/articles/5850122619287) may pay the customer up to $250 and let you keep the sale, if the order meets its rules. It starts only after the customer asks for help with the order and opens a case, and Etsy sends the refund itself. For damage, it covers only the first case in a calendar year. Read the current rules first, because Etsy changed them in 2026.
+**On Etsy, check one thing before you refund.** Its [Purchase Protection](https://help.etsy.com/hc/articles/5850122619287) may pay the customer up to $250 and let you keep the sale, if the order meets its rules. Etsy asks you to claim first from any insurance or carrier coverage you have, which can include the $100 from USPS. The program starts only after the customer asks for help with the order and opens a case, and Etsy sends the refund itself. Reply to that help request within 48 hours. For damage, it covers only the first case in a calendar year. Read the current rules first, because Etsy changed them in 2026.
+
+If you bought Shipsurance coverage, file that claim before you cancel the order. Etsy says you cannot file it afterward.
 
 If the lost package shows up after USPS has paid you, you normally have to pay USPS back.
 
