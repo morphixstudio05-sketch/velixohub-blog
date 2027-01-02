@@ -49,6 +49,8 @@ If an item costs $56 after 30% off, divide: $56 / 0.70 = $80. Do not add 30% bac
 
 20% off and then another 10% off is not 30% off. The second discount applies to the reduced price: $100 x 0.80 x 0.90 = $72, so the total discount is 28%. The order does not matter, because $100 x 0.90 x 0.80 is also $72.
 
+> **Video (41 seconds):** Why 20% off plus an extra 10% off is not 30% off. Watch it on [YouTube](https://www.youtube.com/shorts/VP15n7J9nms) or [Facebook](https://www.facebook.com/reel/1495941548698520/).
+
 ## Buy one, get one offers
 
 These assume all items have the same price.
